@@ -22,48 +22,39 @@ export function isFromTwoSahihs(collection: string, book: number) {
   return collection === 'bukhari' || (collection === 'muslim' && book !== 0);
 }
 export function collectionMembership(collection: string, book: number): string | undefined {
-  if (collection === 'bukhari') return 'Из Сахиха аль-Бухари';
-  if (collection === 'muslim') return book === 0 ? 'Из вступления к Сахиху Муслима' : 'Из Сахиха Муслима';
+  if (collection === 'muslim' && book === 0) return 'Из вступления к Сахиху Муслима';
 }
-type Grading = { ar?: string[]; ru?: string[] };
-const unique = (values: string[] = []) => [...new Set(values.map(value => value.replace(/[\u2013\u2014]/g, '-').trim()).filter(Boolean))];
-const arabic = (value: string) => value.normalize('NFKD').replace(/[\u064b-\u065f\u0670\u0640]/g, '').replace(/[أإآٱ]/g, 'ا').trim();
-export function arabicGrade(value: string): GradeId {
-  const v = arabic(value);
-  if (/^حسن\s+صحيح/.test(v)) return 'hasan-sahih';
-  if (/^صحيح/.test(v)) return 'sahih';
-  if (/^حسن/.test(v)) return 'hasan';
-  if (/^ضعيف\s+جدا/.test(v)) return 'very-daif';
-  if (/^ضعيف/.test(v)) return 'daif';
-  if (/^منكر/.test(v)) return 'munkar';
-  if (/^شاذ/.test(v)) return 'shadh';
-  if (/^موضوع/.test(v)) return 'mawdu';
-  return 'other';
+export type HadithGrade = { author?: string; ru: string; ar: string; category: string };
+
+const sahihCollectionGrade: HadithGrade = { ru: 'Достоверный (сахих)', ar: 'صحيح', category: 'sahih' };
+
+export function recordGrades(collection: string, book: number, grades: HadithGrade[] = []) {
+  if (!grades.length && isFromTwoSahihs(collection, book)) return [sahihCollectionGrade];
+  return grades;
 }
-const translations: Record<string, string> = {
-  'صحيح م دون جملة التلاع': 'Достоверный (сахих). Приведён у Муслима, за исключением фразы о долинах (ат-тиля‘).',
-  'صحيح الاسناد': 'Достоверная цепочка передатчиков (иснад).',
-  'حسن الاسناد': 'Хорошая цепочка передатчиков (иснад).',
-  'ضعيف الاسناد': 'Слабая цепочка передатчиков (иснад).',
-  'صحيح لغيره': 'Достоверный благодаря подкрепляющим передачам (сахих ли-гайрихи).',
-  'حسن لغيره': 'Хороший благодаря подкрепляющим передачам (хасан ли-гайрихи).',
-  'صحيح مقطوع': 'Достоверное сообщение от последователя сподвижников (макту‘).',
-  'صحيح موقوف': 'Достоверное сообщение от сподвижника (маукуф).',
-  'مقطوع': 'Сообщение от последователя сподвижников (макту‘); само по себе это не оценка достоверности.',
-};
-export function gradeLabel(id: GradeId) { return gradeOptions.find(option => option.id === id)!.label; }
-export function gradingInfo(grading?: Grading) {
-  const ar = unique(grading?.ar);
-  const suppliedRu = unique(grading?.ru);
-  const categories = [...new Set(ar.map(arabicGrade).filter(id => id !== 'other'))];
-  const category: GradeId = categories.length > 1 ? 'mixed' : categories[0] ?? (ar.length || suppliedRu.length ? 'other' : 'ungraded');
-  const fallback = ar.map(value => {
-    const normalized = arabic(value);
-    if (translations[normalized]) return translations[normalized];
-    const id = arabicGrade(value);
-    if (id === 'other') return 'В данных есть арабская оценка или примечание; русский перевод не указан.';
-    const simple = /^(?:صحيح|حسن|حسن صحيح|ضعيف|ضعيف جدا|منكر|شاذ|موضوع)\s*\*?$/.test(normalized);
-    return `${gradeLabel(id)}.${simple ? '' : ' В арабском тексте оценки есть уточнения и оговорки; их полный русский перевод в данных отсутствует.'}`;
-  });
-  return { ar, ru: suppliedRu.length ? suppliedRu : unique(fallback), category, label: gradeLabel(category), generated: !suppliedRu.length && ar.length > 0 };
+
+export function gradeLabel(id: string) {
+  return gradeOptions.find(option => option.id === id)?.label ?? 'Другая оценка';
+}
+
+export function gradingInfo(grades: HadithGrade[] = []) {
+  const stored = new Set(grades.map(grade => grade.category));
+  const categories = gradeOptions
+    .filter(({ id }) => id !== 'other' && id !== 'mixed' && id !== 'ungraded' && stored.has(id))
+    .map(({ id }) => id);
+  const category: GradeId = categories.length > 1 ? 'mixed' : categories[0] ?? (grades.length ? 'other' : 'ungraded');
+  return { category, filterCategories: category === 'mixed' ? [category, ...categories] : [category] };
+}
+
+export function displayGrades(grades: HadithGrade[] = []) {
+  const russian = new Set<string>();
+  const arabic = new Set<string>();
+  return grades.map(grade => {
+    if (grade.author) return grade;
+    const ru = russian.has(grade.ru) ? '' : grade.ru;
+    const ar = arabic.has(grade.ar) ? '' : grade.ar;
+    russian.add(grade.ru);
+    arabic.add(grade.ar);
+    return { ...grade, ru, ar };
+  }).filter(grade => grade.ru || grade.ar);
 }

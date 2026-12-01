@@ -24,7 +24,7 @@ const q = (Astro.url.searchParams.get('q') ?? '').trim().slice(0, 200);
 const jump = Astro.url.searchParams.get('number');
 const jumpError = jump !== null && !index?.numbers.has(jump.trim());
 const terms = normalize(q).split(/\s+/).filter(Boolean);
-const filtered = collection && index ? (q ? index.search.filter(item => terms.every(term => item.value.includes(term)) || item.record.hadith_numbers.some(n => String(n) === q)).map(item => item.record) : collection.records)
+const filtered = collection && index ? (q ? index.search.filter(item => item.fragments.some(fragment => terms.every(term => fragment.normalized.includes(term))) || item.record.hadith_numbers.some(n => String(n) === q)).map(item => item.record) : collection.records)
   .filter(r => (!book || r.book_id === book.id) && (!chapter || r.chapter_id === chapter.id)) : [];
 const pageCount = Math.max(1, Math.ceil(filtered.length / 20));
 const rawPage = Number(Astro.url.searchParams.get('page') ?? 1);

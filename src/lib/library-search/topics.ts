@@ -1,8 +1,8 @@
 import indexRaw from '../../data/quran-index/index.json?raw';
 import type { ReviewTopic, ReviewItem, VerseNote } from './types';
 import { topicChapterPath } from './paths';
-import { normalizeSearch } from '../hadith/searchText';
-import { nameVariants, descriptionAliases } from './synonyms';
+import { canonicalizeNameTokens, matchesSearchTerm, normalizeSearch, verseAddressKey } from '../hadith/searchText';
+import { descriptionAliases } from './synonyms';
 
 export const thematicData = JSON.parse(indexRaw) as {
   topics: ReviewTopic[];
@@ -12,9 +12,9 @@ export const thematicData = JSON.parse(indexRaw) as {
 };
 const data = thematicData;
 const clean = (value: string) => value.replace(/[\u2013\u2014]/g, '-');
-const fold = (value: string) => normalizeSearch(value).replace(/[’‘']/g, '').replace(/[^\p{L}\p{N}:]+/gu, ' ').trim().replace(/\s+/g, ' ');
-const variants = new Map<string, string>(nameVariants.flatMap(group => group.map(name => [fold(name), fold(group[0])])));
-const canonical = (value: string) => fold(value).split(' ').map(word => variants.get(word) ?? word).join(' ');
+const nameTokens = (value: string) => canonicalizeNameTokens(normalizeSearch(value)
+  .match(/[\p{L}\p{N}]+(?:[':-][\p{L}\p{N}]+)*/gu) ?? []);
+const canonical = (value: string) => nameTokens(value).join(' ');
 export interface TopicReason extends VerseNote {
   topic_id: string; item_id: string; title: string; description: string; href: string;
   basis_label: string; sources: { id: string; title: string }[];
@@ -72,13 +72,13 @@ export function relatedTopics(key: string) {
   })) };
 }
 export function searchTopics(query: string) {
-  const q = canonical(query);
+  const terms = nameTokens(query);
+  const q = terms.join(' ');
   const topics: TopicHit[] = [];
   const verses = new Map<string, TopicReason[]>();
   if (!q) return { topics, verses };
-  const address = /^(\d+)\s*:\s*(\d+)$/.exec(q);
-  if (address) {
-    const key = `${Number(address[1])}:${Number(address[2])}`;
+  const key = verseAddressKey(query);
+  if (key) {
     const linked = reverse.get(key) ?? [];
     for (const entry of linked) topics.push({
       id: entry.item.id, topic_id: entry.topic.id, item_id: entry.item.id,
@@ -88,8 +88,7 @@ export function searchTopics(query: string) {
     if (linked.length) verses.set(key, linked.map(entry => reason(entry, key)));
     return { topics, verses };
   }
-  const terms = q.split(' ');
-  const matches = (value: string) => terms.every(term => value.includes(term));
+  const matches = (value: string) => terms.every(term => matchesSearchTerm(value, term));
   const routed = new Set<string>(descriptionAliases.filter(alias => alias.queries.some(value => canonical(value) === q)).map(alias => alias.itemId));
   const redirects = new Map<string, string[]>();
   for (const topic of data.topics.filter(topic => !topic.items.some(item => item.verse_keys.length))) {

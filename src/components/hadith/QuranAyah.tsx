@@ -7,7 +7,7 @@ import ThematicSources from './ThematicSources';
 export interface QuranAudioState { active: string; playing: boolean; loading: boolean; error: string; toggle: (ayah: ReaderAyah) => void }
 const clean = (value: string) => value.replace(/[\u2013\u2014]/g, '-');
 
-export default function QuranAyah({ ayah, showArabic, alwaysTafsir, audio }: { ayah: ReaderAyah | ThematicAyah; showArabic: boolean; alwaysTafsir: boolean; audio: QuranAudioState }) {
+export default function QuranAyah({ ayah, showArabic, alwaysTafsir, audio, onJump }: { ayah: ReaderAyah | ThematicAyah; showArabic: boolean; alwaysTafsir: boolean; audio: QuranAudioState; onJump?: (event: React.MouseEvent<HTMLAnchorElement>, id: string) => void }) {
   const [open, setOpen] = useState(alwaysTafsir);
   const [copyState, setCopyState] = useState<'idle' | 'copied' | 'error'>('idle');
   const tafsirId = useId();
@@ -18,6 +18,8 @@ export default function QuranAyah({ ayah, showArabic, alwaysTafsir, audio }: { a
     return () => window.clearTimeout(timer);
   }, [copyState]);
   const active = audio.active === ayah.id;
+  const saadi = ayah.saadiBook;
+  const saadiSeeId = saadi?.russianSee?.replace(':', '-');
   const thematic = 'thematic' in ayah ? ayah.thematic : undefined;
   const playLabel = `${active && audio.playing ? 'Приостановить' : 'Прослушать'} аят`;
   const copyLabel = copyState === 'copied' ? 'Аят скопирован' : copyState === 'error' ? 'Не удалось скопировать. Повторить' : 'Копировать аят и перевод';
@@ -31,9 +33,18 @@ export default function QuranAyah({ ayah, showArabic, alwaysTafsir, audio }: { a
   }
   return <article className="reader-hadith reader-ayah" id={`quran-ayah-${ayah.id}`}>
     {showArabic && <div className="qcf-ayah reader-quran-arabic" lang="ar" dir="rtl" dangerouslySetInnerHTML={{ __html: ayah.arabicHtml }} />}
+    {saadi && showArabic && <section className="reader-tafsir reader-saadi-arabic" aria-label="Арабский тафсир Саади">
+      {saadi.arabic ? <div className="arab" lang="ar" dir="rtl">{clean(saadi.arabic).split(/\n\s*\n/).map((text, index) => <p key={index}>{text}</p>)}</div>
+        : <p className="reader-source">В арабской базе нет отдельного комментария.</p>}
+    </section>}
     <p className="reader-translation"><span className="reader-ayah-number">{thematic ? `${ayah.surah}:${ayah.ayah}` : `${ayah.ayah}.`}</span>{' '}{clean(ayah.translation)}</p>
+    {saadi && <section className="reader-tafsir" aria-label="Русский тафсир Саади">
+      {saadi.russian ? clean(saadi.russian).split(/\n\s*\n/).map((text, index) => <p key={index}>{text}</p>)
+        : saadiSeeId ? <p><a href={`#quran-ayah-${saadiSeeId}`} onClick={event => onJump?.(event, saadiSeeId)}>{saadi.russianRange ? `Общий комментарий под аятом ${saadi.russianSee}` : `См. комментарий к ${saadi.russianSee}`}</a>.</p>
+        : <p className="reader-source">В русской базе нет отдельной записи для этого аята.</p>}
+    </section>}
     <div className="reader-ayah-actions">
-      <button type="button" className="reader-ayah-action" title="Тафсир Саади" aria-label="Тафсир Саади" aria-expanded={open} aria-controls={tafsirId} onClick={() => setOpen(value => !value)}><BookOpen size={17} aria-hidden="true" /></button>
+      {!saadi && <button type="button" className="reader-ayah-action" title="Тафсир Саади" aria-label="Тафсир Саади" aria-expanded={open} aria-controls={tafsirId} onClick={() => setOpen(value => !value)}><BookOpen size={17} aria-hidden="true" /></button>}
       <button type="button" className="reader-ayah-action" title={playLabel} aria-label={`${playLabel} ${ayah.surah}:${ayah.ayah}`} onClick={() => audio.toggle(ayah)}>
         {active && audio.loading ? <LoaderCircle className="reader-spin" size={17} aria-hidden="true" /> : active && audio.playing ? <Pause size={17} aria-hidden="true" /> : <Play size={17} aria-hidden="true" />}
       </button>
@@ -42,12 +53,12 @@ export default function QuranAyah({ ayah, showArabic, alwaysTafsir, audio }: { a
       <span className="sr-only" role="status">{copyState === 'copied' ? 'Аят скопирован' : copyState === 'error' ? 'Не удалось скопировать аят' : ''}</span>
     </div>
     {active && audio.error && <p className="reader-audio-error" role="alert">{audio.error}</p>}
-    {!thematic && !!ayah.relatedTopics?.total && <details className="reader-related-topics">
+    {!saadi && !thematic && !!ayah.relatedTopics?.total && <details className="reader-related-topics">
       <summary>Связанные темы ({ayah.relatedTopics.total})</summary>
       {ayah.relatedTopics.items.map(topic => <p key={topic.item_id}><a href={topic.href}>{topic.title}: {topic.description}</a></p>)}
       <a href={`/quran/topics?q=${ayah.surah}:${ayah.ayah}`}>Все связи аята в указателе</a>
     </details>}
-    {open && <section id={tafsirId} className="reader-tafsir" aria-label={`Тафсир Саади к аяту ${ayah.surah}:${ayah.ayah}`}>
+    {!saadi && open && <section id={tafsirId} className="reader-tafsir" aria-label={`Тафсир Саади к аяту ${ayah.surah}:${ayah.ayah}`}>
       {ayah.tafsir ? clean(ayah.tafsir).split(/\n\s*\n/).filter(Boolean).map((paragraph, i) => <p key={i}>{paragraph}</p>) : <p className="reader-source">В локальной базе нет отдельного русского толкования этого аята.</p>}
     </section>}
     {thematic && <section className="reader-thematic-note" aria-label="Пояснение связи аята с темой">

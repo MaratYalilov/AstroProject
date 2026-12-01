@@ -37,8 +37,8 @@
           "path": "src/data/quran-kuliev-ru.json",
           "edition_id": "ru.kuliev",
           "purpose": "Перевод Кулиева — источник русских цитат.",
-          "sha256": "c127c5bca1df7239fc541d44dd6339362c0336bfd08fe2404004e0e697f5ec78",
-          "previous_sha256": "24db3ffa5f9affea7f7555646fdb34b1f9a9bd65f3c4bcdaf9fa7be3cb1f0797"
+          "sha256": "8ae2d51c0a79659f37b1ccb7beeb40b39e929697c9abc208ac944159ea625f75",
+          "previous_sha256": "c127c5bca1df7239fc541d44dd6339362c0336bfd08fe2404004e0e697f5ec78"
         },
         "qcf": {
           "path": "src/data/quran-qcf-v2.json",
@@ -61,6 +61,14 @@
             "https://ru.quranacademy.org/feedback/detail/517/"
           ],
           "previous_file_sha256": "24db3ffa5f9affea7f7555646fdb34b1f9a9bd65f3c4bcdaf9fa7be3cb1f0797"
+        },
+        {
+          "verse_key": "6:86",
+          "date": "2026-11-16",
+          "original_text": "Альяcу",
+          "corrected_text": "Альясу",
+          "note": "Исправлена опечатка: латинская c заменена кириллической с.",
+          "previous_file_sha256": "c127c5bca1df7239fc541d44dd6339362c0336bfd08fe2404004e0e697f5ec78"
         }
       ]
     },
@@ -122875,7 +122883,7 @@
           ],
           "verse_notes": {
             "4:119": {
-              "explanation": "В речи дьявола упомянуто обрезание скотских ушей как часть осуждённого искажения, не разрешённое служение.",
+              "explanation": "В речи дьявола упомянуто обрезание ушей скота как часть осуждённого искажения, не разрешённое служение.",
               "key_phrase": {
                 "text": "обрезать уши у скотины",
                 "language": "ru",
