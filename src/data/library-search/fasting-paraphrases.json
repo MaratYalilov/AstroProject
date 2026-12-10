@@ -324,7 +324,7 @@
       }
     ],
     "resources": [
-      "http://localhost:4321/library/topics?topic=moon-sighting",
+      "http://localhost:4321/library/topics/nachalo-posta-po-nablyudeniyu-novoy-luny",
       "http://localhost:4321/quran/read/surah/2-al-bakara#quran-ayah-2-187"
     ]
   },

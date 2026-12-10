@@ -103,7 +103,7 @@
           "source": "Указатель Корана"
         },
         {
-          "href": "/library/topics?topic=jau-7134-section",
+          "href": "/library/topics/dostoinstva-posta",
           "title": "Достоинства поста",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -355,7 +355,7 @@
           "source": "Коран"
         },
         {
-          "href": "/library/topics?topic=jau-6857-entry",
+          "href": "/library/topics/dostoinstva-mesyatsa-ramadan",
           "title": "Достоинства месяца Рамадан",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -576,7 +576,7 @@
           "source": "Коран"
         },
         {
-          "href": "/library/topics?topic=moon-sighting",
+          "href": "/library/topics/nachalo-posta-po-nablyudeniyu-novoy-luny",
           "title": "Начало поста по наблюдению новой луны",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -624,7 +624,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=month-29-days",
+          "href": "/library/topics/kogda-lunnyy-mesyats-dlitsya-29-dney",
           "title": "Когда лунный месяц длится 29 дней",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -692,7 +692,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=different-places",
+          "href": "/library/topics/razlichiya-mezhdu-stranami-v-nablyudenii-novoy-luny",
           "title": "Различия между странами в наблюдении новой луны",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -736,7 +736,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=estimating-dates",
+          "href": "/library/topics/opredelenie-nachala-i-kontsa-posta-pri-neopredelyonnosti",
           "title": "Определение начала и конца поста при неопределённости",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -778,13 +778,13 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=one-witness",
+          "href": "/library/topics/nachalo-posta-po-svidetelstvu-odnogo-cheloveka-o-novoy-lune",
           "title": "Начало поста по свидетельству одного человека о новой луне",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
         },
         {
-          "href": "/library/topics?topic=two-witnesses",
+          "href": "/library/topics/svidetelstvo-dvukh-chelovek-o-novoy-lune-i-srokakh-posta",
           "title": "Свидетельство двух человек о новой луне и сроках поста",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -850,13 +850,13 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=doubt-day",
+          "href": "/library/topics/post-v-den-somneniya",
           "title": "Пост в день сомнения",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
         },
         {
-          "href": "/library/topics?topic=end-of-shaban",
+          "href": "/library/topics/post-v-poslednie-dni-shaabana",
           "title": "Пост в последние дни Шаабана",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -930,7 +930,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=required-intention",
+          "href": "/library/topics/namerenie-na-obyazatelnyy-post",
           "title": "Намерение на обязательный пост",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -966,7 +966,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=voluntary-intention",
+          "href": "/library/topics/namerenie-na-dobrovolnyy-post",
           "title": "Намерение на добровольный пост",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -1014,7 +1014,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=suhoor-virtue",
+          "href": "/library/topics/sukhur-virtue",
           "title": "Побуждение к сухуру",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -1112,7 +1112,7 @@
           "source": "Коран"
         },
         {
-          "href": "/library/topics?topic=suhoor-time",
+          "href": "/library/topics/sukhur-time",
           "title": "Когда заканчивается сухур и почему его откладывают",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -1278,7 +1278,7 @@
           "source": "Коран"
         },
         {
-          "href": "/library/topics?topic=iftar-time",
+          "href": "/library/topics/razgovenie-iftar-time",
           "title": "Время ифтара (разговения)",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -1338,7 +1338,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=hasten-iftar",
+          "href": "/library/topics/pochemu-zhelatelno-speshit-s-iftarom",
           "title": "Почему желательно спешить с ифтаром",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -1380,7 +1380,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=iftar-food",
+          "href": "/library/topics/razgovenie-iftar-food",
           "title": "Чем начинать ифтар",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -1436,7 +1436,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=iftar-dua",
+          "href": "/library/topics/razgovenie-iftar-dua",
           "title": "Дуа при ифтаре (разговении)",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -1478,7 +1478,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=cloudy-day",
+          "href": "/library/topics/razgovenie-v-pasmurnyy-den",
           "title": "Разговение в пасмурный день",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -1571,13 +1571,13 @@
           "source": "Коран"
         },
         {
-          "href": "/library/topics?topic=travel-choice",
+          "href": "/library/topics/vybor-mezhdu-postom-i-razgoveniem-v-puti",
           "title": "Выбор между постом и разговением в пути",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
         },
         {
-          "href": "/library/topics?topic=travel-permission",
+          "href": "/library/topics/obshchaya-dozvolennost-razgoveniya-v-puti",
           "title": "Общая дозволенность разговения в пути",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -1648,13 +1648,13 @@
           "source": "Коран"
         },
         {
-          "href": "/library/topics?topic=travel-choice",
+          "href": "/library/topics/vybor-mezhdu-postom-i-razgoveniem-v-puti",
           "title": "Выбор между постом и разговением в пути",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
         },
         {
-          "href": "/library/topics?topic=travel-permission",
+          "href": "/library/topics/obshchaya-dozvolennost-razgoveniya-v-puti",
           "title": "Общая дозволенность разговения в пути",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -1734,7 +1734,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=travel-dislike-fasting",
+          "href": "/library/topics/o-dozvolennosti-razgoveniya-i-poritsanii-posta-v-puti",
           "title": "О дозволенности разговения и порицании поста в пути",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -1775,7 +1775,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=travel-departure",
+          "href": "/library/topics/soblyudenie-posta-v-den-otezda",
           "title": "Соблюдение поста в день отъезда",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -1817,7 +1817,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=travel-arrival",
+          "href": "/library/topics/soblyudenie-posta-v-den-vozvrashcheniya-iz-poezdki",
           "title": "Аль-Муватта имама Малика, т. 1, с. 296 («Джами’ аль-Усуль», № 4599)",
           "kind": "bibliography",
           "source": "Библиографическая запись"
@@ -1839,7 +1839,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=travel-distance",
+          "href": "/library/topics/rasstoyanie-poezdki-pri-kotorom-razreshaetsya-prervat-post",
           "title": "Расстояние поездки, при котором разрешается прервать пост",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -1880,7 +1880,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=travel-evening",
+          "href": "/library/topics/post-pri-vyezde-v-dorogu-vecherom",
           "title": "Пост при выезде в дорогу вечером",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -1916,7 +1916,7 @@
           "source": "Коран"
         },
         {
-          "href": "/library/topics?topic=ramadan-during-travel",
+          "href": "/library/topics/kogda-ramadan-zastayot-cheloveka-v-puti",
           "title": "Когда Рамадан застаёт человека в пути",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -2042,13 +2042,13 @@
           "source": "Указатель Корана"
         },
         {
-          "href": "/library/topics?topic=eating-forgetfully",
+          "href": "/library/topics/eda-i-pityo-po-zabyvchivosti-vo-vremya-posta",
           "title": "Еда и питьё по забывчивости во время поста",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
         },
         {
-          "href": "/library/topics?topic=kissing",
+          "href": "/library/topics/potselui-i-laski-vo-vremya-posta",
           "title": "Поцелуи и ласки во время поста",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -2073,7 +2073,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=eating-forgetfully",
+          "href": "/library/topics/eda-i-pityo-po-zabyvchivosti-vo-vremya-posta",
           "title": "Еда и питьё по забывчивости во время поста",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -2175,7 +2175,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=kissing",
+          "href": "/library/topics/potselui-i-laski-vo-vremya-posta",
           "title": "Поцелуи и ласки во время поста",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -2242,7 +2242,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=janabah",
+          "href": "/library/topics/post-v-sostoyanii-bolshogo-oskverneniya-dzhanaba",
           "title": "Пост в состоянии большого осквернения (джанаба)",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -2286,7 +2286,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=vomiting-cupping",
+          "href": "/library/topics/rvota-krovopuskanie-i-pollyutsiya-vo-vremya-posta",
           "title": "Рвота, кровопускание и поллюция во время поста",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -2349,7 +2349,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=siwak",
+          "href": "/library/topics/sivak-vo-vremya-posta",
           "title": "Сивак во время поста",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -2397,7 +2397,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=kohl",
+          "href": "/library/topics/surma-dlya-glaz-vo-vremya-posta",
           "title": "Сурьма для глаз во время поста",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -2453,7 +2453,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=vomiting-cupping",
+          "href": "/library/topics/rvota-krovopuskanie-i-pollyutsiya-vo-vremya-posta",
           "title": "Рвота, кровопускание и поллюция во время поста",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -2507,7 +2507,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=vomiting-cupping",
+          "href": "/library/topics/rvota-krovopuskanie-i-pollyutsiya-vo-vremya-posta",
           "title": "Рвота, кровопускание и поллюция во время поста",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -2575,7 +2575,7 @@
           "source": "Коран"
         },
         {
-          "href": "/library/topics?topic=guarding-tongue",
+          "href": "/library/topics/kak-berech-yazyk-vo-vremya-posta",
           "title": "Как беречь язык во время поста",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -2631,7 +2631,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=fasting-dua",
+          "href": "/library/topics/post-dua",
           "title": "Когда постящегося приглашают к еде",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -2769,7 +2769,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=wifes-fasting",
+          "href": "/library/topics/post-zheny-s-razresheniya-muzha",
           "title": "Пост жены с разрешения мужа",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -2859,13 +2859,13 @@
           "source": "Коран"
         },
         {
-          "href": "/library/topics?topic=travel-permission",
+          "href": "/library/topics/obshchaya-dozvolennost-razgoveniya-v-puti",
           "title": "Общая дозволенность разговения в пути",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
         },
         {
-          "href": "/library/topics?topic=delayed-make-up",
+          "href": "/library/topics/mozhno-li-otlozhit-vospolnenie-posta",
           "title": "Можно ли отложить восполнение поста",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -2949,7 +2949,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=jau-5405-branch",
+          "href": "/library/topics/molitva-post-i-chtenie-korana-vo-vremya-menstruatsii",
           "title": "Молитва, пост и чтение Корана во время менструации",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -3013,7 +3013,7 @@
           "source": "Коран"
         },
         {
-          "href": "/library/topics?topic=delayed-make-up",
+          "href": "/library/topics/mozhno-li-otlozhit-vospolnenie-posta",
           "title": "Можно ли отложить восполнение поста",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -3046,7 +3046,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=consecutive-days",
+          "href": "/library/topics/nuzhno-li-vospolnyat-dni-posta-podryad",
           "title": "Аль-Муватта имама Малика, т. 1, с. 304 («Джами’ аль-Усуль», № 4604, 4605)",
           "kind": "bibliography",
           "source": "Библиографическая запись"
@@ -3066,7 +3066,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=delayed-make-up",
+          "href": "/library/topics/mozhno-li-otlozhit-vospolnenie-posta",
           "title": "Можно ли отложить восполнение поста",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -3174,7 +3174,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=deceased-fasting",
+          "href": "/library/topics/post-za-umershego",
           "title": "Пост за умершего",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -3234,7 +3234,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=breaking-warning",
+          "href": "/library/topics/strogoe-predosterezhenie-o-narushenii-posta",
           "title": "Строгое предостережение о нарушении поста",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -3264,7 +3264,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=expiation",
+          "href": "/library/topics/iskuplenie-za-narushenie-posta",
           "title": "Искупление за нарушение поста",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -3342,7 +3342,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=make-up-voluntary",
+          "href": "/library/topics/kak-vospolnit-propushchennye-dni-posta-voluntary",
           "title": "Восполнение добровольного поста",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -3414,25 +3414,25 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=eids-tashriq",
+          "href": "/library/topics/zapret-posta-v-prazdnichnye-dni-i-dni-tashrika",
           "title": "Запрет поста в праздничные дни и дни ташрика",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
         },
         {
-          "href": "/library/topics?topic=friday-saturday",
+          "href": "/library/topics/post-v-pyatnitsu-i-subbotu",
           "title": "Пост в пятницу и субботу",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
         },
         {
-          "href": "/library/topics?topic=white-days",
+          "href": "/library/topics/post-v-belye-dni-lunnogo-mesyatsa",
           "title": "Пост в белые дни лунного месяца",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
         },
         {
-          "href": "/library/topics?topic=general-voluntary",
+          "href": "/library/topics/dobrovolnyy-post-i-ego-dostoinstva",
           "title": "Добровольный пост и его достоинства",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -3534,7 +3534,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=perpetual-fasting",
+          "href": "/library/topics/post-kruglyy-god",
           "title": "Пост круглый год",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -3576,7 +3576,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=no-wisal",
+          "href": "/library/topics/otkaz-ot-posta-bez-nochnogo-razgoveniya",
           "title": "Отказ от поста без ночного разговения",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -3636,13 +3636,13 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=white-days",
+          "href": "/library/topics/post-v-belye-dni-lunnogo-mesyatsa",
           "title": "Пост в белые дни лунного месяца",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
         },
         {
-          "href": "/library/topics?topic=monthly-days",
+          "href": "/library/topics/post-v-zaranee-ne-ustanovlennye-dni-kazhdogo-mesyatsa",
           "title": "Пост в заранее не установленные дни каждого месяца",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -3696,7 +3696,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=weekdays",
+          "href": "/library/topics/post-po-dnyam-nedeli",
           "title": "Пост по дням недели",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -3738,7 +3738,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=weekdays",
+          "href": "/library/topics/post-po-dnyam-nedeli",
           "title": "Пост по дням недели",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -3762,7 +3762,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=friday-saturday",
+          "href": "/library/topics/post-v-pyatnitsu-i-subbotu",
           "title": "Пост в пятницу и субботу",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -3828,7 +3828,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=friday-saturday",
+          "href": "/library/topics/post-v-pyatnitsu-i-subbotu",
           "title": "Пост в пятницу и субботу",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -3912,7 +3912,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=rajab",
+          "href": "/library/topics/post-v-radzhabe",
           "title": "Пост в Раджабе",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -3936,13 +3936,13 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=shaban",
+          "href": "/library/topics/post-v-shaabane",
           "title": "Пост в Шаабане",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
         },
         {
-          "href": "/library/topics?topic=end-of-shaban",
+          "href": "/library/topics/post-v-poslednie-dni-shaabana",
           "title": "Пост в последние дни Шаабана",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -4014,7 +4014,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=jau-6868-entry",
+          "href": "/library/topics/noch-serediny-mesyatsa-sha-ban",
           "title": "Ночь середины месяца Ша‘бан",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -4044,7 +4044,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=shawwal",
+          "href": "/library/topics/shest-dney-posta-v-shavvale",
           "title": "Шесть дней поста в Шаввале",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -4104,7 +4104,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=dhul-hijjah",
+          "href": "/library/topics/post-v-pervye-devyat-dney-zul-khidzhzhi-vklyuchaya-den-arafa",
           "title": "Пост в первые девять дней зуль-хиджжи, включая день Арафа",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -4158,13 +4158,13 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=arafah",
+          "href": "/library/topics/post-v-den-arafata",
           "title": "Пост в день Арафата",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
         },
         {
-          "href": "/library/topics?topic=dhul-hijjah",
+          "href": "/library/topics/post-v-pervye-devyat-dney-zul-khidzhzhi-vklyuchaya-den-arafa",
           "title": "Пост в первые девять дней зуль-хиджжи, включая день Арафа",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -4271,7 +4271,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=ashura",
+          "href": "/library/topics/post-v-den-ashura",
           "title": "Пост в день Ашура",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -4379,7 +4379,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=eids-tashriq",
+          "href": "/library/topics/zapret-posta-v-prazdnichnye-dni-i-dni-tashrika",
           "title": "Запрет поста в праздничные дни и дни ташрика",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -4430,7 +4430,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=eids-tashriq",
+          "href": "/library/topics/zapret-posta-v-prazdnichnye-dni-i-dni-tashrika",
           "title": "Запрет поста в праздничные дни и дни ташрика",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -4472,7 +4472,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=jau-9136-entry",
+          "href": "/library/topics/obet-soblyudat-post",
           "title": "Обет соблюдать пост",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -4520,7 +4520,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=jau-9136-entry",
+          "href": "/library/topics/obet-soblyudat-post",
           "title": "Обет соблюдать пост",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -4688,7 +4688,7 @@
           "source": "Указатель Корана"
         },
         {
-          "href": "/library/topics?topic=jau-5821-section",
+          "href": "/library/topics/iskuplenie-za-zikhar-i-ego-razmer",
           "title": "Искупление за зихар и его размер",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -4800,13 +4800,13 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=jau-4215-section",
+          "href": "/library/topics/nochnaya-molitva-v-ramadan-taravikh-namaz",
           "title": "Ночная молитва в Рамадан",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
         },
         {
-          "href": "/library/topics?topic=jau-7120-branch",
+          "href": "/library/topics/dostoinstvo-nochnoy-molitvy-v-ramadan",
           "title": "Достоинство ночной молитвы в Рамадан",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -5102,49 +5102,49 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=jau-6839-entry",
+          "href": "/library/topics/kogda-iskat-noch-predopredeleniya",
           "title": "Когда искать Ночь предопределения",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
         },
         {
-          "href": "/library/topics?topic=jau-6842-entry",
+          "href": "/library/topics/noch-predopredeleniya-v-soobshcheniyakh-o-21-y-nochi-ramadana",
           "title": "Ночь предопределения в сообщениях о 21-й ночи Рамадана",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
         },
         {
-          "href": "/library/topics?topic=jau-6843-entry",
+          "href": "/library/topics/noch-predopredeleniya-v-soobshcheniyakh-o-22-y-nochi-ramadana",
           "title": "Ночь предопределения в сообщениях о 22-й ночи Рамадана",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
         },
         {
-          "href": "/library/topics?topic=jau-6844-entry",
+          "href": "/library/topics/noch-predopredeleniya-v-soobshcheniyakh-o-23-y-nochi-ramadana",
           "title": "Ночь предопределения в сообщениях о 23-й ночи Рамадана",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
         },
         {
-          "href": "/library/topics?topic=jau-6846-entry",
+          "href": "/library/topics/noch-predopredeleniya-v-soobshcheniyakh-o-24-y-nochi-ramadana",
           "title": "Ночь предопределения в сообщениях о 24-й ночи Рамадана",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
         },
         {
-          "href": "/library/topics?topic=jau-6847-entry",
+          "href": "/library/topics/noch-predopredeleniya-v-soobshcheniyakh-o-27-y-nochi-ramadana",
           "title": "Ночь предопределения в сообщениях о 27-й ночи Рамадана",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
         },
         {
-          "href": "/library/topics?topic=jau-6849-entry",
+          "href": "/library/topics/khadisy-o-neskolkikh-nochakh-ramadana",
           "title": "Хадисы о нескольких ночах Рамадана",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
         },
         {
-          "href": "/library/topics?topic=jau-6854-entry",
+          "href": "/library/topics/poisk-nochi-predopredeleniya-bez-ukazaniya-tochnoy-daty",
           "title": "Поиск Ночи предопределения без указания точной даты",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -5234,7 +5234,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=jau-2333-section",
+          "href": "/library/topics/molby-v-den-arafata-i-v-noch-predopredeleniya",
           "title": "Мольбы в день Арафата и в Ночь предопределения",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -5264,7 +5264,7 @@
           "source": "Коран"
         },
         {
-          "href": "/library/topics?topic=jau-119-book",
+          "href": "/library/topics/itikaf-v-mecheti-uedinenie-dlya-pokloneniya",
           "title": "Итикаф в мечети (уединение для поклонения)",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -5604,7 +5604,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=jau-2727-chapter",
+          "href": "/library/topics/zakyat-al-fitr-v-kontse-ramadana",
           "title": "Закят аль-фитр в конце Рамадана",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -5824,13 +5824,13 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=jau-4256-branch",
+          "href": "/library/topics/eda-pered-vykhodom-i-put-peshkom-na-prazdnichnuyu-molitvu",
           "title": "Еда перед выходом и путь пешком на праздничную молитву",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
         },
         {
-          "href": "/library/topics?topic=jau-6861-entry",
+          "href": "/library/topics/dostoinstva-prazdnichnykh-dney-uraza-bayram-i-kurban-bayram",
           "title": "Достоинства праздничных дней Ураза-байрам и Курбан-байрам",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -5911,55 +5911,55 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=jau-4227-branch",
+          "href": "/library/topics/chislo-rakaatov-v-prazdnichnoy-molitve",
           "title": "Число ракаатов в праздничной молитве",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
         },
         {
-          "href": "/library/topics?topic=jau-4230-branch",
+          "href": "/library/topics/chislo-takbirov-v-prazdnichnoy-molitve",
           "title": "Число такбиров в праздничной молитве",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
         },
         {
-          "href": "/library/topics?topic=jau-4235-branch",
+          "href": "/library/topics/vremya-i-mesto-prazdnichnoy-molitvy",
           "title": "Время и место праздничной молитвы",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
         },
         {
-          "href": "/library/topics?topic=jau-4237-branch",
+          "href": "/library/topics/azan-i-ikama-v-prazdnichnyy-namaz",
           "title": "Азан и икама в праздничный намаз",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
         },
         {
-          "href": "/library/topics?topic=jau-4239-branch",
+          "href": "/library/topics/prazdnichnaya-propoved-i-sovershenie-molitvy-pered-ney",
           "title": "Праздничная проповедь и совершение молитвы перед ней",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
         },
         {
-          "href": "/library/topics?topic=jau-4251-branch",
+          "href": "/library/topics/chtenie-korana-v-prazdnichnoy-molitve",
           "title": "Чтение Корана в праздничной молитве",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
         },
         {
-          "href": "/library/topics?topic=jau-4253-branch",
+          "href": "/library/topics/prazdnichnaya-i-pyatnichnaya-molitvy-v-odin-den",
           "title": "Праздничная и пятничная молитвы в один день",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
         },
         {
-          "href": "/library/topics?topic=jau-4263-branch",
+          "href": "/library/topics/uchastie-zhenshchin-v-prazdnichnoy-molitve",
           "title": "Участие женщин в праздничной молитве",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
         },
         {
-          "href": "/library/topics?topic=jau-4264-branch",
+          "href": "/library/topics/pregrada-pered-molyashchimsya-vremya-prazdnichnogo-namaza-i-molitva-doma-s-semyoy",
           "title": "Преграда перед молящимся, время праздничного намаза и молитва дома с семьёй",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -6039,13 +6039,13 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=jau-4007-section",
+          "href": "/library/topics/kak-sokrashchat-namaz-v-puti-kasr",
           "title": "Как сокращать намаз в пути (каср)",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
         },
         {
-          "href": "/library/topics?topic=jau-4031-branch",
+          "href": "/library/topics/obedinenie-molitv-v-puti",
           "title": "Объединение молитв в пути",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -6075,7 +6075,7 @@
           "source": "Урок"
         },
         {
-          "href": "/library/topics?topic=jau-4007-chapter",
+          "href": "/library/topics/namaz-putnika",
           "title": "Намаз путника",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -6114,7 +6114,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=moon-sighting",
+          "href": "/library/topics/nachalo-posta-po-nablyudeniyu-novoy-luny",
           "title": "Начало поста по наблюдению новой луны",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -6250,7 +6250,7 @@
           "source": "Ат-Тирмизи"
         },
         {
-          "href": "/library/topics?topic=jau-4007-branch",
+          "href": "/library/topics/na-kakom-rasstoyanii-i-s-kakogo-momenta-mozhno-sokrashchat-molitvu",
           "title": "Расстояние и начало сокращения",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -6327,7 +6327,7 @@
           "source": "Муслим"
         },
         {
-          "href": "/library/topics?topic=jau-4007-branch",
+          "href": "/library/topics/na-kakom-rasstoyanii-i-s-kakogo-momenta-mozhno-sokrashchat-molitvu",
           "title": "На каком расстоянии и с какого момента можно сокращать молитву",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -6382,7 +6382,7 @@
           "source": "Ат-Тирмизи"
         },
         {
-          "href": "/library/topics?topic=jau-4014-branch",
+          "href": "/library/topics/sokrashchenie-molitvy-vo-vremya-ostanovki-v-puti",
           "title": "Сокращение во время остановки",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -6460,7 +6460,7 @@
           "source": "Абу Дауд"
         },
         {
-          "href": "/library/topics?topic=jau-4028-branch",
+          "href": "/library/topics/putnik-za-mestnym-imamom-i-mestnyy-zhitel-za-imamom-putnikom",
           "title": "Путник за местным имамом и местный житель за имамом-путником",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -6692,7 +6692,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=jau-4031-branch",
+          "href": "/library/topics/obedinenie-molitv-v-puti",
           "title": "Объединение молитв в пути",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -6722,7 +6722,7 @@
           "source": "Ат-Тирмизи"
         },
         {
-          "href": "/library/topics?topic=jau-4031-section",
+          "href": "/library/topics/kogda-mozhno-obedinyat-dva-namaza",
           "title": "Когда можно объединять два намаза",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -6920,7 +6920,7 @@
           "source": "Аль-Бухари"
         },
         {
-          "href": "/library/topics?topic=jau-4047-section",
+          "href": "/library/topics/dopolnitelnye-molitvy-v-puti",
           "title": "Дополнительные молитвы в пути",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -7027,7 +7027,7 @@
           "source": "Абу Дауд"
         },
         {
-          "href": "/library/topics?topic=jau-4026-branch",
+          "href": "/library/topics/sovershenie-polnoy-molitvy-vo-vremya-ostanovki-v-puti",
           "title": "Совершение полной молитвы во время остановки в пути",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -7053,7 +7053,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=jau-4051-entry",
+          "href": "/library/topics/sokrashchenie-i-sovershenie-namaza-polnostyu-v-poezdke",
           "title": "Сокращение и совершение намаза полностью в поездке",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -7240,7 +7240,7 @@
           "source": "Ат-Тирмизи"
         },
         {
-          "href": "/library/topics?topic=jau-4039-branch",
+          "href": "/library/topics/obedinenie-molitv-v-muzdalife",
           "title": "Объединение молитв в Муздалифе",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -7370,7 +7370,7 @@
           "source": "Ат-Тирмизи"
         },
         {
-          "href": "/library/topics?topic=jau-4044-branch",
+          "href": "/library/topics/obedinenie-molitv-vne-poezdki",
           "title": "Объединение молитв вне поездки",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -7616,7 +7616,7 @@
           "source": "Ат-Тирмизи"
         },
         {
-          "href": "/library/topics?topic=jau-4047-section",
+          "href": "/library/topics/dopolnitelnye-molitvy-v-puti",
           "title": "Дополнительные молитвы в пути",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -7845,7 +7845,7 @@
           "source": "Абу Дауд"
         },
         {
-          "href": "/library/topics?topic=jau-3029-subject",
+          "href": "/library/topics/dva-rakaata-po-vozvrashchenii-iz-poezdki",
           "title": "Два ракаата по возвращении из поездки",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -7863,7 +7863,7 @@
           "source": "Аль-Бухари"
         },
         {
-          "href": "/library/topics?topic=jau-4353-section",
+          "href": "/library/topics/dopolnitelnye-molitvy-v-mecheti-i-po-otdelnym-povodam",
           "title": "Дополнительные молитвы в мечети и по отдельным поводам",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -8036,7 +8036,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=jau-1966-book",
+          "href": "/library/topics/alchnost",
           "title": "Алчность",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -8168,7 +8168,7 @@
           "source": "Ат-Тирмизи"
         },
         {
-          "href": "/library/topics?topic=jau-1966-book",
+          "href": "/library/topics/alchnost",
           "title": "Алчность",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -8196,7 +8196,7 @@
           "source": "Ат-Тирмизи"
         },
         {
-          "href": "/library/topics?topic=jau-1966-book",
+          "href": "/library/topics/alchnost",
           "title": "Алчность",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -8285,7 +8285,7 @@
           "source": "Ат-Тирмизи"
         },
         {
-          "href": "/library/topics?topic=jau-1966-book",
+          "href": "/library/topics/alchnost",
           "title": "Алчность",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -8547,7 +8547,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=jau-102-book",
+          "href": "/library/topics/amanat-i-otvetstvennost-za-doverennoe",
           "title": "Аманат и ответственность за доверенное",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -8648,7 +8648,7 @@
           "source": "Ат-Тирмизи"
         },
         {
-          "href": "/library/topics?topic=jau-102-book",
+          "href": "/library/topics/amanat-i-otvetstvennost-za-doverennoe",
           "title": "Аманат и ответственность за доверенное",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -8694,7 +8694,7 @@
           "source": "Аль-Бухари"
         },
         {
-          "href": "/library/topics?topic=jau-102-book",
+          "href": "/library/topics/amanat-i-otvetstvennost-za-doverennoe",
           "title": "Аманат и ответственность за доверенное",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -8801,7 +8801,7 @@
           "source": "Ат-Тирмизи"
         },
         {
-          "href": "/library/topics?topic=jau-102-book",
+          "href": "/library/topics/amanat-i-otvetstvennost-za-doverennoe",
           "title": "Аманат и ответственность за доверенное",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -8849,7 +8849,7 @@
           "source": "Абу Дауд"
         },
         {
-          "href": "/library/topics?topic=jau-102-book",
+          "href": "/library/topics/amanat-i-otvetstvennost-za-doverennoe",
           "title": "Аманат и ответственность за доверенное",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -8919,7 +8919,7 @@
           "source": "Абу Дауд"
         },
         {
-          "href": "/library/topics?topic=jau-102-book",
+          "href": "/library/topics/amanat-i-otvetstvennost-za-doverennoe",
           "title": "Аманат и ответственность за доверенное",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -9248,7 +9248,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=jau-188-book",
+          "href": "/library/topics/blagie-dela",
           "title": "Благие дела",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -9306,7 +9306,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=jau-188-chapter",
+          "href": "/library/topics/pochitanie-roditeley",
           "title": "Почитание родителей",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -9449,7 +9449,7 @@
           "source": "Абу Дауд"
         },
         {
-          "href": "/library/topics?topic=jau-188-chapter",
+          "href": "/library/topics/pochitanie-roditeley",
           "title": "Почитание родителей",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -9483,7 +9483,7 @@
           "source": "Абу Дауд"
         },
         {
-          "href": "/library/topics?topic=jau-188-chapter",
+          "href": "/library/topics/pochitanie-roditeley",
           "title": "Почитание родителей",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -9540,7 +9540,7 @@
           "source": "Коран"
         },
         {
-          "href": "/library/topics?topic=jau-188-chapter",
+          "href": "/library/topics/pochitanie-roditeley",
           "title": "Почитание родителей",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -9590,7 +9590,7 @@
           "source": "Ат-Тирмизи"
         },
         {
-          "href": "/library/topics?topic=jau-188-chapter",
+          "href": "/library/topics/pochitanie-roditeley",
           "title": "Почитание родителей",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -9623,7 +9623,7 @@
           "source": "Ат-Тирмизи"
         },
         {
-          "href": "/library/topics?topic=jau-188-chapter",
+          "href": "/library/topics/pochitanie-roditeley",
           "title": "Почитание родителей",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -9723,7 +9723,7 @@
           "source": "Абу Дауд"
         },
         {
-          "href": "/library/topics?topic=jau-188-chapter",
+          "href": "/library/topics/pochitanie-roditeley",
           "title": "Почитание родителей",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -9746,7 +9746,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=jau-188-chapter",
+          "href": "/library/topics/pochitanie-roditeley",
           "title": "Почитание родителей",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -9797,7 +9797,7 @@
           "source": "Ат-Тирмизи"
         },
         {
-          "href": "/library/topics?topic=jau-188-chapter",
+          "href": "/library/topics/pochitanie-roditeley",
           "title": "Почитание родителей",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -9826,7 +9826,7 @@
           "source": "Ат-Тирмизи"
         },
         {
-          "href": "/library/topics?topic=jau-188-chapter",
+          "href": "/library/topics/pochitanie-roditeley",
           "title": "Почитание родителей",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -9912,7 +9912,7 @@
           "source": "Ат-Тирмизи"
         },
         {
-          "href": "/library/topics?topic=jau-188-chapter",
+          "href": "/library/topics/pochitanie-roditeley",
           "title": "Почитание родителей",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -10050,7 +10050,7 @@
           "source": "Ат-Тирмизи"
         },
         {
-          "href": "/library/topics?topic=jau-188-chapter",
+          "href": "/library/topics/pochitanie-roditeley",
           "title": "Почитание родителей",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -10090,7 +10090,7 @@
           "source": "Ат-Тирмизи"
         },
         {
-          "href": "/library/topics?topic=jau-188-chapter",
+          "href": "/library/topics/pochitanie-roditeley",
           "title": "Почитание родителей",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -10123,7 +10123,7 @@
           "source": "Абу Дауд"
         },
         {
-          "href": "/library/topics?topic=jau-188-chapter",
+          "href": "/library/topics/pochitanie-roditeley",
           "title": "Почитание родителей",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -10200,7 +10200,7 @@
           "source": "Ат-Тирмизи"
         },
         {
-          "href": "/library/topics?topic=jau-188-chapter",
+          "href": "/library/topics/pochitanie-roditeley",
           "title": "Почитание родителей",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -10240,7 +10240,7 @@
           "source": "Абу Дауд"
         },
         {
-          "href": "/library/topics?topic=jau-188-chapter",
+          "href": "/library/topics/pochitanie-roditeley",
           "title": "Почитание родителей",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -10275,7 +10275,7 @@
           "source": "Муслим"
         },
         {
-          "href": "/library/topics?topic=jau-188-chapter",
+          "href": "/library/topics/pochitanie-roditeley",
           "title": "Почитание родителей",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -10326,7 +10326,7 @@
           "source": "Муслим"
         },
         {
-          "href": "/library/topics?topic=jau-188-chapter",
+          "href": "/library/topics/pochitanie-roditeley",
           "title": "Почитание родителей",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -10390,7 +10390,7 @@
           "source": "Ат-Тирмизи"
         },
         {
-          "href": "/library/topics?topic=jau-211-chapter",
+          "href": "/library/topics/dobroe-otnoshenie-k-detyam-i-rodstvennikam",
           "title": "Доброе отношение к детям и родственникам",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -10461,7 +10461,7 @@
           "source": "Ат-Тирмизи"
         },
         {
-          "href": "/library/topics?topic=jau-211-chapter",
+          "href": "/library/topics/dobroe-otnoshenie-k-detyam-i-rodstvennikam",
           "title": "Доброе отношение к детям и родственникам",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -10501,7 +10501,7 @@
           "source": "Абу Дауд"
         },
         {
-          "href": "/library/topics?topic=jau-211-chapter",
+          "href": "/library/topics/dobroe-otnoshenie-k-detyam-i-rodstvennikam",
           "title": "Доброе отношение к детям и родственникам",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -10534,7 +10534,7 @@
           "source": "Абу Дауд"
         },
         {
-          "href": "/library/topics?topic=jau-211-chapter",
+          "href": "/library/topics/dobroe-otnoshenie-k-detyam-i-rodstvennikam",
           "title": "Доброе отношение к детям и родственникам",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -10561,7 +10561,7 @@
           "source": "Ат-Тирмизи"
         },
         {
-          "href": "/library/topics?topic=jau-211-chapter",
+          "href": "/library/topics/dobroe-otnoshenie-k-detyam-i-rodstvennikam",
           "title": "Доброе отношение к детям и родственникам",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -10593,7 +10593,7 @@
           "source": "Абу Дауд"
         },
         {
-          "href": "/library/topics?topic=jau-211-chapter",
+          "href": "/library/topics/dobroe-otnoshenie-k-detyam-i-rodstvennikam",
           "title": "Доброе отношение к детям и родственникам",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -10632,7 +10632,7 @@
           "source": "Ат-Тирмизи"
         },
         {
-          "href": "/library/topics?topic=jau-211-chapter",
+          "href": "/library/topics/dobroe-otnoshenie-k-detyam-i-rodstvennikam",
           "title": "Доброе отношение к детям и родственникам",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -10659,7 +10659,7 @@
           "source": "Ат-Тирмизи"
         },
         {
-          "href": "/library/topics?topic=jau-211-chapter",
+          "href": "/library/topics/dobroe-otnoshenie-k-detyam-i-rodstvennikam",
           "title": "Доброе отношение к детям и родственникам",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -10681,7 +10681,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=jau-221-chapter",
+          "href": "/library/topics/dobroe-otnoshenie-k-sirotam",
           "title": "Доброе отношение к сиротам",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -10791,7 +10791,7 @@
           "source": "Ат-Тирмизи"
         },
         {
-          "href": "/library/topics?topic=jau-221-chapter",
+          "href": "/library/topics/dobroe-otnoshenie-k-sirotam",
           "title": "Доброе отношение к сиротам",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -10829,7 +10829,7 @@
           "source": "Ат-Тирмизи"
         },
         {
-          "href": "/library/topics?topic=jau-221-chapter",
+          "href": "/library/topics/dobroe-otnoshenie-k-sirotam",
           "title": "Доброе отношение к сиротам",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -10904,7 +10904,7 @@
           "source": "Ат-Тирмизи"
         },
         {
-          "href": "/library/topics?topic=jau-224-chapter",
+          "href": "/library/topics/ustranenie-prepyatstviy-i-vreda-s-dorogi",
           "title": "Устранение препятствий и вреда с дороги",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -10964,7 +10964,7 @@
           "source": "Муслим"
         },
         {
-          "href": "/library/topics?topic=jau-224-chapter",
+          "href": "/library/topics/ustranenie-prepyatstviy-i-vreda-s-dorogi",
           "title": "Устранение препятствий и вреда с дороги",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -11015,7 +11015,7 @@
           "source": "Ат-Тирмизи"
         },
         {
-          "href": "/library/topics?topic=jau-227-chapter",
+          "href": "/library/topics/pomoshch-nuzhdayushchimsya-i-drugie-povsednevnye-blagie-dela",
           "title": "Помощь нуждающимся и другие повседневные благие дела",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -11072,7 +11072,7 @@
           "source": "Абу Дауд"
         },
         {
-          "href": "/library/topics?topic=jau-227-chapter",
+          "href": "/library/topics/pomoshch-nuzhdayushchimsya-i-drugie-povsednevnye-blagie-dela",
           "title": "Помощь нуждающимся и другие повседневные благие дела",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -11117,7 +11117,7 @@
           "source": "Муслим"
         },
         {
-          "href": "/library/topics?topic=jau-227-chapter",
+          "href": "/library/topics/pomoshch-nuzhdayushchimsya-i-drugie-povsednevnye-blagie-dela",
           "title": "Помощь нуждающимся и другие повседневные благие дела",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -11169,7 +11169,7 @@
           "source": "Муслим"
         },
         {
-          "href": "/library/topics?topic=jau-227-chapter",
+          "href": "/library/topics/pomoshch-nuzhdayushchimsya-i-drugie-povsednevnye-blagie-dela",
           "title": "Помощь нуждающимся и другие повседневные благие дела",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -11202,7 +11202,7 @@
           "source": "Муслим"
         },
         {
-          "href": "/library/topics?topic=jau-227-chapter",
+          "href": "/library/topics/pomoshch-nuzhdayushchimsya-i-drugie-povsednevnye-blagie-dela",
           "title": "Помощь нуждающимся и другие повседневные благие дела",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -11247,7 +11247,7 @@
           "source": "Ат-Тирмизи"
         },
         {
-          "href": "/library/topics?topic=jau-227-chapter",
+          "href": "/library/topics/pomoshch-nuzhdayushchimsya-i-drugie-povsednevnye-blagie-dela",
           "title": "Помощь нуждающимся и другие повседневные благие дела",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -11280,7 +11280,7 @@
           "source": "Муслим"
         },
         {
-          "href": "/library/topics?topic=jau-227-chapter",
+          "href": "/library/topics/pomoshch-nuzhdayushchimsya-i-drugie-povsednevnye-blagie-dela",
           "title": "Помощь нуждающимся и другие повседневные благие дела",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -11313,7 +11313,7 @@
           "source": "Муслим"
         },
         {
-          "href": "/library/topics?topic=jau-227-chapter",
+          "href": "/library/topics/pomoshch-nuzhdayushchimsya-i-drugie-povsednevnye-blagie-dela",
           "title": "Помощь нуждающимся и другие повседневные благие дела",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -11340,7 +11340,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=jau-8941-book",
+          "href": "/library/topics/brak",
           "title": "Брак",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -11413,7 +11413,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=jau-8941-chapter",
+          "href": "/library/topics/vvodnye-glavy-o-brake",
           "title": "Вводные главы о браке",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -11468,7 +11468,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=jau-8941-section",
+          "href": "/library/topics/braki-proroka-i-ego-zhyony",
           "title": "Браки Пророка и его жёны",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -11536,7 +11536,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=jau-8941-section",
+          "href": "/library/topics/braki-proroka-i-ego-zhyony",
           "title": "Браки Пророка и его жёны",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -11592,7 +11592,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=jau-8941-section",
+          "href": "/library/topics/braki-proroka-i-ego-zhyony",
           "title": "Браки Пророка и его жёны",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -11618,7 +11618,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=jau-8945-entry",
+          "href": "/library/topics/khafsa",
           "title": "Хафса",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -11663,7 +11663,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=jau-8945-entry",
+          "href": "/library/topics/khafsa",
           "title": "Хафса",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -11695,7 +11695,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=jau-8947-entry",
+          "href": "/library/topics/umm-salama",
           "title": "Умм Салама",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -11727,7 +11727,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=jau-8948-entry",
+          "href": "/library/topics/zaynab-bint-dzhakhsh",
           "title": "Зайнаб бинт Джахш",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -11807,7 +11807,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=jau-8949-entry",
+          "href": "/library/topics/umm-khabiba-bint-abi-sufyan",
           "title": "Умм Хабиба бинт Аби Суфьян",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -11852,7 +11852,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=jau-8950-entry",
+          "href": "/library/topics/safiya",
           "title": "Сафия",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -11920,7 +11920,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=jau-8951-entry",
+          "href": "/library/topics/dzhuvayriya",
           "title": "Джувайрия",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -11952,7 +11952,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=jau-8952-entry",
+          "href": "/library/topics/doch-al-dzhauna",
           "title": "Дочь аль-Джауна",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -12008,7 +12008,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=jau-8955-entry",
+          "href": "/library/topics/brachnye-predlozheniya-proroku-i-reshenie-ego-zhyon-ostatsya-s-nim",
           "title": "Брачные предложения Пророку и решение его жён остаться с ним",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -12058,7 +12058,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=jau-8955-entry",
+          "href": "/library/topics/brachnye-predlozheniya-proroku-i-reshenie-ego-zhyon-ostatsya-s-nim",
           "title": "Брачные предложения Пророку и решение его жён остаться с ним",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -12144,7 +12144,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=jau-8959-section",
+          "href": "/library/topics/pobuzhdenie-k-braku",
           "title": "Побуждение к браку",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -12247,7 +12247,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=jau-8959-section",
+          "href": "/library/topics/pobuzhdenie-k-braku",
           "title": "Побуждение к браку",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -12304,7 +12304,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=jau-8959-section",
+          "href": "/library/topics/pobuzhdenie-k-braku",
           "title": "Побуждение к браку",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -12366,7 +12366,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=jau-8959-section",
+          "href": "/library/topics/pobuzhdenie-k-braku",
           "title": "Побуждение к браку",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -12434,7 +12434,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=jau-8959-section",
+          "href": "/library/topics/pobuzhdenie-k-braku",
           "title": "Побуждение к браку",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -12508,7 +12508,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=jau-8967-section",
+          "href": "/library/topics/svatovstvo-brachnaya-propoved-i-vzglyad-na-budushchuyu-suprugu",
           "title": "Сватовство, брачная проповедь и взгляд на будущую супругу",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -12585,7 +12585,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=jau-8967-section",
+          "href": "/library/topics/svatovstvo-brachnaya-propoved-i-vzglyad-na-budushchuyu-suprugu",
           "title": "Сватовство, брачная проповедь и взгляд на будущую супругу",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -12647,7 +12647,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=jau-8967-section",
+          "href": "/library/topics/svatovstvo-brachnaya-propoved-i-vzglyad-na-budushchuyu-suprugu",
           "title": "Сватовство, брачная проповедь и взгляд на будущую супругу",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -12705,7 +12705,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=jau-8975-section",
+          "href": "/library/topics/etiket-vstupleniya-v-brak",
           "title": "Этикет вступления в брак",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -12761,7 +12761,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=jau-8975-section",
+          "href": "/library/topics/etiket-vstupleniya-v-brak",
           "title": "Этикет вступления в брак",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -12793,7 +12793,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=jau-8975-section",
+          "href": "/library/topics/etiket-vstupleniya-v-brak",
           "title": "Этикет вступления в брак",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -12837,7 +12837,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=jau-8975-section",
+          "href": "/library/topics/etiket-vstupleniya-v-brak",
           "title": "Этикет вступления в брак",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -12905,7 +12905,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=jau-8975-section",
+          "href": "/library/topics/etiket-vstupleniya-v-brak",
           "title": "Этикет вступления в брак",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -12949,7 +12949,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=jau-8975-section",
+          "href": "/library/topics/etiket-vstupleniya-v-brak",
           "title": "Этикет вступления в брак",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -13005,7 +13005,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=jau-8986-chapter",
+          "href": "/library/topics/stolpy-braka",
           "title": "Столпы брака",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -13059,7 +13059,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=jau-8986-branch",
+          "href": "/library/topics/vremennyy-brak-muta",
           "title": "Временный брак (мутъа)",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -13164,7 +13164,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=jau-8994-branch",
+          "href": "/library/topics/vzaimnaya-vydacha-zamuzh-bez-brachnogo-dara-shigar-i-braki-do-islama",
           "title": "Взаимная выдача замуж без брачного дара (шигар) и браки до ислама",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -13232,7 +13232,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=jau-8994-branch",
+          "href": "/library/topics/vzaimnaya-vydacha-zamuzh-bez-brachnogo-dara-shigar-i-braki-do-islama",
           "title": "Взаимная выдача замуж без брачного дара (шигар) и браки до ислама",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -13278,7 +13278,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=jau-8994-branch",
+          "href": "/library/topics/vzaimnaya-vydacha-zamuzh-bez-brachnogo-dara-shigar-i-braki-do-islama",
           "title": "Взаимная выдача замуж без брачного дара (шигар) и браки до ислама",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -13317,7 +13317,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=jau-9001-branch",
+          "href": "/library/topics/uchastie-opekunov-i-svideteley-v-zaklyuchenii-braka",
           "title": "Участие опекунов и свидетелей в заключении брака",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -13368,7 +13368,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=jau-9001-branch",
+          "href": "/library/topics/uchastie-opekunov-i-svideteley-v-zaklyuchenii-braka",
           "title": "Участие опекунов и свидетелей в заключении брака",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -13417,7 +13417,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=jau-9001-branch",
+          "href": "/library/topics/uchastie-opekunov-i-svideteley-v-zaklyuchenii-braka",
           "title": "Участие опекунов и свидетелей в заключении брака",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -13474,7 +13474,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=jau-9008-branch",
+          "href": "/library/topics/soglasie-na-brak-i-zapret-prinuzhdeniya",
           "title": "Согласие на брак и запрет принуждения",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -13587,7 +13587,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=jau-9008-branch",
+          "href": "/library/topics/soglasie-na-brak-i-zapret-prinuzhdeniya",
           "title": "Согласие на брак и запрет принуждения",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -13656,7 +13656,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=jau-9016-branch",
+          "href": "/library/topics/sootvetstvie-zhenikha-i-nevesty-kafaa",
           "title": "Соответствие жениха и невесты (кафаа)",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -13760,7 +13760,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=jau-9022-chapter",
+          "href": "/library/topics/prepyatstviya-k-zaklyucheniyu-braka",
           "title": "Препятствия к заключению брака",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -13837,7 +13837,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=jau-9022-branch",
+          "href": "/library/topics/zapret-na-brak-po-krovnomu-rodstvu-ili-svoystvu",
           "title": "Запрет на брак по кровному родству или свойству",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -13930,7 +13930,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=jau-9022-branch",
+          "href": "/library/topics/zapret-na-brak-po-krovnomu-rodstvu-ili-svoystvu",
           "title": "Запрет на брак по кровному родству или свойству",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -13969,7 +13969,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=jau-9030-branch",
+          "href": "/library/topics/molochnoe-rodstvo-kak-prepyatstvie-k-braku",
           "title": "Молочное родство как препятствие к браку",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -14109,7 +14109,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=jau-9030-branch",
+          "href": "/library/topics/molochnoe-rodstvo-kak-prepyatstvie-k-braku",
           "title": "Молочное родство как препятствие к браку",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -14238,7 +14238,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=jau-9030-branch",
+          "href": "/library/topics/molochnoe-rodstvo-kak-prepyatstvie-k-braku",
           "title": "Молочное родство как препятствие к браку",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -14336,7 +14336,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=jau-9030-branch",
+          "href": "/library/topics/molochnoe-rodstvo-kak-prepyatstvie-k-braku",
           "title": "Молочное родство как препятствие к браку",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -14411,7 +14411,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=jau-9055-branch",
+          "href": "/library/topics/brak-odnovremenno-s-dvumya-rodstvennitsami",
           "title": "Брак одновременно с двумя родственницами",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -14521,7 +14521,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=jau-9060-branch",
+          "href": "/library/topics/brak-posle-okonchatelnogo-razvoda-i-podstavnoy-suprug-mukhallil",
           "title": "Брак после окончательного развода и подставной супруг (мухаллиль)",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -14609,7 +14609,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=jau-9060-branch",
+          "href": "/library/topics/brak-posle-okonchatelnogo-razvoda-i-podstavnoy-suprug-mukhallil",
           "title": "Брак после окончательного развода и подставной супруг (мухаллиль)",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -14659,7 +14659,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=jau-9066-branch",
+          "href": "/library/topics/drugie-prepyatstviya-k-zaklyucheniyu-braka",
           "title": "Другие препятствия к заключению брака",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -14717,7 +14717,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=jau-9066-branch",
+          "href": "/library/topics/drugie-prepyatstviya-k-zaklyucheniyu-braka",
           "title": "Другие препятствия к заключению брака",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -14762,7 +14762,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=jau-9070-section",
+          "href": "/library/topics/brak-zhenshchin-mnogobozhnits-i-obrashchenie-ikh-muzha-v-islam",
           "title": "Брак женщин-многобожниц и обращение их мужа в ислам",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -14837,7 +14837,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=jau-9070-section",
+          "href": "/library/topics/brak-zhenshchin-mnogobozhnits-i-obrashchenie-ikh-muzha-v-islam",
           "title": "Брак женщин-многобожниц и обращение их мужа в ислам",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -14893,7 +14893,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=jau-9075-chapter",
+          "href": "/library/topics/rastorzhenie-braka-otnosheniya-suprugov-i-drugie-pravila",
           "title": "Расторжение брака, отношения супругов и другие правила",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -14961,7 +14961,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=jau-9075-section",
+          "href": "/library/topics/v-kakikh-sluchayakh-brak-rastorgaetsya",
           "title": "В каких случаях брак расторгается",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -15006,7 +15006,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=jau-9075-section",
+          "href": "/library/topics/v-kakikh-sluchayakh-brak-rastorgaetsya",
           "title": "В каких случаях брак расторгается",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -15076,7 +15076,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=jau-9075-section",
+          "href": "/library/topics/v-kakikh-sluchayakh-brak-rastorgaetsya",
           "title": "В каких случаях брак расторгается",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -15126,7 +15126,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=jau-9089-section",
+          "href": "/library/topics/spravedlivoe-otnoshenie-k-zhyonam",
           "title": "Справедливое отношение к жёнам",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -15217,7 +15217,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=jau-9089-section",
+          "href": "/library/topics/spravedlivoe-otnoshenie-k-zhyonam",
           "title": "Справедливое отношение к жёнам",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -15285,7 +15285,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=jau-9089-section",
+          "href": "/library/topics/spravedlivoe-otnoshenie-k-zhyonam",
           "title": "Справедливое отношение к жёнам",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -15353,7 +15353,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=jau-9089-section",
+          "href": "/library/topics/spravedlivoe-otnoshenie-k-zhyonam",
           "title": "Справедливое отношение к жёнам",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -15434,7 +15434,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=jau-9102-section",
+          "href": "/library/topics/prervannyy-polovoy-akt-azl-i-blizost-s-kormyashchey-zhenshchinoy-gilya",
           "title": "Прерванный половой акт (азль) и близость с кормящей женщиной (гиля)",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -15534,7 +15534,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=jau-9102-section",
+          "href": "/library/topics/prervannyy-polovoy-akt-azl-i-blizost-s-kormyashchey-zhenshchinoy-gilya",
           "title": "Прерванный половой акт (азль) и близость с кормящей женщиной (гиля)",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -15602,7 +15602,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=jau-9114-section",
+          "href": "/library/topics/supruzheskoe-nepovinovenie-nushuz",
           "title": "Супружеское неповиновение (нушуз)",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -15684,7 +15684,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=jau-9114-section",
+          "href": "/library/topics/supruzheskoe-nepovinovenie-nushuz",
           "title": "Супружеское неповиновение (нушуз)",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -15746,7 +15746,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=jau-9116-section",
+          "href": "/library/topics/dopolneniya-k-glave-o-brake",
           "title": "Дополнения к главе о браке",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -15802,7 +15802,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=jau-9116-section",
+          "href": "/library/topics/dopolneniya-k-glave-o-brake",
           "title": "Дополнения к главе о браке",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -15852,7 +15852,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=jau-9116-section",
+          "href": "/library/topics/dopolneniya-k-glave-o-brake",
           "title": "Дополнения к главе о браке",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -15872,7 +15872,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=jau-9116-section",
+          "href": "/library/topics/dopolneniya-k-glave-o-brake",
           "title": "Дополнения к главе о браке",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -15946,7 +15946,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=jau-9116-section",
+          "href": "/library/topics/dopolneniya-k-glave-o-brake",
           "title": "Дополнения к главе о браке",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -15980,7 +15980,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=jau-107-book",
+          "href": "/library/topics/velenie-odobryaemogo-i-uderzhanie-ot-poritsaemogo",
           "title": "Веление одобряемого и удержание от порицаемого",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -16685,13 +16685,13 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=jau-1-book",
+          "href": "/library/topics/vera-i-islam",
           "title": "Вера и ислам",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
         },
         {
-          "href": "/library/topics?topic=jau-1-chapter",
+          "href": "/library/topics/chto-oznachayut-slova-vera-i-islam",
           "title": "Что означают слова «вера» и «ислам»",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -16896,7 +16896,7 @@
           "source": "Ат-Тирмизи"
         },
         {
-          "href": "/library/topics?topic=jau-1-section",
+          "href": "/library/topics/stolpy-islama-i-stolpy-very-imana",
           "title": "Столпы ислама и столпы веры (имана)",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -17520,7 +17520,7 @@
           "source": "Ат-Тирмизи"
         },
         {
-          "href": "/library/topics?topic=jau-19-section",
+          "href": "/library/topics/obraznoe-upotreblenie-slov-vera-i-islam",
           "title": "Образное употребление слов «вера» и «ислам»",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -17952,7 +17952,7 @@
           "source": "Муслим"
         },
         {
-          "href": "/library/topics?topic=jau-35-section",
+          "href": "/library/topics/dva-svidetelstva-very-shakhada",
           "title": "Два свидетельства веры (шахада)",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -18190,7 +18190,7 @@
           "source": "Ат-Тирмизи"
         },
         {
-          "href": "/library/topics?topic=jau-43-section",
+          "href": "/library/topics/pravila-prineseniya-prisyagi-na-vernost",
           "title": "Правила принесения присяги на верность",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -18387,7 +18387,7 @@
           "source": "Ат-Тирмизи"
         },
         {
-          "href": "/library/topics?topic=jau-52-section",
+          "href": "/library/topics/neprikosnovennost-zhizni-imushchestva-i-chesti-cheloveka-vrozhdyonnaya-priroda-fitra",
           "title": "Неприкосновенность жизни, имущества и чести человека. Врождённая природа (фитра)",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -18564,7 +18564,7 @@
           "source": "Ат-Тирмизи"
         },
         {
-          "href": "/library/topics?topic=jau-57-chapter",
+          "href": "/library/topics/pritchi-o-veruyushchem-i-pryamom-puti-khadisy-o-strannikakh",
           "title": "Притчи о верующем и прямом пути, хадисы о «странниках»",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -22091,7 +22091,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=jau-6227-book",
+          "href": "/library/topics/verolomstvo",
           "title": "Вероломство",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -22231,7 +22231,7 @@
           "source": "Ат-Тирмизи"
         },
         {
-          "href": "/library/topics?topic=jau-6227-book",
+          "href": "/library/topics/verolomstvo",
           "title": "Вероломство",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -23057,7 +23057,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=jau-7765-book",
+          "href": "/library/topics/vozdayanie-za-vred-kisas",
           "title": "jau-7765-book",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -23157,7 +23157,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=jau-7765-branch",
+          "href": "/library/topics/umyshlennoe-ubiystvo",
           "title": "jau-7765-branch",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -23269,7 +23269,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=jau-7765-branch",
+          "href": "/library/topics/umyshlennoe-ubiystvo",
           "title": "jau-7765-branch",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -23320,7 +23320,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=jau-7770-branch",
+          "href": "/library/topics/neumyshlennoe-i-kvaziumyshlennoe-ubiystvo",
           "title": "jau-7770-branch",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -23452,7 +23452,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=jau-7773-branch",
+          "href": "/library/topics/vozmezdie-za-ubiystvo-esli-vinovnyy-i-pogibshiy-roditel-i-rebyonok",
           "title": "jau-7773-branch",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -23498,7 +23498,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=jau-7777-branch",
+          "href": "/library/topics/vozmezdie-za-gruppovoe-ubiystvo-i-za-ubiystvo-raba-svobodnym-chelovekom",
           "title": "jau-7777-branch",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -23584,7 +23584,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=jau-7777-branch",
+          "href": "/library/topics/vozmezdie-za-gruppovoe-ubiystvo-i-za-ubiystvo-raba-svobodnym-chelovekom",
           "title": "jau-7777-branch",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -23683,7 +23683,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=jau-7779-branch",
+          "href": "/library/topics/musulmanin-s-nevernym",
           "title": "jau-7779-branch",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -23756,7 +23756,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=jau-7784-branch",
+          "href": "/library/topics/kto-oskorbil-proroka",
           "title": "jau-7784-branch",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -23790,7 +23790,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=jau-7789-branch",
+          "href": "/library/topics/ubiystvo-tyazhyolym-predmetom",
           "title": "jau-7789-branch",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -23915,7 +23915,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=jau-7793-branch",
+          "href": "/library/topics/vred-prichinyonnyy-zhivotnym-i-neschastnye-sluchai-v-kolodtsakh-i-rudnikakh",
           "title": "jau-7793-branch",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -24381,7 +24381,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=jau-7797-entry",
+          "href": "/library/topics/vozmezdie-za-povrezhdenie-ukha",
           "title": "jau-7797-entry",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -24409,7 +24409,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=jau-7794-section",
+          "href": "/library/topics/vozmezdie-za-telesnye-povrezhdeniya-i-poboi",
           "title": "jau-7794-section",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -24601,7 +24601,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=jau-7788-branch",
+          "href": "/library/topics/tot-kto-ubivaet-prelyubodeya-bez-dokazatelstv",
           "title": "Запись Ибн аль-Асира № 7788",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -24622,7 +24622,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=jau-7799-section",
+          "href": "/library/topics/vypolnenie-vozmezdiya",
           "title": "jau-7799-section",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -24677,7 +24677,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=jau-7803-section",
+          "href": "/library/topics/proshchenie-vmesto-vozmezdiya-kisasa",
           "title": "jau-7803-section",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -24933,7 +24933,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=jau-7790-branch",
+          "href": "/library/topics/ubiystvo-s-pomoshchyu-lekarstv-i-yada",
           "title": "jau-7790-branch",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -24984,7 +24984,7 @@
           "source": "Словарь"
         },
         {
-          "href": "/library/topics?topic=jau-4128-section",
+          "href": "/library/topics/vitr-namaz",
           "title": "Витр-намаз",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -25087,7 +25087,7 @@
           "source": "Ат-Тирмизи"
         },
         {
-          "href": "/library/topics?topic=jau-4128-branch",
+          "href": "/library/topics/obyazatelnost-i-zhelatelnost-vitra",
           "title": "Обязательность и желательность витра",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -25162,7 +25162,7 @@
           "source": "Ат-Тирмизи"
         },
         {
-          "href": "/library/topics?topic=jau-4135-branch",
+          "href": "/library/topics/skolko-rakaatov-v-vitr-namaze",
           "title": "Сколько ракаатов в витр-намазе",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -25284,7 +25284,7 @@
           "source": "Ат-Тирмизи"
         },
         {
-          "href": "/library/topics?topic=jau-4168-branch",
+          "href": "/library/topics/privetstvie-posle-dvukh-rakaatov-i-molba-v-vitre",
           "title": "Приветствие после двух ракаатов и мольба в витре",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -25389,7 +25389,7 @@
           "source": "Тафсир"
         },
         {
-          "href": "/library/topics?topic=jau-4143-branch",
+          "href": "/library/topics/chto-chitat-v-molitve-vitr",
           "title": "Что читать в молитве витр",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -25470,7 +25470,7 @@
           "source": "Ат-Тирмизи"
         },
         {
-          "href": "/library/topics?topic=jau-4149-branch",
+          "href": "/library/topics/kogda-sovershat-vitr-namaz",
           "title": "Когда совершать витр-намаз",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -25616,7 +25616,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=jau-4158-entry",
+          "href": "/library/topics/molitva-vitr-posle-nastupleniya-rassveta",
           "title": "Молитва витр после наступления рассвета",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -25673,7 +25673,7 @@
           "source": "Аль-Бухари"
         },
         {
-          "href": "/library/topics?topic=jau-4164-branch",
+          "href": "/library/topics/vopros-o-povtornom-sovershenii-vitra-v-tu-zhe-noch",
           "title": "Вопрос о повторном совершении витра в ту же ночь",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -25835,7 +25835,7 @@
           "source": "Ат-Тирмизи"
         },
         {
-          "href": "/library/topics?topic=jau-4168-branch",
+          "href": "/library/topics/privetstvie-posle-dvukh-rakaatov-i-molba-v-vitre",
           "title": "Мольба в витре",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -25862,7 +25862,7 @@
           "source": "Абу Дауд"
         },
         {
-          "href": "/library/topics?topic=jau-4143-branch",
+          "href": "/library/topics/chto-chitat-v-molitve-vitr",
           "title": "Что читать в молитве витр",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -25922,7 +25922,7 @@
           "source": "Словарь"
         },
         {
-          "href": "/library/topics?topic=jau-4205-section",
+          "href": "/library/topics/utrennyaya-dopolnitelnaya-molitva-dukha",
           "title": "Утренняя дополнительная молитва (духа)",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -26051,7 +26051,7 @@
           "source": "Словарь"
         },
         {
-          "href": "/library/topics?topic=jau-4205-section",
+          "href": "/library/topics/utrennyaya-dopolnitelnaya-molitva-dukha",
           "title": "Молитва духа, в том числе запись № 4214",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -26416,7 +26416,7 @@
           "source": "Ат-Тирмизи"
         },
         {
-          "href": "/library/topics?topic=jau-4370-subject",
+          "href": "/library/topics/prebyvanie-na-meste-posle-molitvy",
           "title": "Пребывание на месте после молитвы",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -26589,7 +26589,7 @@
           "source": "Словарь"
         },
         {
-          "href": "/library/topics?topic=jau-4286-section",
+          "href": "/library/topics/molitva-o-nisposlanii-dozhdya-istiska",
           "title": "Молитва о ниспослании дождя (истиска)",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -27685,7 +27685,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=jau-4286-section",
+          "href": "/library/topics/molitva-o-nisposlanii-dozhdya-istiska",
           "title": "Молитва о ниспослании дождя (истиска)",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -27932,7 +27932,7 @@
           "source": "Словарь"
         },
         {
-          "href": "/library/topics?topic=jau-4172-section",
+          "href": "/library/topics/dopolnitelnaya-nochnaya-molitva-kyyam-al-leyl",
           "title": "Дополнительная ночная молитва",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -28336,7 +28336,7 @@
           "source": "Ат-Тирмизи"
         },
         {
-          "href": "/library/topics?topic=jau-4172-branch",
+          "href": "/library/topics/dostoinstvo-nochnoy-molitvy",
           "title": "Достоинство ночной молитвы",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -28776,7 +28776,7 @@
           "source": "Ат-Тирмизи"
         },
         {
-          "href": "/library/topics?topic=jau-4187-branch",
+          "href": "/library/topics/vremya-dopolnitelnoy-nochnoy-molitvy",
           "title": "Время дополнительной ночной молитвы",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -28838,7 +28838,7 @@
           "source": "Абу Дауд"
         },
         {
-          "href": "/library/topics?topic=jau-4193-branch",
+          "href": "/library/topics/poryadok-dopolnitelnoy-nochnoy-molitvy",
           "title": "Порядок дополнительной ночной молитвы",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -29089,7 +29089,7 @@
           "source": "Ат-Тирмизи"
         },
         {
-          "href": "/library/topics?topic=jau-4193-branch",
+          "href": "/library/topics/poryadok-dopolnitelnoy-nochnoy-molitvy",
           "title": "Порядок дополнительной ночной молитвы",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -29322,7 +29322,7 @@
           "source": "Ат-Тирмизи"
         },
         {
-          "href": "/library/topics?topic=jau-4353-section",
+          "href": "/library/topics/dopolnitelnye-molitvy-v-mecheti-i-po-otdelnym-povodam",
           "title": "Дополнительные молитвы в мечети и по отдельным поводам",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -29551,7 +29551,7 @@
           "source": "Ат-Тирмизи"
         },
         {
-          "href": "/library/topics?topic=jau-4357-entry",
+          "href": "/library/topics/molitva-o-pomoshchi-v-vybore-istikhara",
           "title": "Молитва о помощи в выборе (истихара)",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -29748,7 +29748,7 @@
           "source": "Ат-Тирмизи"
         },
         {
-          "href": "/library/topics?topic=jau-4358-entry",
+          "href": "/library/topics/molitva-pri-nuzhde-khadzha",
           "title": "Молитва при нужде (хаджа)",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -29818,7 +29818,7 @@
           "source": "Ат-Тирмизи"
         },
         {
-          "href": "/library/topics?topic=jau-4359-entry",
+          "href": "/library/topics/molitva-tasbikh",
           "title": "Молитва тасбих",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -29898,7 +29898,7 @@
           "source": "Ат-Тирмизи"
         },
         {
-          "href": "/library/topics?topic=jau-4360-subject",
+          "href": "/library/topics/kak-zavershat-molitvu-i-ukhodit-s-mesta-molitvy",
           "title": "Как завершать молитву и уходить с места молитвы",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -29946,7 +29946,7 @@
           "source": "Ат-Тирмизи"
         },
         {
-          "href": "/library/topics?topic=jau-4360-subject",
+          "href": "/library/topics/kak-zavershat-molitvu-i-ukhodit-s-mesta-molitvy",
           "title": "Как завершать молитву и уходить с места молитвы",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -30026,7 +30026,7 @@
           "source": "Абу Дауд"
         },
         {
-          "href": "/library/topics?topic=jau-4367-subject",
+          "href": "/library/topics/gromkoe-pominanie-allakha-posle-molitvy",
           "title": "Громкое поминание Аллаха после молитвы",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -30175,7 +30175,7 @@
           "source": "Абу Дауд"
         },
         {
-          "href": "/library/topics?topic=jau-4368-subject",
+          "href": "/library/topics/kak-otdelyat-odin-namaz-ot-drugogo",
           "title": "Как отделять один намаз от другого",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -30193,7 +30193,7 @@
           "source": "Абу Дауд"
         },
         {
-          "href": "/library/topics?topic=jau-4122-branch",
+          "href": "/library/topics/dopolnitelnaya-molitva-pri-pyatnichnoy-molitve",
           "title": "Дополнительная молитва при пятничной молитве",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -30255,7 +30255,7 @@
           "source": "Ат-Тирмизи"
         },
         {
-          "href": "/library/topics?topic=jau-4369-subject",
+          "href": "/library/topics/mozhno-li-vykhodit-iz-mecheti-posle-azana",
           "title": "Можно ли выходить из мечети после азана",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -30355,7 +30355,7 @@
           "source": "Абу Дауд"
         },
         {
-          "href": "/library/topics?topic=jau-4371-subject",
+          "href": "/library/topics/upotreblenie-nazvaniya-atama-dlya-molitvy-isha",
           "title": "Употребление названия «атама» для молитвы иша",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -30403,7 +30403,7 @@
           "source": "Аль-Бухари"
         },
         {
-          "href": "/library/topics?topic=jau-4372-subject",
+          "href": "/library/topics/upotreblenie-nazvaniya-isha-dlya-molitvy-magrib",
           "title": "Употребление названия «иша» для молитвы магриб",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -30483,7 +30483,7 @@
           "source": "Муслим"
         },
         {
-          "href": "/library/topics?topic=jau-4373-subject",
+          "href": "/library/topics/besedy-posle-nochnoy-molitvy",
           "title": "Беседы после ночной молитвы",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -30521,7 +30521,7 @@
           "source": "Ат-Тирмизи"
         },
         {
-          "href": "/library/topics?topic=jau-4373-subject",
+          "href": "/library/topics/besedy-posle-nochnoy-molitvy",
           "title": "Беседы после ночной молитвы",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -30566,7 +30566,7 @@
           "source": "Абу Дауд"
         },
         {
-          "href": "/library/topics?topic=jau-4375-subject",
+          "href": "/library/topics/molitva-kak-otdokhnovenie",
           "title": "Молитва как отдохновение",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -30641,7 +30641,7 @@
           "source": "Муслим"
         },
         {
-          "href": "/library/topics?topic=jau-4376-subject",
+          "href": "/library/topics/naushcheniya-shaytana-vo-vremya-molitvy",
           "title": "Наущения шайтана во время молитвы",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -30687,7 +30687,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=jau-4353-section",
+          "href": "/library/topics/dopolnitelnye-molitvy-v-mecheti-i-po-otdelnym-povodam",
           "title": "Дополнительные молитвы в мечети и по отдельным поводам",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -30797,7 +30797,7 @@
           "source": "Словарь"
         },
         {
-          "href": "/library/topics?topic=jau-4269-section",
+          "href": "/library/topics/namaz-pri-solnechnom-i-lunnom-zatmenii",
           "title": "Намаз при солнечном и лунном затмении",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -31035,7 +31035,7 @@
           "source": "Ат-Тирмизи"
         },
         {
-          "href": "/library/topics?topic=jau-4269-section",
+          "href": "/library/topics/namaz-pri-solnechnom-i-lunnom-zatmenii",
           "title": "Намаз при солнечном и лунном затмении",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -31792,7 +31792,7 @@
           "source": "Абу Дауд"
         },
         {
-          "href": "/library/topics?topic=jau-4269-section",
+          "href": "/library/topics/namaz-pri-solnechnom-i-lunnom-zatmenii",
           "title": "Намаз при солнечном и лунном затмении",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -32084,7 +32084,7 @@
           "source": "Словарь"
         },
         {
-          "href": "/library/topics?topic=jau-4302-section",
+          "href": "/library/topics/pogrebalnaya-molitva-dzhanaza",
           "title": "Погребальная молитва (джаназа)",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -32199,7 +32199,7 @@
           "source": "Ат-Тирмизи"
         },
         {
-          "href": "/library/topics?topic=jau-4302-branch",
+          "href": "/library/topics/skolko-takbirov-v-pogrebalnoy-molitve",
           "title": "Сколько такбиров в погребальной молитве",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -32229,7 +32229,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=jau-4302-branch",
+          "href": "/library/topics/skolko-takbirov-v-pogrebalnoy-molitve",
           "title": "Сколько такбиров в погребальной молитве",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -32267,7 +32267,7 @@
           "source": "Ат-Тирмизи"
         },
         {
-          "href": "/library/topics?topic=jau-4302-branch",
+          "href": "/library/topics/skolko-takbirov-v-pogrebalnoy-molitve",
           "title": "Сколько такбиров в погребальной молитве",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -32335,7 +32335,7 @@
           "source": "Ат-Тирмизи"
         },
         {
-          "href": "/library/topics?topic=jau-4308-branch",
+          "href": "/library/topics/chtenie-i-dua-v-pogrebalnoy-molitve",
           "title": "Чтение и дуа в погребальной молитве",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -32385,7 +32385,7 @@
           "source": "Абу Дауд"
         },
         {
-          "href": "/library/topics?topic=jau-4308-branch",
+          "href": "/library/topics/chtenie-i-dua-v-pogrebalnoy-molitve",
           "title": "Чтение и дуа в погребальной молитве",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -32459,7 +32459,7 @@
           "source": "Ат-Тирмизи"
         },
         {
-          "href": "/library/topics?topic=jau-4308-branch",
+          "href": "/library/topics/chtenie-i-dua-v-pogrebalnoy-molitve",
           "title": "Чтение и дуа в погребальной молитве",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -32612,7 +32612,7 @@
           "source": "Аль-Бухари"
         },
         {
-          "href": "/library/topics?topic=jau-4308-branch",
+          "href": "/library/topics/chtenie-i-dua-v-pogrebalnoy-molitve",
           "title": "Чтение и дуа в погребальной молитве",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -32667,7 +32667,7 @@
           "source": "Абу Дауд"
         },
         {
-          "href": "/library/topics?topic=jau-4321-branch-2",
+          "href": "/library/topics/pogrebalnaya-molitva-za-detey",
           "title": "Погребальная молитва за детей",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -32717,7 +32717,7 @@
           "source": "Абу Дауд"
         },
         {
-          "href": "/library/topics?topic=jau-4321-branch-2",
+          "href": "/library/topics/pogrebalnaya-molitva-za-detey",
           "title": "Погребальная молитва за детей",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -32821,7 +32821,7 @@
           "source": "Ат-Тирмизи"
         },
         {
-          "href": "/library/topics?topic=jau-4326-branch",
+          "href": "/library/topics/gde-stoit-imam-vo-vremya-pogrebalnoy-molitvy",
           "title": "Где стоит имам во время погребальной молитвы",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -32861,7 +32861,7 @@
           "source": "Абу Дауд"
         },
         {
-          "href": "/library/topics?topic=jau-4326-branch",
+          "href": "/library/topics/gde-stoit-imam-vo-vremya-pogrebalnoy-molitvy",
           "title": "Где стоит имам во время погребальной молитвы",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -32900,7 +32900,7 @@
           "source": "Муслим"
         },
         {
-          "href": "/library/topics?topic=jau-4331-branch",
+          "href": "/library/topics/vremya-pogrebalnoy-molitvy",
           "title": "Время погребальной молитвы",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -33020,7 +33020,7 @@
           "source": "Ат-Тирмизи"
         },
         {
-          "href": "/library/topics?topic=jau-4333-branch",
+          "href": "/library/topics/pogrebalnaya-molitva-v-mecheti",
           "title": "Погребальная молитва в мечети",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -33106,7 +33106,7 @@
           "source": "Абу Дауд"
         },
         {
-          "href": "/library/topics?topic=jau-4336-branch",
+          "href": "/library/topics/pogrebalnaya-molitva-u-mogily",
           "title": "Погребальная молитва у могилы",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -33166,7 +33166,7 @@
           "source": "Муслим"
         },
         {
-          "href": "/library/topics?topic=jau-4336-branch",
+          "href": "/library/topics/pogrebalnaya-molitva-u-mogily",
           "title": "Погребальная молитва у могилы",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -33266,7 +33266,7 @@
           "source": "Ат-Тирмизи"
         },
         {
-          "href": "/library/topics?topic=jau-4336-branch",
+          "href": "/library/topics/pogrebalnaya-molitva-u-mogily",
           "title": "Погребальная молитва у могилы",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -33376,7 +33376,7 @@
           "source": "Ат-Тирмизи"
         },
         {
-          "href": "/library/topics?topic=jau-4344-branch",
+          "href": "/library/topics/zaochnaya-pogrebalnaya-molitva-za-umershego-v-drugom-meste",
           "title": "Заочная погребальная молитва за умершего в другом месте",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -33462,7 +33462,7 @@
           "source": "Абу Дауд"
         },
         {
-          "href": "/library/topics?topic=jau-4344-branch",
+          "href": "/library/topics/zaochnaya-pogrebalnaya-molitva-za-umershego-v-drugom-meste",
           "title": "Заочная погребальная молитва за умершего в другом месте",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -33494,7 +33494,7 @@
           "source": "Абу Дауд"
         },
         {
-          "href": "/library/topics?topic=jau-4346-branch",
+          "href": "/library/topics/pogrebalnaya-molitva-za-podvergnutogo-nakazaniyu-khudud-dolzhnika-i-pokonchivshego-s-soboy",
           "title": "Погребальная молитва за подвергнутого наказанию худуд, должника и покончившего с собой",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -33556,7 +33556,7 @@
           "source": "Муслим"
         },
         {
-          "href": "/library/topics?topic=jau-4346-branch",
+          "href": "/library/topics/pogrebalnaya-molitva-za-podvergnutogo-nakazaniyu-khudud-dolzhnika-i-pokonchivshego-s-soboy",
           "title": "Погребальная молитва за подвергнутого наказанию худуд, должника и покончившего с собой",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -33600,7 +33600,7 @@
           "source": "Ат-Тирмизи"
         },
         {
-          "href": "/library/topics?topic=jau-4346-branch",
+          "href": "/library/topics/pogrebalnaya-molitva-za-podvergnutogo-nakazaniyu-khudud-dolzhnika-i-pokonchivshego-s-soboy",
           "title": "Погребальная молитва за подвергнутого наказанию худуд, должника и покончившего с собой",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -33674,7 +33674,7 @@
           "source": "Абу Дауд"
         },
         {
-          "href": "/library/topics?topic=jau-4349-branch",
+          "href": "/library/topics/polza-pogrebalnoy-molitvy-dlya-umershego",
           "title": "Польза погребальной молитвы для умершего",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -33720,7 +33720,7 @@
           "source": "Абу Дауд"
         },
         {
-          "href": "/library/topics?topic=jau-4349-branch",
+          "href": "/library/topics/polza-pogrebalnoy-molitvy-dlya-umershego",
           "title": "Польза погребальной молитвы для умершего",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -33782,7 +33782,7 @@
           "source": "Абу Дауд"
         },
         {
-          "href": "/library/topics?topic=jau-7123-branch",
+          "href": "/library/topics/nagrada-za-pogrebalnuyu-molitvu-i-soprovozhdenie-pokhoron",
           "title": "Награда за погребальную молитву и сопровождение похорон",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -34080,7 +34080,7 @@
           "source": "Аль-Бухари"
         },
         {
-          "href": "/library/topics?topic=jau-4302-branch",
+          "href": "/library/topics/skolko-takbirov-v-pogrebalnoy-molitve",
           "title": "Сколько такбиров в погребальной молитве",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -34136,7 +34136,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=jau-4227-section",
+          "href": "/library/topics/prazdnichnye-molitvy-v-uraza-bayram-i-kurban-bayram",
           "title": "Праздничные молитвы в Ураза-байрам и Курбан-байрам",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -34224,7 +34224,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=jau-4227-branch",
+          "href": "/library/topics/chislo-rakaatov-v-prazdnichnoy-molitve",
           "title": "Число ракаатов в праздничной молитве",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -34282,7 +34282,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=jau-4230-branch",
+          "href": "/library/topics/chislo-takbirov-v-prazdnichnoy-molitve",
           "title": "Число такбиров в праздничной молитве",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -34363,7 +34363,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=jau-4235-branch",
+          "href": "/library/topics/vremya-i-mesto-prazdnichnoy-molitvy",
           "title": "Время и место праздничной молитвы",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -34408,7 +34408,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=jau-4235-branch",
+          "href": "/library/topics/vremya-i-mesto-prazdnichnoy-molitvy",
           "title": "Время и место праздничной молитвы",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -34475,7 +34475,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=jau-4237-branch",
+          "href": "/library/topics/azan-i-ikama-v-prazdnichnyy-namaz",
           "title": "Азан и икама в праздничный намаз",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -34574,7 +34574,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=jau-4239-branch",
+          "href": "/library/topics/prazdnichnaya-propoved-i-sovershenie-molitvy-pered-ney",
           "title": "Праздничная проповедь и совершение молитвы перед ней",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -34678,7 +34678,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=jau-4239-branch",
+          "href": "/library/topics/prazdnichnaya-propoved-i-sovershenie-molitvy-pered-ney",
           "title": "Праздничная проповедь и совершение молитвы перед ней",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -34826,7 +34826,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=jau-4239-branch",
+          "href": "/library/topics/prazdnichnaya-propoved-i-sovershenie-molitvy-pered-ney",
           "title": "Праздничная проповедь и совершение молитвы перед ней",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -34854,7 +34854,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=jau-4251-branch",
+          "href": "/library/topics/chtenie-korana-v-prazdnichnoy-molitve",
           "title": "Чтение Корана в праздничной молитве",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -34977,7 +34977,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=jau-4253-branch",
+          "href": "/library/topics/prazdnichnaya-i-pyatnichnaya-molitvy-v-odin-den",
           "title": "Праздничная и пятничная молитвы в один день",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -35039,7 +35039,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=jau-4256-branch",
+          "href": "/library/topics/eda-pered-vykhodom-i-put-peshkom-na-prazdnichnuyu-molitvu",
           "title": "Еда перед выходом и путь пешком на праздничную молитву",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -35095,7 +35095,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=jau-4256-branch",
+          "href": "/library/topics/eda-pered-vykhodom-i-put-peshkom-na-prazdnichnuyu-molitvu",
           "title": "Еда перед выходом и путь пешком на праздничную молитву",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -35140,7 +35140,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=jau-4263-branch",
+          "href": "/library/topics/uchastie-zhenshchin-v-prazdnichnoy-molitve",
           "title": "Участие женщин в праздничной молитве",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -35336,7 +35336,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=jau-4264-branch",
+          "href": "/library/topics/pregrada-pered-molyashchimsya-vremya-prazdnichnogo-namaza-i-molitva-doma-s-semyoy",
           "title": "Преграда перед молящимся, время праздничного намаза и молитва дома с семьёй",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -35386,7 +35386,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=jau-4264-branch",
+          "href": "/library/topics/pregrada-pered-molyashchimsya-vremya-prazdnichnogo-namaza-i-molitva-doma-s-semyoy",
           "title": "Преграда перед молящимся, время праздничного намаза и молитва дома с семьёй",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -35419,7 +35419,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=jau-4264-branch",
+          "href": "/library/topics/pregrada-pered-molyashchimsya-vremya-prazdnichnogo-namaza-i-molitva-doma-s-semyoy",
           "title": "Преграда перед молящимся, время праздничного намаза и молитва дома с семьёй",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -35446,7 +35446,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=jau-4227-branch",
+          "href": "/library/topics/chislo-rakaatov-v-prazdnichnoy-molitve",
           "title": "Число ракаатов в праздничной молитве",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -35527,7 +35527,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=jau-4239-branch",
+          "href": "/library/topics/prazdnichnaya-propoved-i-sovershenie-molitvy-pered-ney",
           "title": "Праздничная проповедь и совершение молитвы перед ней",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -35691,7 +35691,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=jau-4256-branch",
+          "href": "/library/topics/eda-pered-vykhodom-i-put-peshkom-na-prazdnichnuyu-molitvu",
           "title": "Еда перед выходом и путь пешком на праздничную молитву",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -35818,7 +35818,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=jau-4239-branch",
+          "href": "/library/topics/prazdnichnaya-propoved-i-sovershenie-molitvy-pered-ney",
           "title": "Праздничная проповедь и совершение молитвы перед ней",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -35851,7 +35851,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=jau-6861-entry",
+          "href": "/library/topics/dostoinstva-prazdnichnykh-dney-uraza-bayram-i-kurban-bayram",
           "title": "Достоинства праздничных дней Ураза-байрам и Курбан-байрам",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -36102,13 +36102,13 @@
           "source": "Словарь"
         },
         {
-          "href": "/library/topics?topic=jau-4064-section",
+          "href": "/library/topics/regulyarnye-dopolnitelnye-molitvy-pri-pyati-obyazatelnykh-i-pyatnichnoy-molitvakh-ravatib",
           "title": "Регулярные дополнительные молитвы при пяти обязательных и пятничной молитвах",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
         },
         {
-          "href": "/library/topics?topic=jau-4064-branch",
+          "href": "/library/topics/khadisy-o-neskolkikh-dopolnitelnykh-molitvakh-ravatib",
           "title": "Хадисы о нескольких дополнительных молитвах",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -36389,13 +36389,13 @@
           "source": "Ат-Тирмизи"
         },
         {
-          "href": "/library/topics?topic=jau-4074-branch",
+          "href": "/library/topics/dva-rakaata-sunny-pered-fadzhr-namazom",
           "title": "Два ракаата сунны перед фаджром",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
         },
         {
-          "href": "/library/topics?topic=jau-4074-subject",
+          "href": "/library/topics/regulyarnoe-sovershenie-dvukh-rakaatov-pered-utrenney-molitvoy",
           "title": "Регулярное совершение двух ракаатов",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -36476,7 +36476,7 @@
           "source": "Ат-Тирмизи"
         },
         {
-          "href": "/library/topics?topic=jau-4077-subject",
+          "href": "/library/topics/vremya-i-poryadok-dvukh-rakaatov-pered-utrenney-molitvoy",
           "title": "Время и порядок двух ракаатов перед утренней молитвой",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -36592,7 +36592,7 @@
           "source": "Тафсир"
         },
         {
-          "href": "/library/topics?topic=jau-4082-subject",
+          "href": "/library/topics/chto-chitat-v-dvukh-rakaatakh-pered-utrenney-molitvoy",
           "title": "Чтение в двух ракаатах перед утренней молитвой",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -36654,7 +36654,7 @@
           "source": "Ат-Тирмизи"
         },
         {
-          "href": "/library/topics?topic=jau-4086-subject",
+          "href": "/library/topics/otdykh-lyozha-posle-dvukh-rakaatov-pered-utrenney-molitvoy",
           "title": "Отдых лёжа после двух ракаатов перед утренней молитвой",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -36692,7 +36692,7 @@
           "source": "Ат-Тирмизи"
         },
         {
-          "href": "/library/topics?topic=jau-4089-subject",
+          "href": "/library/topics/dva-rakaata-sunny-posle-obyazatelnoy-utrenney-molitvy",
           "title": "Два ракаата после обязательной утренней молитвы",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -36739,7 +36739,7 @@
           "source": "Муслим"
         },
         {
-          "href": "/library/topics?topic=jau-4094-entry",
+          "href": "/library/topics/vospolnenie-dvukh-rakaatov-posle-voskhoda-solntsa",
           "title": "Восполнение двух ракаатов после восхода солнца",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -36789,7 +36789,7 @@
           "source": "Абу Дауд"
         },
         {
-          "href": "/library/topics?topic=jau-4091-entry",
+          "href": "/library/topics/zapret-nachinat-dva-rakaata-posle-obyavleniya-obyazatelnoy-molitvy",
           "title": "Два ракаата после объявления начала обязательной молитвы",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -36900,7 +36900,7 @@
           "source": "Ат-Тирмизи"
         },
         {
-          "href": "/library/topics?topic=jau-4096-branch",
+          "href": "/library/topics/dopolnitelnaya-molitva-pri-zukhre",
           "title": "Дополнительная молитва при зухре",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -36928,7 +36928,7 @@
           "source": "Ат-Тирмизи"
         },
         {
-          "href": "/library/topics?topic=jau-4096-branch",
+          "href": "/library/topics/dopolnitelnaya-molitva-pri-zukhre",
           "title": "Дополнительная молитва при зухре",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -36984,7 +36984,7 @@
           "source": "Ат-Тирмизи"
         },
         {
-          "href": "/library/topics?topic=jau-4103-branch",
+          "href": "/library/topics/dopolnitelnye-molitvy-do-i-posle-asra",
           "title": "Дополнительные молитвы до и после асра",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -37071,7 +37071,7 @@
           "source": "Ат-Тирмизи"
         },
         {
-          "href": "/library/topics?topic=jau-4103-branch",
+          "href": "/library/topics/dopolnitelnye-molitvy-do-i-posle-asra",
           "title": "Дополнительные молитвы до и после асра",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -37151,7 +37151,7 @@
           "source": "Абу Дауд"
         },
         {
-          "href": "/library/topics?topic=jau-4111-branch",
+          "href": "/library/topics/dopolnitelnaya-molitva-pri-magribe",
           "title": "Дополнительная молитва при магрибе",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -37219,7 +37219,7 @@
           "source": "Коран"
         },
         {
-          "href": "/library/topics?topic=jau-4111-branch",
+          "href": "/library/topics/dopolnitelnaya-molitva-pri-magribe",
           "title": "Дополнительная молитва при магрибе",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -37263,7 +37263,7 @@
           "source": "Абу Дауд"
         },
         {
-          "href": "/library/topics?topic=jau-4121-branch",
+          "href": "/library/topics/dopolnitelnaya-molitva-pri-isha",
           "title": "Дополнительная молитва при иша",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -37331,7 +37331,7 @@
           "source": "Ат-Тирмизи"
         },
         {
-          "href": "/library/topics?topic=jau-4122-branch",
+          "href": "/library/topics/dopolnitelnaya-molitva-pri-pyatnichnoy-molitve",
           "title": "Дополнительная молитва при пятничной молитве",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -37417,7 +37417,7 @@
           "source": "Ат-Тирмизи"
         },
         {
-          "href": "/library/topics?topic=jau-4122-branch",
+          "href": "/library/topics/dopolnitelnaya-molitva-pri-pyatnichnoy-molitve",
           "title": "Дополнительная молитва при пятничной молитве",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -37481,7 +37481,7 @@
           "source": "Ат-Тирмизи"
         },
         {
-          "href": "/library/topics?topic=jau-7120-branch",
+          "href": "/library/topics/dostoinstvo-nochnoy-molitvy-v-ramadan",
           "title": "Достоинство ночной молитвы в Рамадан",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -37716,7 +37716,7 @@
           "source": "Ат-Тирмизи"
         },
         {
-          "href": "/library/topics?topic=jau-4215-section",
+          "href": "/library/topics/nochnaya-molitva-v-ramadan-taravikh-namaz",
           "title": "Записи Ибн аль-Асира о таравихе",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -37768,7 +37768,7 @@
           "source": "Ат-Тирмизи"
         },
         {
-          "href": "/library/topics?topic=jau-4215-section",
+          "href": "/library/topics/nochnaya-molitva-v-ramadan-taravikh-namaz",
           "title": "Таравих, в том числе записи № 4221 и 4226",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -37788,7 +37788,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=jau-4215-section",
+          "href": "/library/topics/nochnaya-molitva-v-ramadan-taravikh-namaz",
           "title": "Таравих, записи № 4223 и 4225",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -37996,7 +37996,7 @@
           "source": "Муслим"
         },
         {
-          "href": "/library/topics?topic=jau-8381-section",
+          "href": "/library/topics/lian-mezhdu-suprugami-i-ego-pravila",
           "title": "Лиан между супругами и его правила",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -38527,7 +38527,7 @@
           "source": "Абу Дауд"
         },
         {
-          "href": "/library/topics?topic=jau-8400-branch",
+          "href": "/library/topics/pripisyvanie-sebe-drugogo-ottsa-i-priznanie-rebyonka-svoim",
           "title": "Приписывание себе другого отца и признание ребёнка своим",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -38584,7 +38584,7 @@
           "source": "Абу Дауд"
         },
         {
-          "href": "/library/topics?topic=jau-8389-branch",
+          "href": "/library/topics/ustanovlenie-ottsovstva-po-pravilu-brachnogo-lozha",
           "title": "Установление отцовства по правилу брачного ложа",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -38775,7 +38775,7 @@
           "source": "Ат-Тирмизи"
         },
         {
-          "href": "/library/topics?topic=jau-8398-branch",
+          "href": "/library/topics/opredelenie-rodstva-po-vneshnemu-skhodstvu",
           "title": "Определение родства по внешнему сходству",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -38797,7 +38797,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=jau-8398-branch",
+          "href": "/library/topics/opredelenie-rodstva-po-vneshnemu-skhodstvu",
           "title": "Определение родства по внешнему сходству",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -38897,7 +38897,7 @@
           "source": "Абу Дауд"
         },
         {
-          "href": "/library/topics?topic=jau-8400-branch",
+          "href": "/library/topics/pripisyvanie-sebe-drugogo-ottsa-i-priznanie-rebyonka-svoim",
           "title": "Приписывание себе другого отца и признание ребёнка своим",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -38943,7 +38943,7 @@
           "source": "Абу Дауд"
         },
         {
-          "href": "/library/topics?topic=jau-8409-branch",
+          "href": "/library/topics/pripisyvanie-sebya-k-drugim-pokrovitelyam-po-pravu-vala",
           "title": "Приписывание себя к другим покровителям по праву вала",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -38975,7 +38975,7 @@
           "source": "Абу Дауд"
         },
         {
-          "href": "/library/topics?topic=jau-8411-branch",
+          "href": "/library/topics/opeka-nad-rebyonkom-kogda-odin-iz-roditeley-prinimaet-islam",
           "title": "Опека над ребёнком, когда один из родителей принимает ислам",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -39246,13 +39246,13 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=jau-4977-book",
+          "href": "/library/topics/brachnyy-dar-makhr",
           "title": "Брачный дар (махр)",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
         },
         {
-          "href": "/library/topics?topic=jau-4989-section",
+          "href": "/library/topics/pravila-kasayushchiesya-brachnogo-dara-makhra",
           "title": "Правила, касающиеся брачного дара (махра)",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -39399,7 +39399,7 @@
           "source": "Ат-Тирмизи"
         },
         {
-          "href": "/library/topics?topic=jau-4977-section",
+          "href": "/library/topics/razmer-brachnogo-dara-makhra-i-chto-mozhno-im-naznachit",
           "title": "Размер брачного дара (махра) и что можно им назначить",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -39516,7 +39516,7 @@
           "source": "Ат-Тирмизи"
         },
         {
-          "href": "/library/topics?topic=jau-4977-section",
+          "href": "/library/topics/razmer-brachnogo-dara-makhra-i-chto-mozhno-im-naznachit",
           "title": "Размер брачного дара (махра) и что можно им назначить",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -39556,7 +39556,7 @@
           "source": "Абу Дауд"
         },
         {
-          "href": "/library/topics?topic=jau-4977-section",
+          "href": "/library/topics/razmer-brachnogo-dara-makhra-i-chto-mozhno-im-naznachit",
           "title": "Размер брачного дара (махра) и что можно им назначить",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -39577,7 +39577,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=jau-4977-section",
+          "href": "/library/topics/razmer-brachnogo-dara-makhra-i-chto-mozhno-im-naznachit",
           "title": "Размер брачного дара (махра) и что можно им назначить",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -39629,7 +39629,7 @@
           "source": "Абу Дауд"
         },
         {
-          "href": "/library/topics?topic=jau-4977-section",
+          "href": "/library/topics/razmer-brachnogo-dara-makhra-i-chto-mozhno-im-naznachit",
           "title": "Размер брачного дара (махра) и что можно им назначить",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -39649,7 +39649,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=jau-4977-section",
+          "href": "/library/topics/razmer-brachnogo-dara-makhra-i-chto-mozhno-im-naznachit",
           "title": "Размер брачного дара (махра) и что можно им назначить",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -39750,7 +39750,7 @@
           "source": "Ат-Тирмизи"
         },
         {
-          "href": "/library/topics?topic=jau-4977-section",
+          "href": "/library/topics/razmer-brachnogo-dara-makhra-i-chto-mozhno-im-naznachit",
           "title": "Размер брачного дара (махра) и что можно им назначить",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -39782,7 +39782,7 @@
           "source": "Муслим"
         },
         {
-          "href": "/library/topics?topic=jau-4977-section",
+          "href": "/library/topics/razmer-brachnogo-dara-makhra-i-chto-mozhno-im-naznachit",
           "title": "Размер брачного дара (махра) и что можно им назначить",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -39815,7 +39815,7 @@
           "source": "Абу Дауд"
         },
         {
-          "href": "/library/topics?topic=jau-4989-branch",
+          "href": "/library/topics/kogda-razmer-brachnogo-dara-ne-ogovoryon",
           "title": "Когда размер брачного дара не оговорён",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -39877,7 +39877,7 @@
           "source": "Ат-Тирмизи"
         },
         {
-          "href": "/library/topics?topic=jau-4989-branch",
+          "href": "/library/topics/kogda-razmer-brachnogo-dara-ne-ogovoryon",
           "title": "Когда размер брачного дара не оговорён",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -39916,7 +39916,7 @@
           "source": "Указатель Корана"
         },
         {
-          "href": "/library/topics?topic=jau-4989-branch",
+          "href": "/library/topics/kogda-razmer-brachnogo-dara-ne-ogovoryon",
           "title": "Когда размер брачного дара не оговорён",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -39955,7 +39955,7 @@
           "source": "Указатель Корана"
         },
         {
-          "href": "/library/topics?topic=jau-4989-branch",
+          "href": "/library/topics/kogda-razmer-brachnogo-dara-ne-ogovoryon",
           "title": "Когда размер брачного дара не оговорён",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -39976,7 +39976,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=jau-4989-branch",
+          "href": "/library/topics/kogda-razmer-brachnogo-dara-ne-ogovoryon",
           "title": "Когда размер брачного дара не оговорён",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -40033,7 +40033,7 @@
           "source": "Абу Дауд"
         },
         {
-          "href": "/library/topics?topic=jau-4994-branch",
+          "href": "/library/topics/chto-dayut-zhene-do-supruzheskoy-blizosti",
           "title": "Что дают жене до супружеской близости",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -40072,7 +40072,7 @@
           "source": "Абу Дауд"
         },
         {
-          "href": "/library/topics?topic=jau-4994-branch",
+          "href": "/library/topics/chto-dayut-zhene-do-supruzheskoy-blizosti",
           "title": "Что дают жене до супружеской близости",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -40111,7 +40111,7 @@
           "source": "Абу Дауд"
         },
         {
-          "href": "/library/topics?topic=jau-4994-branch",
+          "href": "/library/topics/chto-dayut-zhene-do-supruzheskoy-blizosti",
           "title": "Что дают жене до супружеской близости",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -40279,19 +40279,19 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=jau-4643-book",
+          "href": "/library/topics/milostynya-sadaka",
           "title": "Милостыня (садака)",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
         },
         {
-          "href": "/library/topics?topic=jau-4643-section",
+          "href": "/library/topics/o-dostoinstve-i-etikete-milostyni",
           "title": "О достоинстве и этикете милостыни",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
         },
         {
-          "href": "/library/topics?topic=jau-4665-section",
+          "href": "/library/topics/pravila-razdachi-milostyni-sadaki",
           "title": "Правила раздачи милостыни (садаки)",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -40879,7 +40879,7 @@
           "source": "Муслим"
         },
         {
-          "href": "/library/topics?topic=jau-4643-section",
+          "href": "/library/topics/o-dostoinstve-i-etikete-milostyni",
           "title": "О достоинстве и этикете милостыни",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -40942,7 +40942,7 @@
           "source": "Муслим"
         },
         {
-          "href": "/library/topics?topic=jau-4643-section",
+          "href": "/library/topics/o-dostoinstve-i-etikete-milostyni",
           "title": "О достоинстве и этикете милостыни",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -41006,7 +41006,7 @@
           "source": "Абу Дауд"
         },
         {
-          "href": "/library/topics?topic=jau-4643-section",
+          "href": "/library/topics/o-dostoinstve-i-etikete-milostyni",
           "title": "О достоинстве и этикете милостыни",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -41070,7 +41070,7 @@
           "source": "Муслим"
         },
         {
-          "href": "/library/topics?topic=jau-4643-section",
+          "href": "/library/topics/o-dostoinstve-i-etikete-milostyni",
           "title": "О достоинстве и этикете милостыни",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -41120,7 +41120,7 @@
           "source": "Ат-Тирмизи"
         },
         {
-          "href": "/library/topics?topic=jau-4643-section",
+          "href": "/library/topics/o-dostoinstve-i-etikete-milostyni",
           "title": "О достоинстве и этикете милостыни",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -41141,7 +41141,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=jau-4643-section",
+          "href": "/library/topics/o-dostoinstve-i-etikete-milostyni",
           "title": "О достоинстве и этикете милостыни",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -41186,7 +41186,7 @@
           "source": "Абу Дауд"
         },
         {
-          "href": "/library/topics?topic=jau-4643-section",
+          "href": "/library/topics/o-dostoinstve-i-etikete-milostyni",
           "title": "О достоинстве и этикете милостыни",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -41226,7 +41226,7 @@
           "source": "Абу Дауд"
         },
         {
-          "href": "/library/topics?topic=jau-4643-section",
+          "href": "/library/topics/o-dostoinstve-i-etikete-milostyni",
           "title": "О достоинстве и этикете милостыни",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -41429,7 +41429,7 @@
           "source": "Ат-Тирмизи"
         },
         {
-          "href": "/library/topics?topic=jau-4665-branch",
+          "href": "/library/topics/milostynya-po-sredstvam-i-preimushchestvo-blizkikh",
           "title": "Милостыня по средствам и преимущество близких",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -41481,7 +41481,7 @@
           "source": "Абу Дауд"
         },
         {
-          "href": "/library/topics?topic=jau-4665-branch",
+          "href": "/library/topics/milostynya-po-sredstvam-i-preimushchestvo-blizkikh",
           "title": "Милостыня по средствам и преимущество близких",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -41527,7 +41527,7 @@
           "source": "Абу Дауд"
         },
         {
-          "href": "/library/topics?topic=jau-4665-branch",
+          "href": "/library/topics/milostynya-po-sredstvam-i-preimushchestvo-blizkikh",
           "title": "Милостыня по средствам и преимущество близких",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -41565,7 +41565,7 @@
           "source": "Абу Дауд"
         },
         {
-          "href": "/library/topics?topic=jau-4665-branch",
+          "href": "/library/topics/milostynya-po-sredstvam-i-preimushchestvo-blizkikh",
           "title": "Милостыня по средствам и преимущество близких",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -41649,7 +41649,7 @@
           "source": "Тафсир"
         },
         {
-          "href": "/library/topics?topic=jau-4665-branch",
+          "href": "/library/topics/milostynya-po-sredstvam-i-preimushchestvo-blizkikh",
           "title": "Милостыня по средствам и преимущество близких",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -41737,7 +41737,7 @@
           "source": "Указатель Корана"
         },
         {
-          "href": "/library/topics?topic=jau-4665-branch",
+          "href": "/library/topics/milostynya-po-sredstvam-i-preimushchestvo-blizkikh",
           "title": "Милостыня по средствам и преимущество близких",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -41785,7 +41785,7 @@
           "source": "Аль-Бухари"
         },
         {
-          "href": "/library/topics?topic=jau-4665-branch",
+          "href": "/library/topics/milostynya-po-sredstvam-i-preimushchestvo-blizkikh",
           "title": "Милостыня по средствам и преимущество близких",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -41818,7 +41818,7 @@
           "source": "Аль-Бухари"
         },
         {
-          "href": "/library/topics?topic=jau-4665-branch",
+          "href": "/library/topics/milostynya-po-sredstvam-i-preimushchestvo-blizkikh",
           "title": "Милостыня по средствам и преимущество близких",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -41906,7 +41906,7 @@
           "source": "Абу Дауд"
         },
         {
-          "href": "/library/topics?topic=jau-4677-branch",
+          "href": "/library/topics/milostynya-iz-imushchestva-domashnego-khozyaystva",
           "title": "Милостыня из имущества домашнего хозяйства",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -41993,7 +41993,7 @@
           "source": "Абу Дауд"
         },
         {
-          "href": "/library/topics?topic=jau-4677-branch",
+          "href": "/library/topics/milostynya-iz-imushchestva-domashnego-khozyaystva",
           "title": "Милостыня из имущества домашнего хозяйства",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -42071,7 +42071,7 @@
           "source": "Ат-Тирмизи"
         },
         {
-          "href": "/library/topics?topic=jau-4677-branch",
+          "href": "/library/topics/milostynya-iz-imushchestva-domashnego-khozyaystva",
           "title": "Милостыня из имущества домашнего хозяйства",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -42110,7 +42110,7 @@
           "source": "Абу Дауд"
         },
         {
-          "href": "/library/topics?topic=jau-4677-branch",
+          "href": "/library/topics/milostynya-iz-imushchestva-domashnego-khozyaystva",
           "title": "Милостыня из имущества домашнего хозяйства",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -42152,7 +42152,7 @@
           "source": "Муслим"
         },
         {
-          "href": "/library/topics?topic=jau-4677-branch",
+          "href": "/library/topics/milostynya-iz-imushchestva-domashnego-khozyaystva",
           "title": "Милостыня из имущества домашнего хозяйства",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -42258,7 +42258,7 @@
           "source": "Ат-Тирмизи"
         },
         {
-          "href": "/library/topics?topic=jau-4683-branch",
+          "href": "/library/topics/pokupka-i-vozvrat-otdannoy-milostyni",
           "title": "Покупка и возврат отданной милостыни",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -42341,7 +42341,7 @@
           "source": "Ат-Тирмизи"
         },
         {
-          "href": "/library/topics?topic=jau-4685-branch",
+          "href": "/library/topics/vakf-kak-prodolzhayushchayasya-milostynya",
           "title": "Вакф как продолжающаяся милостыня",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -42413,7 +42413,7 @@
           "source": "Ат-Тирмизи"
         },
         {
-          "href": "/library/topics?topic=jau-4686-branch",
+          "href": "/library/topics/podschyot-podannoy-milostyni",
           "title": "Подсчёт поданной милостыни",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -42507,7 +42507,7 @@
           "source": "Ат-Тирмизи"
         },
         {
-          "href": "/library/topics?topic=jau-4688-branch",
+          "href": "/library/topics/milostynya-za-umershego",
           "title": "Милостыня за умершего",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -42570,7 +42570,7 @@
           "source": "Абу Дауд"
         },
         {
-          "href": "/library/topics?topic=jau-4688-branch",
+          "href": "/library/topics/milostynya-za-umershego",
           "title": "Милостыня за умершего",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -42616,7 +42616,7 @@
           "source": "Абу Дауд"
         },
         {
-          "href": "/library/topics?topic=jau-4685-branch",
+          "href": "/library/topics/vakf-kak-prodolzhayushchayasya-milostynya",
           "title": "Вакф как продолжающаяся милостыня",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -42912,7 +42912,7 @@
           "source": "Муслим"
         },
         {
-          "href": "/library/topics?topic=jau-4643-section",
+          "href": "/library/topics/o-dostoinstve-i-etikete-milostyni",
           "title": "О достоинстве и этикете милостыни",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -42958,7 +42958,7 @@
           "source": "Муслим"
         },
         {
-          "href": "/library/topics?topic=jau-4643-section",
+          "href": "/library/topics/o-dostoinstve-i-etikete-milostyni",
           "title": "О достоинстве и этикете милостыни",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -42979,7 +42979,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=jau-4643-section",
+          "href": "/library/topics/o-dostoinstve-i-etikete-milostyni",
           "title": "О достоинстве и этикете милостыни",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -43025,7 +43025,7 @@
           "source": "Аль-Бухари"
         },
         {
-          "href": "/library/topics?topic=jau-4665-branch",
+          "href": "/library/topics/milostynya-po-sredstvam-i-preimushchestvo-blizkikh",
           "title": "Милостыня по средствам и преимущество близких",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -43112,7 +43112,7 @@
           "source": "Муслим"
         },
         {
-          "href": "/library/topics?topic=jau-4688-branch",
+          "href": "/library/topics/milostynya-za-umershego",
           "title": "Милостыня за умершего",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -43163,7 +43163,7 @@
           "source": "Муслим"
         },
         {
-          "href": "/library/topics?topic=jau-4665-branch",
+          "href": "/library/topics/milostynya-po-sredstvam-i-preimushchestvo-blizkikh",
           "title": "Милостыня по средствам и преимущество близких",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -43191,7 +43191,7 @@
           "source": "Словарь"
         },
         {
-          "href": "/library/topics?topic=jau-4053-chapter",
+          "href": "/library/topics/molitva-v-sostoyanii-strakha",
           "title": "Молитва в состоянии страха",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -43511,7 +43511,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=jau-4641-book",
+          "href": "/library/topics/pravdivost",
           "title": "Правдивость",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -43644,7 +43644,7 @@
           "source": "Ат-Тирмизи"
         },
         {
-          "href": "/library/topics?topic=jau-4641-book",
+          "href": "/library/topics/pravdivost",
           "title": "Правдивость",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -43691,7 +43691,7 @@
           "source": "Ат-Тирмизи"
         },
         {
-          "href": "/library/topics?topic=jau-4641-book",
+          "href": "/library/topics/pravdivost",
           "title": "Правдивость",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -43804,7 +43804,7 @@
           "source": "Муслим"
         },
         {
-          "href": "/library/topics?topic=jau-6187-entry",
+          "href": "/library/topics/pokhod-na-tabuk",
           "title": "Поход на Табук",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -44103,7 +44103,7 @@
           "source": "Муслим"
         },
         {
-          "href": "/library/topics?topic=jau-9184-book",
+          "href": "/library/topics/litsemerie",
           "title": "Лицемерие",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -44187,7 +44187,7 @@
           "source": "Муслим"
         },
         {
-          "href": "/library/topics?topic=jau-327-branch",
+          "href": "/library/topics/sokrytie-nedostatkov-tovara",
           "title": "Сокрытие недостатков товара",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -44369,7 +44369,7 @@
           "source": "Ат-Тирмизи"
         },
         {
-          "href": "/library/topics?topic=jau-4622-book",
+          "href": "/library/topics/terpenie",
           "title": "Терпение",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -44511,7 +44511,7 @@
           "source": "Ат-Тирмизи"
         },
         {
-          "href": "/library/topics?topic=jau-4622-book",
+          "href": "/library/topics/terpenie",
           "title": "Терпение",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -44668,7 +44668,7 @@
           "source": "Ат-Тирмизи"
         },
         {
-          "href": "/library/topics?topic=jau-7359-section",
+          "href": "/library/topics/nagrada-za-terpenie-pri-potere-rebyonka",
           "title": "Награда за терпение при потере ребёнка",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -44722,7 +44722,7 @@
           "source": "Ат-Тирмизи"
         },
         {
-          "href": "/library/topics?topic=jau-7340-section",
+          "href": "/library/topics/nagrada-za-terpenie-pri-bolezni-i-ispytaniyakh",
           "title": "Награда за терпение при болезни и испытаниях",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -44757,7 +44757,7 @@
           "source": "Аль-Бухари"
         },
         {
-          "href": "/library/topics?topic=jau-4622-book",
+          "href": "/library/topics/terpenie",
           "title": "Терпение",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -44801,7 +44801,7 @@
           "source": "Муслим"
         },
         {
-          "href": "/library/topics?topic=jau-7340-section",
+          "href": "/library/topics/nagrada-za-terpenie-pri-bolezni-i-ispytaniyakh",
           "title": "Награда за терпение при болезни и испытаниях",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -44821,7 +44821,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=jau-4622-book",
+          "href": "/library/topics/terpenie",
           "title": "Терпение",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -44934,7 +44934,7 @@
           "source": "Муслим"
         },
         {
-          "href": "/library/topics?topic=jau-4622-book",
+          "href": "/library/topics/terpenie",
           "title": "Терпение",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -45008,7 +45008,7 @@
           "source": "Абу Дауд"
         },
         {
-          "href": "/library/topics?topic=jau-7359-section",
+          "href": "/library/topics/nagrada-za-terpenie-pri-potere-rebyonka",
           "title": "Награда за терпение при потере ребёнка",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -45046,7 +45046,7 @@
           "source": "Муслим"
         },
         {
-          "href": "/library/topics?topic=jau-4622-book",
+          "href": "/library/topics/terpenie",
           "title": "Терпение",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -45066,7 +45066,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=jau-4622-book",
+          "href": "/library/topics/terpenie",
           "title": "Терпение",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -45141,7 +45141,7 @@
           "source": "Ат-Тирмизи"
         },
         {
-          "href": "/library/topics?topic=jau-7340-section",
+          "href": "/library/topics/nagrada-za-terpenie-pri-bolezni-i-ispytaniyakh",
           "title": "Награда за терпение при болезни и испытаниях",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -45301,7 +45301,7 @@
       ],
       "links": [
         {
-          "href": "/library/topics?topic=jau-4622-book",
+          "href": "/library/topics/terpenie",
           "title": "Терпение",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -45327,7 +45327,7 @@
           "source": "Ат-Тирмизи"
         },
         {
-          "href": "/library/topics?topic=jau-4622-book",
+          "href": "/library/topics/terpenie",
           "title": "Терпение",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -45734,7 +45734,7 @@
           "source": "Ат-Тирмизи"
         },
         {
-          "href": "/library/topics?topic=jau-7340-section",
+          "href": "/library/topics/nagrada-za-terpenie-pri-bolezni-i-ispytaniyakh",
           "title": "Награда за терпение при болезни и испытаниях",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"
@@ -45808,7 +45808,7 @@
           "source": "Абу Дауд"
         },
         {
-          "href": "/library/topics?topic=jau-2133-section",
+          "href": "/library/topics/terpenie-v-molbe-prosby-za-sebya-i-za-drugikh",
           "title": "Терпение в мольбе, просьбы за себя и за других",
           "kind": "hadith_topic",
           "source": "Указатель хадисов"

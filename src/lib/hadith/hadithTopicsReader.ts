@@ -3,7 +3,7 @@ import { collections, hadithTextAndNotes, recordPath, text, type HadithRecord } 
 import { chapterPath } from './paths';
 import { collectionIconPresets } from './symbols';
 import { hadithTopicOutline, hadithTopicSource, hadithsForTopic } from '../library-search/hadithTopics';
-import { hadithTopicsId, hadithTopicsPath } from '../library-search/paths';
+import { hadithTopicsId, hadithTopicsPath, hadithTopicSlug } from '../library-search/paths';
 
 type Section = typeof hadithTopicOutline[number];
 type TopicAdditionGroup = { title: string; references: { collection: string; record_id: string; note: string }[] };
@@ -54,6 +54,7 @@ export interface HadithTopicNode {
 }
 
 const sectionsById = new Map(hadithTopicOutline.map(section => [section.id, section]));
+const sectionsBySlug = new Map(hadithTopicOutline.map(section => [hadithTopicSlug(section), section]));
 const childrenByParent = new Map<string, Section[]>();
 for (const section of hadithTopicOutline) {
   const parent = section.parent_id;
@@ -121,7 +122,12 @@ function topicDetails(selected: Section, params: URLSearchParams) {
   const requestedPage = Number(params.get('page'));
   const page = Number.isInteger(requestedPage) ? Math.min(lastPage, Math.max(1, requestedPage)) : 1;
   const start = scope ? (page - 1) * 30 : 0;
-  const pageHref = (number: number) => `${href}&collection=${scope?.collection}&page=${number}`;
+  const pageParams = new URLSearchParams();
+  if (scope) pageParams.set('collection', scope.collection);
+  const pageHref = (number: number) => {
+    pageParams.set('page', String(number));
+    return `${href}?${pageParams}`;
+  };
 
   return {
     href, firstNumber: first_number, lastNumber: last_number, breadcrumb, draftTranslation,
@@ -133,7 +139,7 @@ function topicDetails(selected: Section, params: URLSearchParams) {
     collections: linkedCollections.map(({ id, title, rows }) => ({
       id, title, count: rows.length,
       rows: rows.slice(start, start + (scope ? 30 : 12)).map(({ record, ...row }) => ({ ...row, ...hadithPreview(record) })),
-      allHref: !scope && rows.length > 12 ? `${href}&collection=${id}` : undefined,
+      allHref: !scope && rows.length > 12 ? `${href}?collection=${id}` : undefined,
     })),
     sourceReferences: !scope ? references
       .flatMap(reference => {
@@ -154,8 +160,10 @@ function topicDetails(selected: Section, params: URLSearchParams) {
   };
 }
 
-export function readHadithTopicsView(params: URLSearchParams) {
-  const selected = sectionsById.get(params.get('topic') ?? '');
+export function readHadithTopicsView(params: URLSearchParams, topicSlug?: string) {
+  const selected = topicSlug
+    ? sectionsBySlug.get(topicSlug)
+    : sectionsById.get(params.get('topic') ?? '');
   let parent = selected;
   const openTopicIds: string[] = [];
   while (parent && parent.kind !== 'book') {
@@ -166,7 +174,7 @@ export function readHadithTopicsView(params: URLSearchParams) {
   return {
     collection: hadithTopicsId, book: parent?.first_number, chapter: selected?.id,
     title: selected?.title_ru ?? hadithTopicsCatalog.title, arabic: selected?.title_ar,
-    records: [], canonicalPath: hadithTopicsPath, noindex: !!selected,
+    records: [], canonicalPath: selected?.href ?? hadithTopicsPath, noindex: !!selected,
     hadithIndex: {
       source: { title: hadithTopicSource.title, author: hadithTopicSource.author, href: hadithTopicSource.text_url },
       topic: selected ? topicDetails(selected, params) : undefined,

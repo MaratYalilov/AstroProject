@@ -27,7 +27,7 @@ assert.equal(travelCard.id, 30);
 assert.equal(travelCard.topic, 'fasting');
 assert.equal(travelCard.topicLabel, 'Пост');
 assert.deepEqual(travelCard.choices.map(choice => exactCatalogCard(choice)?.id), [31, 35, 33, 34]);
-assert.equal(exactCatalogCard(travelCard.choices[3]).links[0].href, '/library/topics?topic=travel-arrival');
+assert.equal(exactCatalogCard(travelCard.choices[3]).links[0].href, '/library/topics/soblyudenie-posta-v-den-vozvrashcheniya-iz-poezdki');
 for (const query of ['как держать уразу в пути', 'Как соблюдать пост в дороге?', 'как поститься в поездке',
   'как в дороге держать уразу', 'как путнику поститься', 'как правильно держать пост во время поездки',
   'как в поездке соблюдать пост', 'как поститься в дороге']) {
@@ -77,7 +77,7 @@ for (const query of ['когда начинается ураза', 'Когда �
   assert.equal(card?.id, 125, query);
   assert.deepEqual(card.choices.map(choice => exactCatalogCard(choice)?.id), [12, 22], query);
   assert.deepEqual(card.links.map(link => link.href).sort(), [
-    '/library/topics?topic=moon-sighting', '/quran/read/surah/2-al-bakara#quran-ayah-2-187',
+    '/library/topics/nachalo-posta-po-nablyudeniyu-novoy-luny', '/quran/read/surah/2-al-bakara#quran-ayah-2-187',
   ], query);
   assert.ok(!searchLibrary(query).hits.some(hit => hit.id === 'saadi-12:111'), query);
 }
@@ -233,6 +233,11 @@ const russianCollator = new Intl.Collator('ru', { ignorePunctuation: true });
 const indexChapters = hadithTopicOutline.filter(topic => topic.kind === 'book').sort((a, b) => russianCollator.compare(a.title_ru, b.title_ru));
 assert.deepEqual(hadithIndexCatalog.books.map(chapter => chapter.href), indexChapters.map(chapter => chapter.href));
 assert.equal(readView(hadithIndexCatalog.href)?.collection, hadithIndexCatalog.id);
+const greed = readView('/library/topics/alchnost');
+assert.equal(greed.title, 'Алчность');
+assert.equal(greed.chapter, 'jau-1966-book');
+assert.equal(greed.canonicalPath, '/library/topics/alchnost');
+assert.equal(readView('/library/topics?topic=jau-1966-book').chapter, 'jau-1966-book');
 const ummSalama = readView(`${hadithIndexCatalog.href}?topic=jau-8947-entry`).hadithIndex.topic;
 assert.deepEqual(ummSalama.collections, []);
 assert.deepEqual(ummSalama.sourceReferences, [{ number: 8947, sources: [{ title: 'Сунан ан-Насаи', locator: 'т. 6, с. 81' }] }]);

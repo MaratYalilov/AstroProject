@@ -185,7 +185,7 @@ def read_json(path):
     return json.loads(path.read_text(encoding="utf-8"))
 
 
-def load_model(model_path):
+def load_model(model_path, *, dtype=None):
     os.environ["HF_HUB_OFFLINE"] = "1"
     os.environ["TRANSFORMERS_OFFLINE"] = "1"
     import torch
@@ -194,7 +194,8 @@ def load_model(model_path):
 
     torch.set_num_threads(min(4, os.cpu_count() or 1))
     snapshot = model_path or snapshot_download(MODEL, local_files_only=True)
-    model = SentenceTransformer(str(snapshot), local_files_only=True, device="cpu")
+    model_kwargs = {"dtype": dtype} if dtype is not None else {}
+    model = SentenceTransformer(str(snapshot), local_files_only=True, device="cpu", model_kwargs=model_kwargs)
     model.max_seq_length = MAX_SEQUENCE
     return model, snapshot
 

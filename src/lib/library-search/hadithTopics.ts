@@ -1,7 +1,7 @@
 import hadithIndex from '../../data/hadith-index/hadith-index.json';
 import { collections, indexes, recordPath, type HadithRecord } from '../hadith/collections';
 import { canonicalizeNameTokens, matchesSearchTerm, normalizeSearch } from '../hadith/searchText';
-import { hadithTopicsPath } from './paths';
+import { hadithTopicsPath, hadithTopicPath } from './paths';
 
 interface HadithSection {
   id: string;
@@ -68,7 +68,7 @@ const normalize = (value: string) => nameTokens(value).join(' ');
 
 export const hadithTopicOutline = sections.map(section => {
   const trail = hadithTopicTrail(section.id);
-  return { ...section, depth: trail.length - 1, href: `${hadithTopicsPath}?topic=${section.id}`,
+  return { ...section, depth: trail.length - 1, href: hadithTopicPath(section),
     breadcrumb: trail.slice(0, -1).map(parent => parent.title_ru).join(' / ') };
 });
 

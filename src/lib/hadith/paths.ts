@@ -15,7 +15,7 @@ export function quranAyahPath(surah: number, ayah: number) {
 }
 export const saadiAyahPath = (surah: number, ayah: number) => quranAyahPath(surah, ayah).replace(quranReaderPath, saadiReaderPath);
 export const unassignedChapter = (book: number) => ({ id: `unassigned-${book}`, book_id: book, title_ru: 'Хадисы без указанной главы' });
-function titleWords(title: string) {
+export function titleWords(title: string) {
   return [...title.toLowerCase()].map(char => transliteration[char] ?? char).join('')
     .replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').split('-').filter(Boolean);
 }

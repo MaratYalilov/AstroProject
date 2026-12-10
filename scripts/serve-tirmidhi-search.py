@@ -59,7 +59,11 @@ def read_manifest(directory, model_path, scope="tirmidhi"):
 def query_encoder(model):
     @lru_cache(maxsize=128)
     def encode(query):
-        return model.encode(TOOLS["QUERY_PREFIX"] + query, normalize_embeddings=True, show_progress_bar=False)
+        vector = model.encode(TOOLS["QUERY_PREFIX"] + query, normalize_embeddings=True, show_progress_bar=False)
+        if vector.dtype == np.float32:
+            return vector
+        vector = vector.astype(np.float32)
+        return vector / np.linalg.norm(vector)
     return encode
 
 
@@ -177,7 +181,7 @@ def open_topic_search(resources, directory, model_path, encode):
             print(f"Hadith topic index unavailable at {path}: {error}", file=sys.stderr, flush=True)
 
 
-def serve(searches, reranker, topics=None, catalog=None):
+def serve(searches, reranker, topics=None, catalog=None, *, port=8766):
     health = {scope: {"collection": search.name, "records": len(search.record_ids)}
               for scope, search in searches.items()}
     topic_health = {"collection": topics.name, "points": topics.count} if topics else None
@@ -246,8 +250,8 @@ def serve(searches, reranker, topics=None, catalog=None):
             except ConnectionError:
                 pass
 
-    with HTTPServer(("127.0.0.1", 8766), Handler) as server:
-        print(f"Hadith search at http://127.0.0.1:8766 ({', '.join(searches)})", flush=True)
+    with HTTPServer(("127.0.0.1", port), Handler) as server:
+        print(f"Hadith search at http://127.0.0.1:{port} ({', '.join(searches)})", flush=True)
         server.serve_forever()
 
 
@@ -258,9 +262,14 @@ def main():
     parser.add_argument("--topics-index", type=Path, help="Override the automatically selected local hadith topic index")
     parser.add_argument("--catalog-index-root", type=Path, help="Root containing the versioned library intent indices")
     parser.add_argument("--model-path", required=True, type=Path)
+    parser.add_argument("--model-dtype", choices=("float32", "float16"),
+                        help="E5 inference precision. float16 reduces model memory on CPU")
+    parser.add_argument("--port", type=int, default=8766, help="Loopback HTTP port (default: 8766)")
     parser.add_argument("--reranker-path", type=Path)
     parser.add_argument("--onnxruntime-path", type=Path)
     args = parser.parse_args()
+    if not 1 <= args.port <= 65535:
+        parser.error("--port must be between 1 and 65535")
     directories = {"tirmidhi": args.index}
     if args.collections:
         directories.update({scope: args.collections / scope for scope in EXTRA_COLLECTIONS})
@@ -268,7 +277,7 @@ def main():
         manifests = {scope: read_manifest(directory, args.model_path, scope) for scope, directory in directories.items()}
     except ValueError as error:
         parser.error(str(error))
-    model, _ = TOOLS["load_model"](args.model_path)
+    model, _ = TOOLS["load_model"](args.model_path, dtype=args.model_dtype)
     encode = query_encoder(model)
     reranker = None
     if args.reranker_path:
@@ -288,7 +297,7 @@ def main():
         except Exception as error:
             print(f"Library intent catalog unavailable: {error}", file=sys.stderr, flush=True)
             catalog = None
-        serve(searches, reranker, topics, catalog)
+        serve(searches, reranker, topics, catalog, port=args.port)
 
 
 if __name__ == "__main__":

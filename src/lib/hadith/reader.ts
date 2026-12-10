@@ -69,6 +69,13 @@ function readPage(path: string): ReaderView | null {
   if (pathname.replace(/\/$/, '') === hadithTopicsPath) {
     return readHadithTopicsView(new URLSearchParams(separator === -1 ? '' : path.slice(separator + 1)));
   }
+  const hadithTopicMatch = /^\/library\/topics\/([^/?]+)\/?$/.exec(pathname);
+  if (hadithTopicMatch) {
+    return readHadithTopicsView(
+      new URLSearchParams(separator === -1 ? '' : path.slice(separator + 1)),
+      decodeURIComponent(hadithTopicMatch[1]),
+    );
+  }
   if (/^\/quran\/saadi(?:\/|$)/.test(pathname)) return readSaadiView(pathname);
   if (/^\/quran\/topics(?:\/|$)/.test(pathname)) return readQuranTopicsView(pathname);
   if (/^\/quran\/read(?:\/|$)/.test(pathname)) return readQuranView(pathname);
