@@ -32,23 +32,19 @@ export const GET: APIRoute = ({ url, request }) => {
     const find = (matches?: HybridSearchMatch[], topicIds?: string[]) =>
       searchLibrary(query, scope, page, grade, group as SearchGroup, hadithField, matches, topicIds);
     const endpoint = params.get('hybrid') === '1' && hadithSearchEndpoint(url.hostname);
-    if (endpoint && shouldRefineTopics(scope, query, group as SearchGroup)) {
-      return semanticHadithTopicIds(endpoint, query, request.signal).then(ids => {
-        const results = find(undefined, ids);
-        return readerResponse(ids === undefined ? { ...results, hybridUnavailable: true } : results);
-      });
-    }
+    const refineTopics = endpoint && shouldRefineTopics(scope, query, group as SearchGroup);
     const hybridScope = endpoint && hybridHadithScope(scope, query, grade, group as SearchGroup);
     const useCatalog = canShowCatalog(scope, group as SearchGroup, page, grade, hadithField, query);
     const exact = useCatalog ? exactCatalogCard(query) : undefined;
     const rerankParam = params.get('rerank');
     const rerank = rerankParam === '1' ? true : rerankParam === '0' ? false : undefined;
-    if (endpoint && (hybridScope || (useCatalog && !exact))) {
+    if (endpoint && (refineTopics || hybridScope || (useCatalog && !exact))) {
       return Promise.all([
+        refineTopics ? semanticHadithTopicIds(endpoint, query, request.signal) : undefined,
         hybridScope ? semanticHadithMatches(endpoint, hybridScope, query, hadithField, request.signal, rerank) : undefined,
         useCatalog && !exact ? semanticCatalogCard(endpoint, query, request.signal) : exact,
-      ]).then(([matches, catalogCard]) => readerResponse({ ...find(matches), catalogCard,
-        hybridUnavailable: hybridScope && matches === undefined ? true : undefined }));
+      ]).then(([topicIds, matches, catalogCard]) => readerResponse({ ...find(matches, topicIds), catalogCard,
+        hybridUnavailable: (refineTopics && topicIds === undefined) || (hybridScope && matches === undefined) ? true : undefined }));
     }
     data = { ...find(), catalogCard: exact };
   }

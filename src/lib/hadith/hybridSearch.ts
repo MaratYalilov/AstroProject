@@ -15,7 +15,7 @@ export function canShowCatalog(scope: string, group: SearchGroup, page: number, 
 }
 
 export function shouldRefineTopics(scope: string, query: string, group: SearchGroup) {
-  return !scope && group === 'topic' && !verseAddressKey(query) && !numberQuery.test(query)
+  return !scope && (group === 'all' || group === 'topic') && !verseAddressKey(query) && !numberQuery.test(query)
     && /(?:\p{Script=Cyrillic}|\p{Script=Arabic}){2}/u.test(normalizeSearch(query));
 }
 

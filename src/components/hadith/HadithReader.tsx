@@ -514,8 +514,9 @@ export default function HadithReader({ catalog, initialView, enableHybrid = fals
         {!indexSearch && <div className="reader-search-groups" role="group" aria-label="Группы результатов">
           {([['all', 'Все результаты'], ['topic', 'Темы'], ['ayah', 'Аяты'], ['tafsir', 'Тафсир'], ['hadith', 'Хадисы']] as const)
             .map(([id, title]) => {
-              const pendingTopicCount = id === 'topic' && searchGroup !== 'topic' && !results.counts.topic
-                && enableHybrid && shouldRefineTopics(searchScope, submitted, 'topic');
+              const pendingTopicCount = id === 'topic' && !results.counts.topic
+                && enableHybrid && shouldRefineTopics(searchScope, submitted, 'topic')
+                && (refining || !shouldRefineTopics(searchScope, submitted, searchGroup));
               return <button key={id} aria-pressed={searchGroup === id} onClick={() => { setSearchGroup(id); setPage(1); }}>
                 {title}{id !== 'all' && !pendingTopicCount ? ` (${results.counts[id]})` : ''}
               </button>;
@@ -535,7 +536,7 @@ export default function HadithReader({ catalog, initialView, enableHybrid = fals
           </details>}
         </section>}
         <p className="reader-status" role="status">{results.catalogCard ? 'Другие результаты поиска' : 'Найдено в выбранной группе'}: {results.total}</p>
-        {results.hybridUnavailable && <p className="reader-status" role="status">Гибридный поиск недоступен. Показаны текстовые совпадения.</p>}
+        {results.hybridUnavailable && <p className="reader-status" role="status">Не удалось завершить уточнение результатов поиска.</p>}
         {results.expandedQuery && results.total > 0 && <p className="reader-status">Показаны совпадения с учётом вариантов слов.</p>}
         {(searchGroup === 'all' || searchGroup === 'topic') && results.topics.length > 0 && <section className="reader-topic-results" aria-label="Найденные темы">
           <h3>Темы и описания указателя</h3>
@@ -552,7 +553,7 @@ export default function HadithReader({ catalog, initialView, enableHybrid = fals
           </a>)}
           {searchGroup === 'all' && results.counts.topic > results.topics.length && <button onClick={() => { setSearchGroup('topic'); setPage(1); }}>Все темы ({results.counts.topic})</button>}
         </section>}
-        {!results.total && !results.catalogCard && !refining && <p className="reader-status">{indexSearch ? 'Рубрики не найдены.' : 'Попробуйте другое слово или номер аята либо хадиса.'}</p>}
+        {!results.total && !results.catalogCard && !(searchGroup === 'all' && results.topics.length) && !refining && <p className="reader-status">{indexSearch ? 'Рубрики не найдены.' : 'Попробуйте другое слово или номер аята либо хадиса.'}</p>}
         <div className="reader-hits">{results.hits.map(hit => hit.kind === 'surah' ? <a className="reader-hit" key={hit.id} href={hit.href} onClick={event => follow(event, hit.href)}>
           <strong>{hit.snippet}</strong>
         </a> : <article className="reader-hit" key={`${hit.collection}:${hit.id}`}>

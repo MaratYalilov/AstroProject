@@ -699,7 +699,9 @@ try {
   ];
   let globalRequests = 0;
   globalThis.fetch = async input => {
-    const params = new URL(input).searchParams;
+    const url = new URL(input);
+    if (url.pathname === '/search/topics') return Response.json([]);
+    const params = url.searchParams;
     assert.equal(params.get('scope'), 'all');
     assert.equal(params.get('rerank'), '1', 'Whole-library search uses MiniLM by default');
     globalRequests++;
@@ -785,6 +787,26 @@ try {
   assert.deepEqual(sentQueries, [topicQuery, 'طَوَاف الوَدَاع']);
   globalThis.fetch = async () => Response.json({ error: 'Topic index unavailable' }, { status: 503 });
   assert.deepEqual(await hybridRequest(topicQuery, '', 'all', '', undefined, 'topic'), { ...textTopics, hybridUnavailable: true });
+
+  const topicOnlyAfterRefinement = 'преступление и наказание';
+  const expectedTopics = ['jau-1932-section', 'jau-1833-section'];
+  const textResults = searchLibrary(topicOnlyAfterRefinement);
+  assert.equal(textResults.counts.topic, 0);
+  globalThis.fetch = async input => {
+    switch (new URL(input).pathname) {
+      case '/search/topics': return Response.json(expectedTopics);
+      case '/search': return Response.json([]);
+      case '/search/intents': return Response.json({ version: catalogVersion, e5: [], bm25: [] });
+      default: throw new Error('Unexpected search endpoint');
+    }
+  };
+  const refinedAll = await hybridRequest(topicOnlyAfterRefinement, '', 'all', '', undefined, 'all');
+  const refinedTopics = await hybridRequest(topicOnlyAfterRefinement, '', 'all', '', undefined, 'topic');
+  assert.deepEqual(refinedAll.topics.map(topic => topic.id), expectedTopics);
+  assert.deepEqual(refinedAll.topics, refinedTopics.topics);
+  assert.equal(refinedAll.counts.topic, refinedTopics.total);
+  assert.deepEqual(refinedAll.hits, JSON.parse(JSON.stringify(textResults.hits)));
+  assert.equal(refinedAll.hybridUnavailable, undefined);
 
   const topicIds = ['jau-1495-entry', 'moon-sighting'];
   const firstTopicPage = searchLibrary('закят', '', 1, '', 'topic', 'all', [], topicIds);

@@ -179,7 +179,7 @@ function searchLibraryPass(q: string, scope: string, page: number, grade: string
   const thematic = !scope || scope === 'quran' || scope === 'quran-topics' ? searchTopics(q) : { topics: [], verses: new Map<string, TopicReason[]>() };
   const [firstHadithTopic, ...otherHadithTopics] = scope ? [] : searchHadithTopics(q);
   const textTopics = firstHadithTopic ? [firstHadithTopic, ...thematic.topics, ...otherHadithTopics] : thematic.topics;
-  const topics = !scope && group === 'topic' && hybridTopicIds.length
+  const topics = !scope && (group === 'all' || group === 'topic') && hybridTopicIds.length
     ? [...textTopics, ...additionalHadithTopics(hybridTopicIds, new Set(textTopics.map(topic => topic.id)))] : textTopics;
   const counts = { topic: topics.length, ayah: 0, tafsir: 0, hadith: 0 };
   let unfilteredTotal = 0;
