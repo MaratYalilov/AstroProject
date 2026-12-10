@@ -1,4 +1,5 @@
 import catalogRaw from '../data/quran-index/hadith-sources.json?raw';
+import { indexes } from '../lib/hadith/collections';
 
 interface HadithBinding {
   collection: string;
@@ -6,7 +7,6 @@ interface HadithBinding {
   status: 'available' | 'pending_collection';
   record_id?: string;
   canonical_number?: string;
-  url?: string;
 }
 const catalog = JSON.parse(catalogRaw) as {
   bindings: Record<string, HadithBinding>;
@@ -22,7 +22,8 @@ export function localizeHadithSource<T extends { title: string; url?: string }>(
   if (!binding) return source;
   return {
     ...source,
-    url: binding.status === 'available' ? binding.url : undefined,
+    url: binding.status === 'available' && binding.record_id
+      ? indexes.get(binding.collection)?.paths.get(binding.record_id) : undefined,
     availability: binding.status,
     local_hadith: {
       collection: binding.collection,

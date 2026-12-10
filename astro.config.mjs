@@ -39,6 +39,12 @@ export default defineConfig({
     port: 4321
   },
   vite: {
+    plugins: [{
+      name: 'hutba:dev-json',
+      apply: 'serve',
+      // Use Vite's lightweight SSR path for the large library data files.
+      config: () => ({ json: { stringify: true, namedExports: false } }),
+    }],
     server: {
       fs: { deny: ['.env', '.env.*', '*.{crt,pem,key,p12,pfx,cer,der}', '.npmrc', '.yarnrc.yml', '**/.git/**', '**/.data/**', '**/admin.json'] },
     },

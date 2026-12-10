@@ -4,8 +4,9 @@ import type { ReaderCatalog, ReaderView, ReaderRecord, SearchResults, SearchGrou
 import type { ChapterIntroPart, HadithPart, HadithSearchField } from '../../lib/hadith/collections';
 import { displayGrades, searchGradeOptions, gradeLabel, collectionMembership, recordGrades } from '../../lib/hadith/grading';
 import { searchRanges, verseAddressKey } from '../../lib/hadith/searchText';
-import { referenceUrl } from '../../lib/hadith/references';
+import { canShowCatalog, hybridHadithScope, shouldRefineTopics } from '../../lib/hadith/hybridSearch';
 import { quranAyahPath } from '../../lib/hadith/paths';
+import { readerRedirect, targetForFragment } from '../../lib/hadith/readerLocation';
 import { hadithTopicsId } from '../../lib/library-search/paths';
 import { collectionSymbols } from '../../lib/hadith/symbols';
 import CollectionBookIcon from './CollectionBookIcon';
@@ -27,20 +28,22 @@ function ChapterIntro({ part, showArabic }: { part: ChapterIntroPart; showArabic
   </blockquote>;
 }
 
-const base = '/hadith-sbornik';
+const base = '/library';
+const readerRoute = /^\/(?:library|quran\/(?:read|saadi|topics))(?:[/?#]|$)/;
 const partLabels: Record<string, string> = {
   matn_reference: 'Отсылка к матну',
   tirmidhi_comment: 'Комментарий ат-Тирмизи',
+  compiler_comment: 'Комментарий составителя',
   narrator_comment: 'Комментарий передатчика',
   editorial_note: 'Редакционное примечание',
   transmission_note: 'Примечание о передаче',
+  attributed_wording_note: 'Вариант формулировки',
 };
 const translationLabels: Record<string, string> = {
   isnad: 'Иснад',
   matn: 'Матн',
   matn_reference: 'Отсылка к матну',
 };
-const notesTitle = 'Комментарий ат-Тирмизи и другие пометки';
 async function api<T>(params: Record<string, string>, signal?: AbortSignal): Promise<T> {
   const response = await fetch(`/api/hadith-reader.json?${new URLSearchParams(params)}`, { signal });
   if (!response.ok) throw new Error(response.status === 404 ? 'Раздел не найден.' : 'Не удалось загрузить данные. Повторите попытку.');
@@ -97,7 +100,8 @@ function Highlight({ value, query, expanded = false }: { value: string; query: s
   parts.push(value.slice(offset));
   return <>{parts}</>;
 }
-function StructuredTranslation({ parts }: { parts: HadithPart[] }) {
+function StructuredTranslation({ parts, collectionId }: { parts: HadithPart[]; collectionId: string }) {
+  const notesTitle = collectionId === 'tirmidhi' ? 'Комментарий ат-Тирмизи и другие пометки' : 'Примечания';
   const groups: { notes: boolean; parts: HadithPart[] }[] = [];
   for (const part of parts) {
     const notes = !Object.hasOwn(translationLabels, part.kind);
@@ -125,8 +129,12 @@ function StructuredTranslation({ parts }: { parts: HadithPart[] }) {
 function Hadith({ record, collectionTitle, collectionId, showArabic }: { record: ReaderRecord; collectionTitle: string; collectionId: string; showArabic: boolean }) {
   const grades = displayGrades(recordGrades(collectionId, record.book_id, record.grades));
   const membership = collectionMembership(collectionId, record.book_id);
-  const translationParts = collectionId === 'tirmidhi' ? record.russian.parts?.filter(part => part.text.trim()) : undefined;
-  return <article id={`hadith-${record.id}`} className="reader-hadith">
+  const translationParts = record.russian.parts?.filter(part => part.text.trim());
+  const explanations = record.russian.explanations?.filter(note =>
+    collectionId !== 'bukhari' || note.title || note.references?.length ||
+    !translationParts?.some(part => !Object.hasOwn(translationLabels, part.kind) && clean(part.text).trim() === clean(note.text).trim())
+  );
+  return <article id={decodeURIComponent(record.href.split('#')[1])} className="reader-hadith">
     <a href={record.href} className="reader-reference">{collectionTitle} · № {record.hadith_numbers.join(', ')}</a>
     {showArabic && <div className="arab reader-arabic" lang="ar" dir="rtl">
       {record.arabic.parts.map((part, i) => {
@@ -137,17 +145,17 @@ function Hadith({ record, collectionTitle, collectionId, showArabic }: { record:
         </div> : <span key={i} className={part.kind === 'isnad' ? 'reader-isnad' : undefined}>{clean(part.text)}{' '}</span>;
       })}
     </div>}
-    {translationParts?.length ? <StructuredTranslation parts={translationParts} /> : <>
+    {translationParts?.length ? <StructuredTranslation parts={translationParts} collectionId={collectionId} /> : <>
       <h3 className="reader-label">{record.russian.scope === 'matn' ? 'Перевод матна' : 'Перевод'}</h3>
       <p className="reader-translation">{clean(record.russian.full_text) || (collectionId === 'tirmidhi' ? 'Русский перевод пока не добавлен.' : '')}</p>
     </>}
     {collectionId === 'tirmidhi' && record.russian.source_id !== 'tirmidhi_ru_pdf' && record.russian.full_text && record.sourceTitle && <p className="reader-label">{clean(record.sourceTitle)}</p>}
-    {!!record.russian.explanations?.length && <section className="reader-notes" aria-label="Примечания">
+    {!!explanations?.length && <section className="reader-notes" aria-label="Примечания">
       <h3 className="reader-label">Примечания</h3>
-      {record.russian.explanations.map((note, i) => <div key={i} className="reader-note">
+      {explanations.map((note, i) => <div key={i} className="reader-note">
         {note.title && <h4>{clean(note.title)}</h4>}
         <p>{clean(note.text)}</p>
-        {note.references?.map(referenceUrl).filter(Boolean).map((url, j) => <a href={url} key={j} target={url.startsWith('/') ? undefined : '_blank'} rel="noopener noreferrer">Источник {j + 1}</a>)}
+        {note.references?.map((url, j) => <a href={url} key={j} target={url.startsWith('/') ? undefined : '_blank'} rel="noopener noreferrer">Источник {j + 1}</a>)}
       </div>)}
     </section>}
     {!!grades.length && <section className="reader-notes reader-grading-inline reader-grading-list" aria-label="Оценка достоверности">
@@ -164,7 +172,7 @@ function Hadith({ record, collectionTitle, collectionId, showArabic }: { record:
   </article>;
 }
 
-export default function HadithReader({ catalog, initialView }: { catalog: ReaderCatalog; initialView: ReaderView }) {
+export default function HadithReader({ catalog, initialView, enableHybrid = false }: { catalog: ReaderCatalog; initialView: ReaderView; enableHybrid?: boolean }) {
   const [view, setView] = useState(initialView);
   const [sidebar, setSidebar] = useState(true);
   const [expanded, setExpanded] = useState(initialView.collection ?? '');
@@ -176,9 +184,10 @@ export default function HadithReader({ catalog, initialView }: { catalog: Reader
   const [error, setError] = useState('');
   const [query, setQuery] = useState('');
   const [submitted, setSubmitted] = useState('');
-  const [currentOnly, setCurrentOnly] = useState(initialView.collection === hadithTopicsId);
+  const [searchScope, setSearchScope] = useState<string>(initialView.collection === hadithTopicsId ? hadithTopicsId : '');
+  const [siteResource, setSiteResource] = useState<{ href: string; title: string } | null>(null);
   const [results, setResults] = useState<SearchResults | null>(null);
-  const [searching, setSearching] = useState(false);
+  const [searchPhase, setSearchPhase] = useState<'idle' | 'text' | 'refining'>('idle');
   const [searchError, setSearchError] = useState('');
   const [resultsOpen, setResultsOpen] = useState(true);
   const [page, setPage] = useState(1);
@@ -202,13 +211,22 @@ export default function HadithReader({ catalog, initialView }: { catalog: Reader
   const navRequest = useRef<AbortController | null>(null);
   const selectedCollection = catalog.find(c => c.id === view.collection);
   const hasChapter = !!view.chapter;
-  const showRight = hasChapter && !!submitted && resultsOpen;
+  const showResults = !!submitted && resultsOpen;
+  const showRight = showResults && (hasChapter || !!siteResource);
+  const inlineResults = showResults && !showRight;
+  const centeredSearch = !view.collection && !siteResource && !submitted;
   const isSaadi = view.collection === 'saadi';
   const isQuran = view.collection === 'quran' || view.collection === 'quran-topics' || isSaadi;
   const isHadithIndex = view.collection === hadithTopicsId;
-  const indexSearch = isHadithIndex && currentOnly;
+  const indexSearch = searchScope === hadithTopicsId;
+  const showHadithFilters = ![hadithTopicsId, 'quran', 'quran-topics', 'saadi'].includes(searchScope);
+  const searching = searchPhase === 'text';
+  const refining = searchPhase === 'refining';
   const quranAudio = useQuranAudio();
-  useEffect(() => { quranAudio.stop(); }, [view, quranAudio.stop]);
+  useEffect(() => { quranAudio.stop(); }, [view, siteResource, quranAudio.stop]);
+  useEffect(() => {
+    if (!submitted) setSearchScope(scope => (scope || view.collection === hadithTopicsId) ? view.collection ?? '' : '');
+  }, [view.collection, submitted]);
 
   useEffect(() => {
     const collapseSettings = (event: Event) => {
@@ -223,12 +241,14 @@ export default function HadithReader({ catalog, initialView }: { catalog: Reader
     };
   }, []);
 
-  function syncIndexSearch(url: URL) {
+  function openLinkedSearch(url: URL, collection?: string) {
     const topicQuery = url.searchParams.get('q')?.trim().slice(0, 200) ?? '';
+    if (!topicQuery) return;
     const requestedPage = Number(url.searchParams.get('page'));
-    setQuery(topicQuery); setSubmitted(topicQuery); setCurrentOnly(true); setSearchGroup('all');
+    setQuery(topicQuery); setSubmitted(topicQuery); setSearchScope(collection === hadithTopicsId ? hadithTopicsId : '');
+    setSearchGroup(collection === 'quran-topics' && verseAddressKey(topicQuery) ? 'topic' : 'all');
     setGradeFilter(''); setResultsOpen(true);
-    setPage(topicQuery && Number.isInteger(requestedPage) ? Math.min(10000, Math.max(1, requestedPage)) : 1);
+    setPage(Number.isInteger(requestedPage) ? Math.min(10000, Math.max(1, requestedPage)) : 1);
   }
 
   async function navigate(path: string, { push = true, revealArabic = false, keepSidebar = false } = {}) {
@@ -237,11 +257,17 @@ export default function HadithReader({ catalog, initialView }: { catalog: Reader
     setLoading(true); setError('');
     try {
       const next = await api<ReaderView>({ action: 'read', path }, controller.signal);
-      if (next.collection === 'quran' || next.collection === 'quran-topics' || next.collection === 'saadi') setGradeFilter('');
-      if (next.collection === hadithTopicsId) syncIndexSearch(new URL(path, window.location.href));
+      if (controller.signal.aborted) return;
+      const requested = new URL(path, window.location.href);
+      if (push) openLinkedSearch(requested, next.collection);
+      setSiteResource(null);
       setTemporaryArabicTarget(revealArabic ? next.target ?? '' : '');
       setView(next); setExpanded(next.collection ?? ''); setOpenBook(next.book);
-      if (push) window.history.pushState({}, '', path);
+      const destination = new URL(readerRedirect(requested, next) ?? requested, requested);
+      const state = { ...window.history.state, readerResourceTitle: null, readerFragment: destination.hash };
+      const address = destination.pathname + destination.search;
+      if (push) window.history.pushState(state, '', address);
+      else window.history.replaceState(state, '', address);
       if (!keepSidebar && next.chapter && window.matchMedia('(max-width: 800px)').matches) setSidebar(false);
     } catch (err) { if (!controller.signal.aborted) setError((err as Error).message); }
     finally { if (!controller.signal.aborted) setLoading(false); }
@@ -249,6 +275,26 @@ export default function HadithReader({ catalog, initialView }: { catalog: Reader
   function follow(event: React.MouseEvent<HTMLAnchorElement>, path: string, options?: { revealArabic?: boolean; keepSidebar?: boolean }) {
     if (!ordinaryClick(event)) return;
     event.preventDefault(); void navigate(path, options);
+  }
+  function followCatalogLink(event: React.MouseEvent<HTMLAnchorElement>, link: { href: string; title: string }) {
+    if (readerRoute.test(link.href)) {
+      follow(event, link.href);
+    } else if (ordinaryClick(event)) {
+      event.preventDefault();
+      navRequest.current?.abort();
+      setLoading(false); setError('');
+      setSiteResource(link);
+      window.history.pushState({ ...window.history.state, readerResourceTitle: link.title, readerFragment: '' }, '', link.href);
+      if (window.matchMedia('(max-width: 800px)').matches) setSidebar(false);
+    }
+  }
+  function followContentLink(event: React.MouseEvent<HTMLDivElement>) {
+    if (!showResults || event.defaultPrevented || !ordinaryClick(event)) return;
+    const link = event.target instanceof Element ? event.target.closest('a[href]') : null;
+    if (!(link instanceof HTMLAnchorElement) || link.hasAttribute('download') || (link.target && link.target !== '_self')) return;
+    if (link.origin !== window.location.origin || !readerRoute.test(link.pathname) || link.getAttribute('href')?.startsWith('#')) return;
+    event.preventDefault();
+    void navigate(link.pathname + link.search + link.hash);
   }
   function followOutline(event: React.MouseEvent<HTMLAnchorElement>, path: string) {
     follow(event, path, { keepSidebar: event.detail === 0 });
@@ -260,22 +306,31 @@ export default function HadithReader({ catalog, initialView }: { catalog: Reader
     if (!container || !target || !container.contains(target)) return;
     event.preventDefault();
     // Native fragment navigation fires popstate and reloads the chapter through our router.
-    // Scroll this pane directly and update the fragment without another navigation.
-    window.history.replaceState(window.history.state, '', `#quran-ayah-${id}`);
+    // Keep the target in this history entry while displaying the chapter address.
+    window.history.replaceState({ ...window.history.state, readerFragment: `#quran-ayah-${id}` }, '', window.location.pathname + window.location.search);
     const inset = parseFloat(window.getComputedStyle(container).scrollPaddingTop) || 0;
     container.scrollTo({ top: container.scrollTop + target.getBoundingClientRect().top - container.getBoundingClientRect().top - inset, behavior: 'instant' });
     checkDown();
   }
   useEffect(() => {
-    const pop = () => { void navigate(window.location.pathname + window.location.search, { push: false }); };
+    const pop = () => {
+      if (window.history.state?.readerResourceTitle) {
+        navRequest.current?.abort();
+        setLoading(false); setError('');
+        setSiteResource({ href: location.pathname + location.search + location.hash, title: window.history.state.readerResourceTitle });
+        return;
+      }
+      const fragment = window.location.hash || window.history.state?.readerFragment || '';
+      void navigate(window.location.pathname + window.location.search + fragment, { push: false });
+    };
     window.addEventListener('popstate', pop);
-    const q = new URLSearchParams(window.location.search).get('q');
-    if (initialView.collection === hadithTopicsId) syncIndexSearch(new URL(window.location.href));
-    else if (q) {
-      setQuery(q);
-      setSubmitted(q);
-      if (initialView.collection === 'quran-topics' && verseAddressKey(q)) setSearchGroup('topic');
+    const fragment = window.location.hash || window.history.state?.readerFragment;
+    const target = fragment && targetForFragment(initialView, fragment);
+    if (target) {
+      window.history.replaceState({ ...window.history.state, readerFragment: fragment }, '', window.location.pathname + window.location.search);
+      setView({ ...initialView, target });
     }
+    openLinkedSearch(new URL(window.location.href), initialView.collection);
     return () => { window.removeEventListener('popstate', pop); navRequest.current?.abort(); };
   }, []);
   useEffect(() => {
@@ -306,6 +361,9 @@ export default function HadithReader({ catalog, initialView }: { catalog: Reader
     return () => observer.disconnect();
   }, [sidebar, expanded, openBook]);
   useEffect(() => {
+    if (!expanded) treeScroller.current?.scrollTo({ top: 0 });
+  }, [expanded]);
+  useEffect(() => {
     if (!sidebar || expanded !== view.collection || openBook !== view.book || !view.chapter) return;
     const tree = treeScroller.current;
     const active = tree?.querySelector<HTMLElement>('[aria-current="page"]') ?? tree?.querySelector<HTMLElement>('[aria-current="location"]');
@@ -322,36 +380,82 @@ export default function HadithReader({ catalog, initialView }: { catalog: Reader
     return () => { cancelAnimationFrame(frame); window.removeEventListener('resize', positionChapter); };
   }, [sidebar, expanded, openBook, chapters, view.collection, view.book, view.chapter, view.target]);
   useEffect(() => {
-    if (!submitted) return;
+    const q = submitted.trim().slice(0, 200);
+    if (!q) {
+      setSearchPhase('idle');
+      return;
+    }
     const controller = new AbortController();
-    setSearching(true); setSearchError('');
-    api<SearchResults>({ action: 'search', q: submitted, scope: currentOnly ? view.collection ?? '' : '', page: String(page), grade: gradeFilter, group: searchGroup, hadithField }, controller.signal)
-      .then(data => { setResults(data); if (data.page !== page) setPage(data.page); })
-      .catch(err => { if (!controller.signal.aborted) setSearchError(err.message); })
-      .finally(() => { if (!controller.signal.aborted) setSearching(false); });
+    const { signal } = controller;
+    const params = { action: 'search', q, scope: searchScope,
+      page: String(page), grade: gradeFilter, group: searchGroup, hadithField };
+    const refine = enableHybrid && (shouldRefineTopics(params.scope, q, searchGroup)
+      || hybridHadithScope(params.scope, q, gradeFilter, searchGroup)
+      || canShowCatalog(params.scope, searchGroup, page, gradeFilter, hadithField, q));
+    setSearchPhase('text');
+    setSearchError('');
+
+    async function runSearch() {
+      let textResults: SearchResults | undefined;
+      try {
+        textResults = await api<SearchResults>(params, signal);
+        if (signal.aborted) return;
+        setResults(textResults);
+        if (!refine) {
+          if (textResults.page !== page) setPage(textResults.page);
+          return;
+        }
+
+        setSearchPhase('refining');
+        const combined = await api<SearchResults>({ ...params, hybrid: '1' }, signal);
+        if (!signal.aborted) {
+          setResults(combined);
+          if (combined.page !== page) setPage(combined.page);
+        }
+      } catch (err) {
+        if (signal.aborted) return;
+        if (textResults) {
+          setResults({ ...textResults, hybridUnavailable: true });
+          if (textResults.page !== page) setPage(textResults.page);
+        }
+        else setSearchError(err instanceof Error ? err.message : 'Не удалось загрузить данные. Повторите попытку.');
+      } finally {
+        if (!signal.aborted) setSearchPhase('idle');
+      }
+    }
+
+    void runSearch();
     return () => controller.abort();
-  }, [submitted, currentOnly, view.collection, page, searchAttempt, gradeFilter, searchGroup, hadithField]);
+  }, [submitted, searchScope, page, searchAttempt, gradeFilter, searchGroup, hadithField, enableHybrid]);
   useEffect(() => {
     if (resultsScroller.current) resultsScroller.current.scrollTop = 0;
-    if (!hasChapter && scroller.current) scroller.current.scrollTop = 0;
-  }, [submitted, currentOnly, page, searchAttempt, gradeFilter, searchGroup, hadithField]);
+  }, [submitted, searchScope, page, searchAttempt, gradeFilter, searchGroup, hadithField]);
   function checkDown() {
-    const el = scroller.current;
+    const el = inlineResults ? resultsScroller.current : scroller.current;
     setShowDown(!!el && el.scrollHeight - el.clientHeight - el.scrollTop > 80);
+  }
+  function scrollDown() {
+    const el = inlineResults ? resultsScroller.current : scroller.current;
+    el?.scrollTo({ top: el.scrollHeight, behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth' });
   }
   useEffect(() => {
     const el = scroller.current;
     if (!el) return;
     el.scrollTop = 0;
-    if (view.target) document.getElementById(`${isQuran ? 'quran-ayah' : 'hadith'}-${view.target}`)?.scrollIntoView({ block: 'start' });
+    if (view.target) {
+      const href = view.records.find(record => record.id === view.target)?.href;
+      const id = href ? decodeURIComponent(href.split('#')[1]) : `${isQuran ? 'quran-ayah' : 'hadith'}-${view.target}`;
+      document.getElementById(id)?.scrollIntoView({ block: 'start' });
+    }
     checkDown();
   }, [view]);
   useEffect(() => {
     const observer = new ResizeObserver(checkDown);
     if (content.current) observer.observe(content.current);
     if (scroller.current) observer.observe(scroller.current);
+    if (resultsScroller.current) observer.observe(resultsScroller.current);
     return () => observer.disconnect();
-  }, []);
+  }, [inlineResults, siteResource, showResults]);
   useEffect(() => {
     setHeadingAbove(false);
     const root = scroller.current;
@@ -365,15 +469,15 @@ export default function HadithReader({ catalog, initialView }: { catalog: Reader
   }, [view, hasChapter]);
   useEffect(checkDown, [results, sidebar, resultsOpen]);
   useEffect(() => {
-    document.title = `${view.title} | Библиотека | HUTBA`;
+    document.title = `${siteResource?.title ?? view.title} | Библиотека | HUTBA`;
     const canonical = document.querySelector<HTMLLinkElement>('link[rel="canonical"]');
-    if (canonical) canonical.href = new URL(view.canonicalPath ?? window.location.pathname, canonical.href).href;
+    if (canonical) canonical.href = new URL(siteResource?.href ?? view.canonicalPath ?? window.location.pathname, canonical.href).href;
     let robots = document.querySelector<HTMLMetaElement>('meta[name="robots"]');
     if (view.noindex || new URLSearchParams(window.location.search).has('q')) {
       if (!robots) { robots = document.createElement('meta'); robots.name = 'robots'; document.head.appendChild(robots); }
       robots.content = 'noindex,follow';
     } else robots?.remove();
-  }, [view]);
+  }, [view, siteResource]);
   function search(event: React.FormEvent) {
     event.preventDefault();
     if (!query.trim()) return;
@@ -386,7 +490,7 @@ export default function HadithReader({ catalog, initialView }: { catalog: Reader
         <div><h2>Результаты поиска</h2><p>{submitted}</p></div>
         <button type="button" className="reader-icon" title="Скрыть результаты поиска" aria-label="Скрыть результаты поиска" aria-expanded={true} aria-controls="reader-search-results" onClick={() => setResultsOpen(false)}><PanelRight size={18} aria-hidden="true" /></button>
       </div>
-      {!(currentOnly && (isQuran || isHadithIndex)) && (searchGroup === 'all' || searchGroup === 'hadith') && <label className="reader-search-filter">
+      {showHadithFilters && (searchGroup === 'all' || searchGroup === 'hadith') && <label className="reader-search-filter">
         <span>Искать в хадисах</span>
         <select value={hadithField} onChange={event => { setHadithField(event.target.value as HadithSearchField); setPage(1); }}>
           <option value="all">В тексте и пояснениях</option>
@@ -394,7 +498,7 @@ export default function HadithReader({ catalog, initialView }: { catalog: Reader
           <option value="explanation">В пояснениях</option>
         </select>
       </label>}
-      {!(currentOnly && (isQuran || isHadithIndex)) && <label className="reader-search-filter">
+      {showHadithFilters && <label className="reader-search-filter">
         <span>Достоверность хадисов</span>
         <select value={gradeFilter} onChange={event => { setGradeFilter(event.target.value); setPage(1); }}>
           <option value="">Все оценки</option>
@@ -403,17 +507,42 @@ export default function HadithReader({ catalog, initialView }: { catalog: Reader
         <small>Фильтр применяется к хадисам. «Из двух Сахихов» - по принадлежности к сборнику; оговорки сохранены в тексте.</small>
       </label>}
       {searching ? <p className="reader-status" role="status"><LoaderCircle className="reader-spin" size={16} /> Поиск…</p> : searchError ? <p role="alert" className="reader-status">{searchError}</p> : results && <>
+        {refining && <p className="reader-search-progress" role="status">
+          <LoaderCircle className="reader-spin" size={16} aria-hidden="true" />
+          Уточняем результаты поиска…
+        </p>}
         {!indexSearch && <div className="reader-search-groups" role="group" aria-label="Группы результатов">
           {([['all', 'Все результаты'], ['topic', 'Темы'], ['ayah', 'Аяты'], ['tafsir', 'Тафсир'], ['hadith', 'Хадисы']] as const)
-            .map(([id, title]) => <button key={id} aria-pressed={searchGroup === id} onClick={() => { setSearchGroup(id); setPage(1); }}>{title}{id !== 'all' ? ` (${results.counts[id]})` : ''}</button>)}
+            .map(([id, title]) => {
+              const pendingTopicCount = id === 'topic' && searchGroup !== 'topic' && !results.counts.topic
+                && enableHybrid && shouldRefineTopics(searchScope, submitted, 'topic');
+              return <button key={id} aria-pressed={searchGroup === id} onClick={() => { setSearchGroup(id); setPage(1); }}>
+                {title}{id !== 'all' && !pendingTopicCount ? ` (${results.counts[id]})` : ''}
+              </button>;
+            })}
         </div>}
-        <p className="reader-status" role="status">Найдено в выбранной группе: {results.total}</p>
+        {results.catalogCard && <section key={results.catalogCard.id} className="reader-catalog-card" aria-label="Подборка по теме">
+          <small>Подборка · {results.catalogCard.topicLabel}</small>
+          <h3>{results.catalogCard.title}</h3>
+          {!!results.catalogCard.choices.length && <div className="reader-catalog-choices" role="group" aria-label="Уточнить тему">
+            {results.catalogCard.choices.map(choice => <button type="button" key={choice} onClick={() => {
+              setQuery(choice); setSubmitted(choice); setPage(1);
+            }}>{choice}</button>)}
+          </div>}
+          <ul>{results.catalogCard.links.slice(0, 3).map(link => <li key={link.href}><a href={link.href} onClick={event => followCatalogLink(event, link)}>{link.source} · {link.title}</a></li>)}</ul>
+          {results.catalogCard.links.length > 3 && <details><summary>Ещё источники ({results.catalogCard.links.length - 3})</summary>
+            <ul>{results.catalogCard.links.slice(3).map(link => <li key={link.href}><a href={link.href} onClick={event => followCatalogLink(event, link)}>{link.source} · {link.title}</a></li>)}</ul>
+          </details>}
+        </section>}
+        <p className="reader-status" role="status">{results.catalogCard ? 'Другие результаты поиска' : 'Найдено в выбранной группе'}: {results.total}</p>
+        {results.hybridUnavailable && <p className="reader-status" role="status">Гибридный поиск недоступен. Показаны текстовые совпадения.</p>}
         {results.expandedQuery && results.total > 0 && <p className="reader-status">Показаны совпадения с учётом вариантов слов.</p>}
         {(searchGroup === 'all' || searchGroup === 'topic') && results.topics.length > 0 && <section className="reader-topic-results" aria-label="Найденные темы">
           <h3>Темы и описания указателя</h3>
           {results.topics.map(topic => 'kind' in topic ? <a className="reader-hit" href={topic.href} key={`${topic.kind}:${topic.id}`} onClick={event => follow(event, topic.href)}>
             <span className="reader-hit-reference">{topic.title}</span>
             <p className="arab" lang="ar" dir="rtl">{topic.titleAr}</p>
+            {topic.semantic && <small className="reader-match-label">По смыслу</small>}
             <small>Указатель хадисов · Джами’ аль-Усуль{topic.draftTranslation ? ' · рабочий перевод заголовка' : ''}</small>
           </a> : <a className="reader-hit" href={topic.href} key={topic.id} onClick={event => follow(event, topic.href)}>
             <span className="reader-hit-reference">{topic.title} · аятов: {topic.verseCount}</span>
@@ -423,7 +552,7 @@ export default function HadithReader({ catalog, initialView }: { catalog: Reader
           </a>)}
           {searchGroup === 'all' && results.counts.topic > results.topics.length && <button onClick={() => { setSearchGroup('topic'); setPage(1); }}>Все темы ({results.counts.topic})</button>}
         </section>}
-        {!results.total && <p className="reader-status">{indexSearch ? 'Рубрики не найдены.' : 'Попробуйте другое слово или номер аята либо хадиса.'}</p>}
+        {!results.total && !results.catalogCard && !refining && <p className="reader-status">{indexSearch ? 'Рубрики не найдены.' : 'Попробуйте другое слово или номер аята либо хадиса.'}</p>}
         <div className="reader-hits">{results.hits.map(hit => hit.kind === 'surah' ? <a className="reader-hit" key={hit.id} href={hit.href} onClick={event => follow(event, hit.href)}>
           <strong>{hit.snippet}</strong>
         </a> : <article className="reader-hit" key={`${hit.collection}:${hit.id}`}>
@@ -434,7 +563,8 @@ export default function HadithReader({ catalog, initialView }: { catalog: Reader
           <p className={hit.language === 'ar' ? 'arab reader-hit-arabic' : undefined} lang={hit.language} dir={hit.language === 'ar' ? 'rtl' : undefined}><Highlight value={hit.snippet} query={hit.highlightQuery ?? results.expandedQuery ?? submitted} expanded={!!results.expandedQuery} /></p>
           </a>
           {hit.kind === 'ayah' && <small className="reader-match-label">{hit.matched_field === 'address' ? 'Точный адрес аята' : hit.matched_field === 'translation' ? 'Совпадение в переводе' : hit.matched_field === 'arabic' ? 'Совпадение в арабском тексте' : 'По тематическому указателю'}</small>}
-          {hit.kind === 'hadith' && <small className="reader-match-label">{hit.matched_field === 'explanation' ? 'Совпадение в пояснении' : hit.matched_field === 'number' ? 'По номеру хадиса' : 'Совпадение в тексте хадиса'}</small>}
+          {hit.kind === 'hadith' && <small className="reader-match-label">{hit.matched_field === 'number' ? 'По номеру хадиса'
+            : `${hit.semantic ? 'Совпадение по смыслу' : 'Совпадение'} ${hit.matched_field === 'explanation' ? 'в пояснении' : 'в тексте хадиса'}`}</small>}
           {hit.reasons?.map(reason => <div className="reader-topic-reason" key={reason.item_id}>
             <a href={reason.href} onClick={event => follow(event, reason.href)}><strong>{reason.title}: {reason.description}</strong></a>
             <p>{reason.explanation}</p>
@@ -520,19 +650,18 @@ export default function HadithReader({ catalog, initialView }: { catalog: Reader
         </div>
       </details>
     </aside>}
-    <section className="reader-main" aria-label={isHadithIndex ? selectedCollection?.title : isSaadi ? 'Тафсир Саади' : isQuran ? 'Чтение Корана' : 'Чтение хадисов'}>
+    <section className={`reader-main${centeredSearch ? ' reader-main-centered-search' : ''}`} aria-label={siteResource?.title ?? (isHadithIndex ? selectedCollection?.title : isSaadi ? 'Тафсир Саади' : isQuran ? 'Чтение Корана' : 'Чтение хадисов')}>
       <div className="reader-toolbar">
         {!sidebar && <button className="reader-icon" aria-label="Показать оглавление" onClick={() => setSidebar(true)}><PanelLeftOpen size={19} /></button>}
         <div className="reader-toolbar-breadcrumbs">
-          <span className="reader-toolbar-book">{selectedCollection?.title ?? 'Библиотека'}</span>
-          {hasChapter && headingAbove && <><ChevronRight size={14} aria-hidden="true" /><span className="reader-toolbar-chapter" title={clean(view.title)}>{clean(view.title)}</span></>}
+          <span className="reader-toolbar-book">{siteResource?.title ?? selectedCollection?.title ?? 'Библиотека'}</span>
+          {!siteResource && hasChapter && headingAbove && <><ChevronRight size={14} aria-hidden="true" /><span className="reader-toolbar-chapter" title={clean(view.title)}>{clean(view.title)}</span></>}
         </div>
         {submitted && !resultsOpen && <button type="button" className="reader-icon reader-toolbar-search" title="Показать результаты поиска" aria-label="Показать результаты поиска" aria-expanded={false} onClick={() => setResultsOpen(true)}><PanelRight size={18} aria-hidden="true" /></button>}
       </div>
-      <div className="reader-scroll" ref={scroller} onScroll={checkDown} tabIndex={0} aria-label={hasChapter || isHadithIndex && !submitted ? view.title : 'Результаты поиска'}>
-        <div className={`reader-content${isQuran ? ' reader-content-quran' : ''}`} ref={content}>
-          {loading && <p className="reader-status" role="status"><LoaderCircle className="reader-spin" size={16} /> Загрузка…</p>}
-          {error && <p className="reader-status" role="alert">{error}</p>}
+      <div className="reader-scroll" hidden={inlineResults} ref={scroller} onScroll={checkDown} tabIndex={0} aria-label={siteResource?.title ?? view.title}>
+        {siteResource ? <iframe key={siteResource.href} className="reader-site-resource" src={siteResource.href} title={siteResource.title} /> :
+        <div className={`reader-content${isQuran ? ' reader-content-quran' : ''}`} ref={content} onClick={followContentLink}>
           {isSaadi && !hasChapter && !submitted && <header className="reader-chapter-heading"><h1>Тафсир Саади</h1><p>Выберите суру в оглавлении. Под каждым арабским аятом показано толкование Саади, затем перевод Кулиева и толкование на русском.</p></header>}
           {view.collection === 'quran-topics' && !view.book && !submitted && <QuranTopicsIntro />}
           {!hasChapter && view.collection === 'quran-topics' && view.book && !submitted && <header className="reader-chapter-heading"><h1>{view.title}</h1>{view.topicNote && <p className="reader-source">{clean(view.topicNote)}</p>}{view.topicLinks?.map(link => <p key={link.href}><a href={link.href} onClick={event => follow(event, link.href)}>См. {link.title}</a></p>)}</header>}
@@ -554,21 +683,28 @@ export default function HadithReader({ catalog, initialView }: { catalog: Reader
                 .map(part => <ChapterIntro key={part.id} part={part} showArabic={showArabic || !!part.id && part.id === view.target} />)}
             </React.Fragment>)}
             {!view.records.length && !view.chapterIntro?.length && <p className="reader-status">В этой главе пока нет хадисов.</p>}
-          </> : !hasChapter && submitted && resultsOpen ? <div id="reader-search-results">{renderResults()}</div> : null}
-        </div>
+          </> : null}
+        </div>}
       </div>
+      {showResults && <aside id="reader-search-results" className={showRight ? 'reader-results' : 'reader-results-inline'} ref={resultsScroller} onScroll={inlineResults ? checkDown : undefined} aria-label="Результаты поиска">{renderResults()}</aside>}
       <div className="reader-composer-area">
-        {showDown && <button className="reader-down" aria-label="Прокрутить вниз" onClick={() => scroller.current?.scrollTo({ top: scroller.current.scrollHeight, behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth' })}><ArrowDown size={20} /></button>}
+        {loading && <p className="reader-status" role="status"><LoaderCircle className="reader-spin" size={16} /> Загрузка…</p>}
+        {error && <p className="reader-status" role="alert">{error}</p>}
+        {showDown && !siteResource && <button className="reader-down" aria-label="Прокрутить вниз" onClick={scrollDown}><ArrowDown size={20} /></button>}
         <form className="reader-composer" onSubmit={search} role="search">
           <label htmlFor="library-search" className="reader-sr-only">{indexSearch ? 'Поиск по рубрикам' : 'Поиск аятов и хадисов'}</label>
           <div className="reader-input-row"><Search size={19} aria-hidden="true" /><input id="library-search" type="search" value={query} maxLength={200} onChange={e => setQuery(e.target.value)} placeholder={indexSearch ? 'Поиск рубрик на русском и арабском' : 'Найти аят или хадис, например 2:255'} autoComplete="off" /><button type="submit" disabled={!query.trim() || searching} aria-label={indexSearch ? 'Найти в указателе' : 'Найти в библиотеке'}>{searching ? <LoaderCircle className="reader-spin" size={19} /> : <ArrowUp size={20} />}</button></div>
           <div className="reader-scope" role="group" aria-label="Область поиска">
-            <button type="button" aria-pressed={!currentOnly} onClick={() => { setCurrentOnly(false); setPage(1); }}>Вся библиотека</button>
-            {view.collection && <button type="button" aria-pressed={currentOnly} onClick={() => { setCurrentOnly(true); setPage(1); if (isQuran || isHadithIndex) setGradeFilter(''); if (isHadithIndex) setSearchGroup('all'); }}>{selectedCollection?.title}</button>}
+            <button type="button" aria-pressed={!searchScope} onClick={() => { setSearchScope(''); setPage(1); }}>Вся библиотека</button>
+            {catalog.filter(book => book.id === searchScope || (!siteResource && book.id === view.collection)).map(book =>
+              <button key={book.id} type="button" aria-pressed={searchScope === book.id} onClick={() => {
+                setSearchScope(book.id); setPage(1);
+                if (book.group === 'quran' || book.id === hadithTopicsId) setGradeFilter('');
+                if (book.id === hadithTopicsId) setSearchGroup('all');
+              }}>{book.title}</button>)}
           </div>
         </form>
       </div>
     </section>
-    {showRight && <aside id="reader-search-results" className="reader-results" ref={resultsScroller} aria-label="Результаты поиска">{renderResults()}</aside>}
   </div>;
 }

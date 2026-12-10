@@ -37,11 +37,11 @@ for (const reference of hadithIndex.source_records) {
 
 function referenceNote(annotation: ReferenceAnnotation) {
   const { collection, basis, chapter_id, intro_id, excerpt_id } = annotation;
-  const chapter = chapter_id ? collections.find(item => item.collection === collection)
-    ?.chapters.find(item => item.id === chapter_id) : undefined;
+  const corpus = collections.find(item => item.collection === collection);
+  const chapter = chapter_id ? corpus?.chapters.find(item => item.id === chapter_id) : undefined;
   const fragment = intro_id ? chapter?.intro?.find(part => part.id === intro_id) : undefined;
-  const href = chapter && (intro_id ? fragment : chapter.intro?.length)
-    ? chapterPath(collection, chapter) + (intro_id ? `?intro=${encodeURIComponent(intro_id)}` : '')
+  const href = corpus && chapter && (intro_id ? fragment : chapter.intro?.length)
+    ? chapterPath(corpus, chapter) + (intro_id ? `#hadith-${intro_id}` : '')
     : undefined;
   return { note: basis, href, introArabic: fragment?.ar, excerpt: excerpt_id ? sourceExcerpts[excerpt_id] : undefined };
 }

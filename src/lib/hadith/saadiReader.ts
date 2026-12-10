@@ -2,8 +2,9 @@ import arabicData from '../../data/tafsir/saadi-reader-ar.json';
 import russianLinks from '../../data/tafsir/saadi-reader-ru-links.json';
 import { quranCatalog, readQuranView, saadiRussianVerses } from './quranReader';
 import { matchesSearchTerms, normalizeSearch, searchTermGroups } from './searchText';
+import { saadiReaderPath, saadiAyahPath } from './paths';
 
-export const saadiPath = '/quran/saadi';
+export const saadiPath = saadiReaderPath;
 export const toSaadiPath = (href: string) => href.replace(/^\/quran\/read(?=\/|$)/, saadiPath);
 export const saadiCatalog = {
   ...quranCatalog, id: 'saadi', title: 'Тафсир Саади', arabic: 'تفسير السعدي', href: saadiPath,
@@ -16,7 +17,8 @@ const rangesByAyah = new Map<string, (typeof russianLinks.ranges)[number]>(russi
   Array.from({ length: range.to - range.from + 1 }, (_, index) => [`${range.surah}:${range.from + index}`, range] as const)));
 
 function commentHit(key: string, text: string, language: 'ar' | 'ru') {
-  return { key, text, language, normalized: normalizeSearch(text), href: `${saadiPath}/ayah/${key.replace(':', '-')}` };
+  const [surah, ayah] = key.split(':').map(Number);
+  return { key, text, language, normalized: normalizeSearch(text), href: saadiAyahPath(surah, ayah) };
 }
 
 function russianCommentLink(key: string) {
@@ -51,7 +53,7 @@ export function readSaadiView(pathname: string) {
   const ayahs = quran.ayahs.map(ayah => {
     const key = `${ayah.surah}:${ayah.ayah}`;
     const range = rangesByAyah.get(key);
-    return { ...ayah, saadiBook: {
+    return { ...ayah, href: toSaadiPath(ayah.href), saadiBook: {
       arabic: arabic[key] ?? '', russian: ayah.tafsir,
       russianRange: range ? `${range.surah}:${range.from}-${range.to}` : undefined,
       russianSee: russianCommentLink(key),

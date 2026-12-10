@@ -7,16 +7,18 @@ import { topicsRoot, topicBookPath, topicChapterPath } from '../library-search/p
 import surahs from '../../data/surahs.json';
 
 const clean = (value: string) => value.replace(/[\u2013\u2014]/g, '-');
+const titleOrder = new Intl.Collator('ru', { sensitivity: 'base', ignorePunctuation: true, numeric: true });
 const books = thematicData.topics.map((topic, index) => ({ topic, id: index + 1 }));
 const bookRoutes = new Map(books.map(book => [topicBookPath(book.topic), book]));
-const chapterRoutes = new Map(books.flatMap(book => book.topic.items.map(item => [topicChapterPath(item), { ...book, item }] as const)));
+const chapterRoutes = new Map(books.flatMap(book => book.topic.items.map(item => [topicChapterPath(item, book.topic), { ...book, item }] as const)));
 export const quranTopicsCatalog = {
   id: 'quran-topics', title: 'Тематический указатель Корана', arabic: '', href: topicsRoot,
-  books: books.map(({ topic, id }) => ({ id, title_ru: clean(topic.title), title_ar: '', count: topic.items.length, href: topic.items.length ? topicChapterPath(topic.items[0]) : topicBookPath(topic) })),
+  books: books.map(({ topic, id }) => ({ id, title_ru: clean(topic.title), title_ar: '', count: topic.items.length, href: topic.items.length ? topicChapterPath(topic.items[0], topic) : topicBookPath(topic) }))
+    .sort((a, b) => titleOrder.compare(a.title_ru, b.title_ru)),
 };
 export function topicChapters(bookId: number) {
   const book = books.find(book => book.id === bookId);
-  return book ? book.topic.items.map(item => ({ id: item.id, book_id: book.id, title_ru: clean(item.description), title_ar: '', count: item.verse_keys.length, href: topicChapterPath(item) })) : null;
+  return book ? book.topic.items.map(item => ({ id: item.id, book_id: book.id, title_ru: clean(item.description), title_ar: '', count: item.verse_keys.length, href: topicChapterPath(item, book.topic) })) : null;
 }
 export interface ThematicAyah extends ReaderAyah {
   thematic: {

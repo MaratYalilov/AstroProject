@@ -2,19 +2,19 @@
 import Base from '../../layouts/Base.astro';
 import HadithCard from './HadithCard.astro';
 import CollectionCard from './CollectionCard.astro';
-import { chapterPath, chapterSlug } from '../../lib/hadith/paths';
-import { collections, plannedCollections, indexes, normalize, collectionPath, recordPath, text } from '../../lib/hadith/collections';
+import { chapterPath } from '../../lib/hadith/paths';
+import { collections, plannedCollections, indexes, normalize, collectionPath, bookEntryPath, recordPath, text } from '../../lib/hadith/collections';
 
 
 // Decode after splitting so combined numbers such as 1697/1698a stay one segment.
-const parts = Astro.url.pathname.replace(/^\/hadith-sbornik\/?/, '').split('/').filter(Boolean).map(part => {
+const parts = Astro.url.pathname.replace(/^\/library\/?/, '').split('/').filter(Boolean).map(part => {
   try { return decodeURIComponent(part); } catch { return part; }
 });
 const collection = collections.find(c => c.collection === parts[0]);
 const root = parts.length === 0;
 const index = collection && indexes.get(collection.collection)!;
 const book = collection && parts[1] === 'book' && collection.books.find(b => String(b.id) === parts[2]);
-const chapter = collection && parts[1] === 'chapter' && collection.chapters.find(c => chapterSlug(c) === parts[2]);
+const chapter = collection && parts.length === 3 && collection.chapters.find(ch => chapterPath(collection, ch) === Astro.url.pathname);
 const numberMatch = parts.length === 2 ? /^(.+?)(?:-([2-9]\d*|1\d+))?$/.exec(parts[1]) : null;
 const variants = collection && numberMatch ? collection.records.filter(r => r.hadith_numbers.some(n => String(n) === numberMatch[1])) : [];
 const record = variants[Number(numberMatch?.[2] ?? 1) - 1];
@@ -52,14 +52,14 @@ collection?.records.forEach(r => chapterCounts.set(r.chapter_id, (chapterCounts.
 ---
 <Base title={`${title} | HUTBA`} description="Сборники хадисов: арабский текст, русский перевод, примечания, книги и главы.">
   <Fragment slot="head">
-    <link rel="canonical" href={new URL(record ? recordPath(collection!, record) : Astro.url.pathname, Astro.site).href} />
+    <link rel="canonical" href={new URL(record ? recordPath(collection!, record).split('#')[0] : Astro.url.pathname, Astro.site).href} />
     {(!valid || q || jumpError) && <meta name="robots" content="noindex,follow" />}
   </Fragment>
   <div class="mx-auto max-w-5xl space-y-6">
     <nav aria-label="Хлебные крошки" class="flex flex-wrap gap-2 text-sm text-muted-foreground">
-      <a href="/">Главная</a><span>/</span><a href="/hadith-sbornik">Хадисы</a>
+      <a href="/">Главная</a><span>/</span><a href="/library">Библиотека</a>
       {collection && <><span>/</span><a href={collectionPath(collection)}>{collection.title_ru}</a></>}
-      {bookForRecord && <><span>/</span><a href={`${collectionPath(collection!)}/book/${bookForRecord.id}`}>{text(bookForRecord.title_ru)}</a></>}
+      {bookForRecord && <><span>/</span><a href={bookEntryPath(collection!, bookForRecord.id)}>{text(bookForRecord.title_ru)}</a></>}
     </nav>
     <header class:list={['space-y-3', collectionHome && 'collection-heading rounded-lg bg-muted/60 p-5']}>
       <div class:list={[collectionHome && 'collection-titles']}>
@@ -79,7 +79,7 @@ collection?.records.forEach(r => chapterCounts.set(r.chapter_id, (chapterCounts.
         </details>
       </>}
     </header>
-    {!valid ? <p>Такой страницы нет. <a class="underline" href="/hadith-sbornik">Перейти к сборникам</a></p> : root ? <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+    {!valid ? <p>Такой страницы нет. <a class="underline" href="/library">Перейти к сборникам</a></p> : root ? <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
       {collections.map((c, i) => <CollectionCard href={collectionPath(c)} title={c.title_ru} arabic={c.title_ar} number={i + 1} description={`${c.books.length} книг · ${c.records.length} записей`} />)}
       {plannedCollections.map((c, i) => <CollectionCard title={c.title} arabic={c.arabic} number={collections.length + i + 1} description="Данные пока не добавлены" />)}
     </div> : collection && <>
@@ -94,9 +94,9 @@ collection?.records.forEach(r => chapterCounts.set(r.chapter_id, (chapterCounts.
         </form>
         {jumpError && <p role="alert" class="text-sm md:col-span-2">Хадис с таким номером не найден в этом сборнике. Проверьте номер.</p>}
       </section>
-      <nav aria-label="Меню сборника" class="flex flex-wrap gap-4 text-sm underline"><a href="/hadith-sbornik">Все сборники</a><a href={collectionPath(collection)}>Все книги</a>{chapter && <a href={`${collectionPath(collection)}/book/${chapter.book_id}`}>К книге</a>}</nav>
+      <nav aria-label="Меню сборника" class="flex flex-wrap gap-4 text-sm underline"><a href="/library">Все сборники</a><a href={collectionPath(collection)}>Все книги</a>{chapter && <a href={bookEntryPath(collection, chapter.book_id)}>К книге</a>}</nav>
       {record ? <>
-        {chapterForRecord && <a class="block rounded-lg border p-4 hover:bg-muted" href={chapterPath(collection.collection, chapterForRecord)}>{text(chapterForRecord.title_ru)} →</a>}
+        {chapterForRecord && <a class="block rounded-lg border p-4 hover:bg-muted" href={chapterPath(collection, chapterForRecord)}>{text(chapterForRecord.title_ru)} →</a>}
         <HadithCard collection={collection} record={record} full />
         {variants.length > 1 && <nav aria-label="Варианты передачи" class="flex flex-wrap gap-4 rounded-lg border p-4"><span class="text-sm text-muted-foreground">В этом корпусе несколько записей с номером {numberMatch![1]}:</span>{variants.map((variant, i) => <a class="text-sm underline" aria-current={variant === record ? 'page' : undefined} href={recordPath(collection, variant)}>Передача {i + 1}</a>)}</nav>}
         <nav aria-label="Соседние хадисы" class="flex justify-between gap-4">
@@ -104,7 +104,7 @@ collection?.records.forEach(r => chapterCounts.set(r.chapter_id, (chapterCounts.
           {position + 1 < collection.records.length && <a class="rounded-lg border p-3" rel="next" href={recordPath(collection, collection.records[position + 1])}>№ {collection.records[position + 1].hadith_numbers.join(', ')} →</a>}
         </nav>
       </> : <>
-        {book && !q && <details class="rounded-xl border p-4" open><summary class="cursor-pointer font-semibold">Главы книги</summary><div class="mt-4 divide-y">{collection.chapters.filter(c => c.book_id === book.id).map(c => <a class="block py-3 hover:text-primary" href={chapterPath(collection.collection, c)}>{text(c.title_ru) || text(c.title_ar)} <span class="text-sm text-muted-foreground">({chapterCounts.get(c.id) ?? 0})</span></a>)}</div></details>}
+        {book && !q && <details class="rounded-xl border p-4" open><summary class="cursor-pointer font-semibold">Главы книги</summary><div class="mt-4 divide-y">{collection.chapters.filter(c => c.book_id === book.id).map(c => <a class="block py-3 hover:text-primary" href={chapterPath(collection, c)}>{text(c.title_ru) || text(c.title_ar)} <span class="text-sm text-muted-foreground">({chapterCounts.get(c.id) ?? 0})</span></a>)}</div></details>}
         {showList ? <>
           <p class="text-sm text-muted-foreground" role="status">{q ? `По запросу «${text(q)}» найдено записей` : 'Записей в разделе'}: {filtered.length}{filtered.length > 0 && ` · Страница ${page} из ${pageCount}`}</p>
           {filtered.length === 0 && <p>Ничего не найдено. Попробуйте другое слово или перейдите по номеру.</p>}
@@ -117,7 +117,7 @@ collection?.records.forEach(r => chapterCounts.set(r.chapter_id, (chapterCounts.
           <div class="book-list">
             {collection.books.map(b => {
               const range = bookRanges.get(b.id);
-              return <a class="book-row group px-4 py-1 transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-gray-400 md:px-5" href={`${collectionPath(collection)}/book/${b.id}`}>
+              return <a class="book-row group px-4 py-1 transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-gray-400 md:px-5" href={bookEntryPath(collection, b.id)}>
                 <span class="book-number text-sm tabular-nums text-muted-foreground">{b.id}</span>
                 <h2 class="book-title text-sm font-medium leading-tight md:text-base">{text(b.title_ru).replace(/^Книга\s*:\s*/i, '')}</h2>
                 <p lang="ar" dir="rtl" class="arab book-arabic">{text(b.title_ar).replace(/^\d+\s*-\s*/, '')}</p>

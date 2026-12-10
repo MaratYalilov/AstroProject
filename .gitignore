@@ -10,6 +10,12 @@ node_modules/
 
 # temporary working files
 /tmp/
+/experiments/*
+!/experiments/README.md
+
+# Local vector storage
+/search-data/
+/qdrant_data/collections/star_charts/
 
 # logs
 npm-debug.log*

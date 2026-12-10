@@ -268,6 +268,26 @@ export const questionWordForms = [
   ['ураза', 'уразы', 'уразе', 'уразу', 'уразой', 'пост', 'поста', 'посту', 'постом', 'посте'],
 ] as const;
 
+// A recognised situation can be phrased differently from its wording in each collection.
+export const hadithQuestionVariants = [
+  {
+    queryTerms: [
+      [/(?:^| )(?:(?<!(?:^| )не )(?:показалось|кажется|сомнева[а-я]*|засомнева[а-я]*|сомнени[а-я]*|усомни[а-я]*)|не уверен[а-я]*)(?: |$)/u],
+      [
+        /(?:^| )наруш[а-я]* (?:ли |я |сво[ею] |мо[ею] |ритуальн[а-я]* )*(?:омовени[а-я]*|вуду|чистот[а-я]*)(?: |$)/u,
+        /(?:^| )(?:омовени[а-я]*|вуду) (?:у меня |уже |ли )*наруш[а-я]*(?: |$)/u,
+        /(?:^| )оскверни[а-я]*(?: |$)/u,
+      ],
+    ],
+    textTerms: [
+      ['во время молитвы', 'в молитве', 'находясь в мечети', 'не покидает мечеть', 'не прекращает', 'не бросает', 'не бросай'],
+      ['услышит звук', 'услышишь звук'],
+      ['почувствует запах', 'почувствуешь запах'],
+    ],
+    highlight: 'звук запах',
+  },
+] as const;
+
 // Whole-query editorial routes to existing descriptions, with optional terms for text search.
 // Match the whole query so that added words, including negation, keep their meaning.
 export const descriptionAliases = [

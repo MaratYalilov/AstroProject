@@ -1,12 +1,12 @@
 import surahs from '../../data/surahs.json';
 import { getAyahText, renderAyahArabic } from '../../utils/quranRenderer';
 import saadiRaw from '../../data/tafsir/saadi-reader-ru.json?raw';
-import { chapterSlug, quranReaderPath, quranAyahPath } from './paths';
+import { surahPath, quranReaderPath, quranAyahPath } from './paths';
+export { surahPath } from './paths';
 import { canonicalizeNameTokens, compareSearchPassages, createPassageFinder, matchesSearchTerms, normalizeSearch, searchSnippet, searchTermGroups, verseAddressKey } from './searchText';
 import { relatedTopics, searchTopics, type TopicReason } from '../library-search/topics';
 
 export const saadiRussianVerses: Readonly<Record<string, string>> = (JSON.parse(saadiRaw) as { verses: Record<string, string> }).verses;
-export const surahPath = (surah: typeof surahs[number]) => `${quranReaderPath}/surah/${chapterSlug({ id: String(surah.num), title_ru: surah.name_ru })}`;
 const routes = new Map(surahs.map(surah => [surahPath(surah), surah]));
 export const quranCatalog = {
   id: 'quran', title: 'Коран', arabic: 'القرآن الكريم', href: quranReaderPath,
@@ -60,7 +60,7 @@ export function searchSurahs(query: string) {
     }));
 }
 
-export function searchQuran(query: string, thematic = searchTopics(query), expanded = false) {
+export function rankedQuranMatches(query: string, thematic = searchTopics(query), expanded = false) {
   const terms = searchTermGroups(query, expanded);
   const language: 'ar' | 'ru' = /\p{Script=Arabic}/u.test(query) ? 'ar' : 'ru';
   if (!terms.length) return [];
@@ -79,11 +79,15 @@ export function searchQuran(query: string, thematic = searchTopics(query), expan
     (thematicOrder.get(a.key) ?? -1) - (thematicOrder.get(b.key) ?? -1));
   return selected.map(({ row, key, literal, body, passage }) => {
     const reasons: TopicReason[] = thematic.verses.get(key) ?? [];
-    return {
+    return { passage, hit: {
       id: `quran-${row.surah}-${row.ayah}`, kind: 'ayah' as const, collection: 'quran', collectionTitle: 'Коран', numbers: `${row.surah}:${row.ayah}`,
       href: quranAyahPath(row.surah, row.ayah), language, snippet: searchSnippet(body, query, passage, expanded),
       matched_field: exactKey ? 'address' as const : literal ? (language === 'ar' ? 'arabic' as const : 'translation' as const) : 'topic' as const,
       reasons: reasons.slice(0, 3), reasonCount: reasons.length,
-    };
+    } };
   });
+}
+
+export function searchQuran(query: string, thematic = searchTopics(query), expanded = false) {
+  return rankedQuranMatches(query, thematic, expanded).map(({ hit }) => hit);
 }

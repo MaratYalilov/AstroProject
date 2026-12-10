@@ -52,10 +52,10 @@
     { "query": "бисмиллах", "item": "topic-0239-item-001" },
     { "query": "ٱلْحَمْدُ", "equivalentVerses": "الحمد" },
     { "query": "بِسْمِ اللَّهِ", "equivalentVerses": "بسم الله" },
-    { "query": "4a", "scope": "muslim", "hadith": "muslim:4a", "href": "/hadith-sbornik/muslim/4a" },
-    { "query": "8a", "scope": "muslim", "hadith": "muslim:8a", "href": "/hadith-sbornik/muslim/8a" },
-    { "query": "2788", "scope": "muslim", "hadith": "muslim:2788a", "href": "/hadith-sbornik/muslim/2788a" },
-    { "query": "2788a", "scope": "muslim", "hadith": "muslim:2788a", "href": "/hadith-sbornik/muslim/2788a" },
+    { "query": "4a", "scope": "muslim", "hadith": "muslim:4a", "href": "/library/muslim/vstuplenie/m0-c2-o-tyazhesti-vozvedeniya-lzhi-na-poslannika-allakha#hadith-4a" },
+    { "query": "8a", "scope": "muslim", "hadith": "muslim:8a", "href": "/library/muslim/kniga-o-vere/m1-c1-1-razyasnenie-very-islama-ikhsana-neobkhodimosti-very-v-ustanovlenii#hadith-8a" },
+    { "query": "2788", "scope": "muslim", "hadith": "muslim:2788a", "href": "/library/muslim/kniga-o-voskresenii-rae-i-ade/unassigned-52-khadisy-bez-ukazannoy-glavy#hadith-2788a" },
+    { "query": "2788a", "scope": "muslim", "hadith": "muslim:2788a", "href": "/library/muslim/kniga-o-voskresenii-rae-i-ade/unassigned-52-khadisy-bez-ukazannoy-glavy#hadith-2788a" },
     { "query": "несуществующаярубрикаабвгд", "emptyTopics": true, "emptyVerses": true }
   ]
 }

@@ -2,8 +2,8 @@ import type { APIRoute } from "astro";
 import { getCollection } from "astro:content";
 import { loadAllInteractiveLessons } from "../lib/interactive/loadInteractiveLesson";
 import { teachers, teacherPath } from "../lib/teachers";
-import { collections, collectionPath, recordPath } from "../lib/hadith/collections";
-import { chapterPath } from "../lib/hadith/paths";
+import { collections, collectionPath } from "../lib/hadith/collections";
+import { chapterPath, unassignedChapter } from "../lib/hadith/paths";
 import { isBookNoindex } from "../lib/hadith/indexing";
 import { quranCatalog } from "../lib/hadith/quranReader";
 import { quranTopicsCatalog, topicChapters } from "../lib/hadith/quranTopicsReader";
@@ -40,7 +40,7 @@ export const GET: APIRoute = async ({ site }) => {
   add("/");
   add("/about");
   add("/glossary");
-  add("/hadith-sbornik");
+  add("/library");
   add(quranCatalog.href);
   for (const surah of quranCatalog.books) add(surah.href);
   add(quranTopicsCatalog.href);
@@ -51,9 +51,9 @@ export const GET: APIRoute = async ({ site }) => {
   for (const collection of collections) {
     const path = collectionPath(collection);
     add(path);
-    for (const book of collection.books) if (!isBookNoindex(collection.collection, book.id)) add(`${path}/book/${book.id}`);
-    for (const chapter of collection.chapters) if (!isBookNoindex(collection.collection, chapter.book_id)) add(chapterPath(collection.collection, chapter));
-    for (const record of collection.records) if (!isBookNoindex(collection.collection, record.book_id)) add(recordPath(collection, record));
+    for (const chapter of collection.chapters) if (!isBookNoindex(collection.collection, chapter.book_id)) add(chapterPath(collection, chapter));
+    const unassignedBooks = new Set(collection.records.filter(r => !r.chapter_id).map(r => r.book_id));
+    for (const book of unassignedBooks) if (!isBookNoindex(collection.collection, book)) add(chapterPath(collection, unassignedChapter(book)));
   }
   for (const course of courses) {
     for (const download of course.data.downloads) {

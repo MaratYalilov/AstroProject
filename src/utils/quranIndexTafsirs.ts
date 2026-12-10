@@ -1,4 +1,5 @@
 import catalogRaw from '../data/quran-index/quran-index-tafsirs.json?raw';
+import { saadiAyahPath } from '../lib/hadith/paths';
 
 interface TafsirEntry {
   book: string;
@@ -44,7 +45,7 @@ export function localizeTafsirSource<T extends { title: string; url?: string }>(
   return {
     ...source,
     title: local.title,
-    url: localTafsirPath(sourceId),
+    url: local.book === 'sa3dy' ? saadiAyahPath(local.sura, local.aya) : localTafsirPath(sourceId),
     original_title: local.binding.original_title,
     local_snapshot: { ...local.database, table: local.book, sura: local.sura, aya: local.aya },
     local_reader: {

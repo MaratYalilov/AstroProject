@@ -1,4 +1,4 @@
-import { descriptionAliases, nameVariants, questionWordForms } from '../library-search/synonyms';
+import { descriptionAliases, hadithQuestionVariants, nameVariants, questionWordForms } from '../library-search/synonyms';
 
 export const normalizeSearch = (value: string) => value.toLocaleLowerCase('ru').normalize('NFKD')
   .replace(/[\u0300-\u036f\u0610-\u061a\u064b-\u065f\u0670\u06d6-\u06ed\u0640]/g, '')
@@ -18,6 +18,11 @@ export function matchesHadithNumber(number: number | string, query: string) {
   if (value === q) return true;
   // A bare number includes its lettered variants, never longer numeric prefixes.
   return /^\d+$/.test(q) && /^(\d+)[a-z]+$/.exec(value)?.[1] === q;
+}
+
+export function hadithQuestionVariant(query: string) {
+  const words = normalizeSearch(query).replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
+  return hadithQuestionVariants.find(variant => variant.queryTerms.every(patterns => patterns.some(pattern => pattern.test(words))));
 }
 
 const nameKey = (value: string) => (value.match(/\p{L}+(?:'\p{L}+)*/gu) ?? []).join(' ');
@@ -88,8 +93,9 @@ const queryAlternatives = new Map(descriptionAliases.flatMap(alias => {
 const queryAlternativeTerms = new Set([...queryAlternatives.values()].flat(2));
 const textTermsForQuery = (normalized: string) => queryAlternatives.get(normalized.trim().replace(/[,.!?]+$/u, '').replace(/\s+/gu, ' '));
 const singleLetter = /^\p{L}$/u;
-const requiresWholeWord = (term: string, expanded: boolean) => nameForms.has(term) || wholeWordTerms.has(term) || queryAlternativeTerms.has(term)
-  || (expanded && (questionAlternatives.has(term) || singleLetter.test(term) || term.includes(' ')));
+const cyrillicWord = /^\p{Script=Cyrillic}+(?:['-]\p{Script=Cyrillic}+)*$/u;
+const requiresExactTerm = (term: string, expanded: boolean) => nameForms.has(term) || wholeWordTerms.has(term)
+  || queryAlternativeTerms.has(term) || singleLetter.test(term) || (expanded && (questionAlternatives.has(term) || term.includes(' ')));
 
 export function simplifiedQuestion(query: string) {
   const folded = normalizeSearch(query).trim();
@@ -116,20 +122,31 @@ export function searchTermGroups(query: string, expanded = false) {
       continue;
     }
     const term = terms[index++];
-    const bare = term.replace(/^[^\p{L}]+|[^\p{L}]+$/gu, '');
-    groups.push((expanded ? questionAlternatives.get(bare) : undefined) ?? [wholeWordTerms.has(bare) ? bare : term]);
+    const bare = term.replace(/^\p{P}+|\p{P}+$/gu, '');
+    groups.push((expanded ? questionAlternatives.get(bare) : undefined) ?? [wholeWordTerms.has(bare) || cyrillicWord.test(bare) ? bare : term]);
   }
   return groups;
 }
 
 const wordCharacter = /[\p{L}\p{M}\p{N}]/u;
-const isWholeWord = (text: string, start: number, end: number) =>
-  !wordCharacter.test(text[start - 1] ?? '') && !wordCharacter.test(text[end] ?? '');
+const russianNounBase = /^[а-я]{2,}[бвгджзйклмнпрстфхцчшщь]$/u;
+const russianNounEnding = /^(?:ами|ями|ою|ею|ом|ем|ов|ев|ей|ам|ям|ах|ях|[аеёиоуыяю])(?![\p{L}\p{M}\p{N}])/u;
+
+function matchingEnd(text: string, start: number, term: string, expanded: boolean) {
+  const end = start + term.length;
+  const exact = requiresExactTerm(term, expanded);
+  if (!exact && !cyrillicWord.test(term)) return end;
+  if (wordCharacter.test(text[start - 1] ?? '')) return;
+  if (!wordCharacter.test(text[end] ?? '')) return end;
+  if (!exact && russianNounBase.test(term)) {
+    const ending = russianNounEnding.exec(text.slice(end, end + 4));
+    if (ending) return end + ending[0].length;
+  }
+}
 
 export function matchesSearchTerm(normalizedText: string, term: string, expanded = false) {
-  if (!requiresWholeWord(term, expanded)) return normalizedText.includes(term);
   for (let position = normalizedText.indexOf(term); position >= 0; position = normalizedText.indexOf(term, position + term.length)) {
-    if (isWholeWord(normalizedText, position, position + term.length)) return true;
+    if (matchingEnd(normalizedText, position, term, expanded) !== undefined) return true;
   }
   return false;
 }
@@ -144,7 +161,6 @@ export function createPassageFinder(groups: readonly (readonly string[])[], expa
   if (groups.length < 2) return () => undefined;
   const phrase = groups.map(forms => `(?:${forms.map(form => form.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|')})`).join('\\s+');
   const exactPhrase = new RegExp(`(?<!${wordCharacter.source})${phrase}(?!${wordCharacter.source})`, 'u');
-  const wholeWordForms = groups.map(forms => forms.map(form => singleLetter.test(form) || requiresWholeWord(form, expanded)));
 
   return (normalized: string): SearchPassage | undefined => {
     const exact = exactPhrase.exec(normalized);
@@ -153,10 +169,10 @@ export function createPassageFinder(groups: readonly (readonly string[])[], expa
     const occurrences: { start: number; end: number; group: number }[] = [];
     for (const [group, forms] of groups.entries()) {
       const count = occurrences.length;
-      for (const [index, form] of forms.entries()) {
+      for (const form of forms) {
         for (let start = normalized.indexOf(form); start >= 0; start = normalized.indexOf(form, start + 1)) {
-          const end = start + form.length;
-          if (!wholeWordForms[group][index] || isWholeWord(normalized, start, end)) occurrences.push({ start, end, group });
+          const end = matchingEnd(normalized, start, form, expanded);
+          if (end !== undefined) occurrences.push({ start, end, group });
         }
       }
       if (occurrences.length === count) return undefined;
@@ -205,14 +221,11 @@ function rangesForTerms(value: string, terms: string[], expanded = false): [numb
   const { normalized, starts, ends } = normalizeWithOffsets(value);
   const ranges: [number, number][] = [];
   for (const term of terms) {
-    const wholeWord = singleLetter.test(term) || requiresWholeWord(term, expanded);
     let position = normalized.indexOf(term);
     while (position >= 0) {
-      const end = position + term.length;
-      if (!wholeWord || isWholeWord(normalized, position, end)) {
-        ranges.push([starts[position], ends[end - 1]]);
-      }
-      position = normalized.indexOf(term, end);
+      const end = matchingEnd(normalized, position, term, expanded);
+      if (end !== undefined) ranges.push([starts[position], ends[end - 1]]);
+      position = normalized.indexOf(term, end ?? position + term.length);
     }
   }
   ranges.sort((a, b) => a[0] - b[0]);
@@ -229,10 +242,10 @@ export function searchRanges(value: string, query: string, expanded = false) {
   return rangesForTerms(value, searchTerms(query, expanded), expanded);
 }
 
-const snippetLength = 260;
+export const searchSnippetLength = 260;
 function renderSearchSnippet(value: string, matchStart: number, matchEnd: number) {
-  const start = Math.max(0, matchStart - Math.min(70, Math.max(0, snippetLength - (matchEnd - matchStart))));
-  let end = Math.min(value.length, Math.max(start + snippetLength, matchEnd));
+  const start = Math.max(0, matchStart - Math.min(70, Math.max(0, searchSnippetLength - (matchEnd - matchStart))));
+  let end = Math.min(value.length, Math.max(start + searchSnippetLength, matchEnd));
   while (end < value.length && /\p{M}/u.test(value[end])) end++;
   return `${start ? '…' : ''}${value.slice(start, end)}${end < value.length ? '…' : ''}`;
 }
@@ -240,7 +253,7 @@ function renderSearchSnippet(value: string, matchStart: number, matchEnd: number
 export function searchSnippet(value: string, query: string, passage?: SearchPassage, expanded = false) {
   const alternative = textTermsForQuery(normalizeSearch(query));
   // Keep the opening in view when it already covers all parts of a checked query.
-  if (alternative && matchesSearchTerms(normalizeSearch(value.slice(0, snippetLength)), alternative)) {
+  if (alternative && matchesSearchTerms(normalizeSearch(value.slice(0, searchSnippetLength)), alternative)) {
     return renderSearchSnippet(value, 0, 0);
   }
   let rankedSnippet: string | undefined;
@@ -249,8 +262,8 @@ export function searchSnippet(value: string, query: string, passage?: SearchPass
     const start = starts[passage.start];
     const end = ends[passage.end - 1];
     if (start !== undefined && end !== undefined) {
-      if (passage.end - passage.start <= snippetLength) return renderSearchSnippet(value, start, end);
-      rankedSnippet = renderSearchSnippet(value, start, Math.min(end, start + snippetLength));
+      if (passage.end - passage.start <= searchSnippetLength) return renderSearchSnippet(value, start, end);
+      rankedSnippet = renderSearchSnippet(value, start, Math.min(end, start + searchSnippetLength));
     }
   }
   if (!query) return renderSearchSnippet(value, 0, 0);

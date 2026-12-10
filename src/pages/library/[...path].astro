@@ -1,0 +1,16 @@
+---
+import ReaderPage from '../../components/hadith/ReaderPage.astro';
+import { collections, indexes, recordPath } from '../../lib/hadith/collections';
+import { readView } from '../../lib/hadith/reader';
+import { readerRedirect } from '../../lib/hadith/readerLocation';
+
+export const prerender = false;
+const collection = collections.find(item => item.collection === Astro.params.path?.split('/')[0]);
+const number = Astro.url.searchParams.get('number');
+const record = collection && number && indexes.get(collection.collection)?.numbers.get(number.trim());
+if (collection && record) return Astro.redirect(recordPath(collection, record), 302);
+const view = readView(Astro.url.pathname + Astro.url.search);
+const redirect = readerRedirect(Astro.url, view);
+if (redirect) return Astro.redirect(redirect, 301);
+---
+<ReaderPage {view} />

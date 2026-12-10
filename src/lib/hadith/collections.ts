@@ -3,6 +3,7 @@ import muslim from '../../data/hadis/muslim_hutba.json';
 import abudawud from '../../data/hadis/abudawud_hutba.json';
 import tirmidhi from '../../data/hadis/tirmidhi_hutba.json';
 import { normalizeSearch as normalize } from './searchText';
+import { chapterPath, unassignedChapter } from './paths';
 import type { HadithReference } from './references';
 import type { HadithGrade } from './grading';
 export { normalize };
@@ -10,7 +11,7 @@ export { normalize };
 export type HadithPart = { kind: string; text: string };
 export type HadithSearchField = 'all' | 'text' | 'explanation';
 
-interface HadithSearchFragment {
+export interface HadithSearchFragment {
   field: Exclude<HadithSearchField, 'all'>;
   language: 'ru' | 'ar';
   body: string;
@@ -54,13 +55,43 @@ export interface Collection {
 export const collections: Collection[] = [bukhari, muslim, abudawud, tirmidhi];
 export const plannedCollections: { id: string; title: string; arabic: string }[] = [];
 export const text = (value: string) => value.replace(/[\u2013\u2014]/g, '-');
-export const collectionPath = (collection: Collection) => `/hadith-sbornik/${collection.collection}`;
-export const recordPath = (collection: Collection, record: HadithRecord) => {
-  const number = record.hadith_numbers[0];
-  const variants = collection.records.filter(r => r.hadith_numbers.some(n => String(n) === String(number)));
-  const variant = variants.indexOf(record) + 1;
-  return `${collectionPath(collection)}/${encodeURIComponent(String(number))}${variant > 1 ? `-${variant}` : ''}`;
-};
+export const collectionPath = (collection: Collection) => `/library/${collection.collection}`;
+export function bookEntryPath(collection: Collection, book: number) {
+  const chapter = collection.chapters.find(chapter => chapter.book_id === book);
+  if (chapter) return chapterPath(collection, chapter);
+  return collection.records.some(record => record.book_id === book && !record.chapter_id)
+    ? chapterPath(collection, unassignedChapter(book)) : `${collectionPath(collection)}/book/${book}`;
+}
+function indexRecordLinks(collection: Collection) {
+  const chapters = new Map(collection.chapters.map(ch => [ch.id, chapterPath(collection, ch)]));
+  const paths = new Map<string, string>();
+  const aliases = new Map<string, HadithRecord>();
+  const counts = new Map<string, number>();
+  for (const record of collection.records) {
+    const chapter = record.chapter_id ?? unassignedChapter(record.book_id).id;
+    if (!chapters.has(chapter) && !record.chapter_id) chapters.set(chapter, chapterPath(collection, unassignedChapter(record.book_id)));
+    const path = chapters.get(chapter);
+    if (!path) throw new Error(`Missing chapter for ${record.id}`);
+    for (const number of new Set(record.hadith_numbers.map(String))) {
+      const variant = (counts.get(number) ?? 0) + 1;
+      counts.set(number, variant);
+      const alias = variant === 1 ? number : `${number}-${variant}`;
+      aliases.set(alias, record);
+      if (!paths.has(record.id)) paths.set(record.id, `${path}#hadith-${encodeURIComponent(alias)}`);
+    }
+  }
+  return { paths, aliases };
+}
+const linkIndexes = new WeakMap<Collection, ReturnType<typeof indexRecordLinks>>();
+function linksFor(collection: Collection) {
+  if (!linkIndexes.has(collection)) linkIndexes.set(collection, indexRecordLinks(collection));
+  return linkIndexes.get(collection)!;
+}
+export function recordPath(collection: Collection, record: Pick<HadithRecord, 'id'>) {
+  const path = linksFor(collection).paths.get(record.id);
+  if (!path) throw new Error(`Unknown hadith ${record.id} in ${collection.collection}`);
+  return path;
+}
 
 const narrationKinds = new Set(['isnad', 'matn', 'matn_reference']);
 export function hadithTextAndNotes(record: HadithRecord) {
@@ -99,6 +130,7 @@ function indexHadithSearch(record: HadithRecord) {
 }
 
 export const indexes = new Map(collections.map(collection => [collection.collection, {
+  ...linksFor(collection),
   numbers: new Map(collection.records.slice().reverse().flatMap(record => record.hadith_numbers.map(number => [String(number), record] as const))),
   search: collection.records.map(indexHadithSearch),
 }]));

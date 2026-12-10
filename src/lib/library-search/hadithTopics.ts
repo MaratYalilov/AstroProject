@@ -45,6 +45,7 @@ export interface HadithTopicHit {
   firstNumber: number;
   lastNumber: number;
   draftTranslation: boolean;
+  semantic?: true;
 }
 
 export const hadithTopicSource = hadithIndex.source;
@@ -70,6 +71,24 @@ export const hadithTopicOutline = sections.map(section => {
   return { ...section, depth: trail.length - 1, href: `${hadithTopicsPath}?topic=${section.id}`,
     breadcrumb: trail.slice(0, -1).map(parent => parent.title_ru).join(' / ') };
 });
+
+const outlineById = new Map(hadithTopicOutline.map(section => [section.id, section]));
+function topicHit(section: typeof hadithTopicOutline[number]): HadithTopicHit {
+  return { kind: 'hadith-topic', id: section.id, title: section.title_ru, titleAr: section.title_ar,
+    href: section.href, breadcrumb: section.breadcrumb, firstNumber: section.first_number,
+    lastNumber: section.last_number, draftTranslation: section.draftTranslation };
+}
+
+export function additionalHadithTopics(ids: readonly string[], seen: ReadonlySet<string>): HadithTopicHit[] {
+  const hits: HadithTopicHit[] = [];
+  for (const id of new Set(ids)) {
+    const section = outlineById.get(id);
+    if (!section || section.draftTranslation || seen.has(id)) continue;
+    hits.push({ ...topicHit(section), semantic: true });
+    if (hits.length === 2) break;
+  }
+  return hits;
+}
 
 const searchable = hadithTopicOutline.map(section => {
   const names = [section.title_ru, section.title_ar, ...(section.aliases ?? [])];
@@ -99,10 +118,7 @@ export function searchHadithTopics(query: string): HadithTopicHit[] {
       && fields.some(field => terms.every(term => matchesSearchTerm(field, term)));
     if (!ownMatch && !contextualMatch) return [];
     const score = (exact ? 3 : ownMatch ? 2 : 1) + (section.kind === 'book' ? 0.25 : 0);
-    const hit: HadithTopicHit = { kind: 'hadith-topic', id: section.id, title: section.title_ru,
-      titleAr: section.title_ar, href: section.href, breadcrumb: section.breadcrumb,
-      firstNumber: section.first_number, lastNumber: section.last_number, draftTranslation: section.draftTranslation };
-    return [{ hit, score, depth }];
+    return [{ hit: topicHit(section), score, depth }];
   }).sort((a, b) => b.score - a.score || a.depth - b.depth).map(({ hit }) => hit);
 }
 
