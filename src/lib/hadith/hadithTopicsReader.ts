@@ -13,7 +13,7 @@ const collectionTitles: Record<string, string> = {
   muwatta: 'Аль-Муватта имама Малика',
   razin: 'Сборник Разина аль-Абдари',
 };
-type SourceExcerpt = { arabic: string; russian: string; commentary?: string; href: string; edition_label: string };
+type SourceExcerpt = { arabic: string; russian: string; commentary?: string; edition_label: string };
 type ReferenceAnnotation = {
   collection: string;
   basis: string;
@@ -134,8 +134,6 @@ function topicDetails(selected: Section, params: URLSearchParams) {
     hasSubtopics: children.length > 0,
     hasOwnReferences: references.length > 0,
     additionalHadiths,
-    volumes: hadithTopicSource.volumes.filter(volume => volume.first_number <= last_number && volume.last_number >= first_number)
-      .map(volume => ({ number: volume.number, href: volume.scan_url })),
     collections: linkedCollections.map(({ id, title, rows }) => ({
       id, title, count: rows.length,
       rows: rows.slice(start, start + (scope ? 30 : 12)).map(({ record, ...row }) => ({ ...row, ...hadithPreview(record) })),
@@ -176,7 +174,7 @@ export function readHadithTopicsView(params: URLSearchParams, topicSlug?: string
     title: selected?.title_ru ?? hadithTopicsCatalog.title, arabic: selected?.title_ar,
     records: [], canonicalPath: selected?.href ?? hadithTopicsPath, noindex: !!selected,
     hadithIndex: {
-      source: { title: hadithTopicSource.title, author: hadithTopicSource.author, href: hadithTopicSource.text_url },
+      source: { title: hadithTopicSource.title, author: hadithTopicSource.author },
       topic: selected ? topicDetails(selected, params) : undefined,
       outline: parent ? outlineChildren(parent.id) : [], openTopicIds,
     },

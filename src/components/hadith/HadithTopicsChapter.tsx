@@ -34,12 +34,9 @@ export default function HadithTopicsChapter({ index, chapters, title, arabic, sh
       {topic?.breadcrumb && <p className="reader-source">{topic.breadcrumb}</p>}
       <h1 ref={heading}>{title}</h1>
       {showArabic && arabic && <p className="arab" lang="ar" dir="rtl">{arabic}</p>}
-      <p className="reader-source">«{source.title}» · {source.author} · <a href={source.href}>Арабский текст</a></p>
+      <p className="reader-source">«{source.title}» · {source.author}</p>
       {topic?.draftTranslation && <p className="reader-source">Рабочий перевод заголовка</p>}
       {topic && <p className="reader-source">{topic.hasSubtopics ? 'Диапазон рубрики у Ибн аль-Асира' : 'Записи у Ибн аль-Асира'} · № {range}</p>}
-      {!!topic?.volumes.length && <ul className="reader-topic-ayah-links" aria-label="Тома издания">
-        {topic.volumes.map(volume => <li key={volume.number}><a href={volume.href}>Том {volume.number}</a></li>)}
-      </ul>}
     </header>
 
     {!topic && <ul className="reader-index-chapters" aria-label="Главы">
@@ -60,7 +57,6 @@ export default function HadithTopicsChapter({ index, chapters, title, arabic, sh
             <a className="reader-reference" href={row.href} onClick={event => follow(event, row.href)} aria-label={`${title} · № ${row.number}`}>№ {row.number}</a>
             <TopicHadithText arabicText={row.arabicText} russianText={row.russianText} showArabic={showArabic} />
             {row.reviewedSourceNumbers.length > 0 && <p className="reader-index-source">Джами’ аль-Усуль · № {row.reviewedSourceNumbers.join(', ')}</p>}
-            {row.preliminarySourceNumbers.length > 0 && <p className="reader-index-source">Предварительная привязка · Джами’ аль-Усуль · № {row.preliminarySourceNumbers.join(', ')}</p>}
             {row.notes?.map(note => <p className="reader-index-source" key={note}>{note}</p>)}
           </li>)}
         </ul>
@@ -88,7 +84,7 @@ export default function HadithTopicsChapter({ index, chapters, title, arabic, sh
                 {showArabic && <p className="arab reader-arabic" lang="ar" dir="rtl">{excerpt.arabic}</p>}
                 <p className="reader-translation" lang="ru">{excerpt.russian}</p>
                 {excerpt.commentary && <p className="reader-index-source">{excerpt.commentary}</p>}
-                <a className="reader-reference" href={excerpt.href}>{excerpt.edition_label}</a>
+                <p className="reader-index-source">{excerpt.edition_label}</p>
               </>}
             </div>)}
             <p className="reader-index-source">Джами’ аль-Усуль · № {reference.number}</p>

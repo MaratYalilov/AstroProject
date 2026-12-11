@@ -2,8 +2,6 @@ import fs from 'node:fs';
 
 export const volumeEnds = [468, 1264, 1971, 2978, 4063, 4976, 5822, 6515, 7452, 8465, 9523];
 export const fastingRange = [4377, 4621];
-export const editionUrl = 'https://arabic-keyboard.info/books/ar/read-book/%D8%AC%D8%A7%D9%85%D8%B9-%D8%A7%D9%84%D8%A3%D8%B5%D9%88%D9%84';
-
 export const foldArabic = text => text.normalize('NFKD').replace(/\p{M}|ـ/gu, '').replace(/ى/gu, 'ي');
 
 export function readJamiAlUsul(file) {
